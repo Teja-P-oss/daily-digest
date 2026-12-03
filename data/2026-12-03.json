@@ -1,0 +1,313 @@
+{
+  "edition": {
+    "kind": "current",
+    "generated_on": "2026-12-03",
+    "note": "Current edition for 3 December 2026; watchlists use the latest completed session, 2 December."
+  },
+  "news": {
+    "india": [
+      {
+        "category": "Governance",
+        "headline": "Lok Sabha passes bill linking women’s quota to redrawn seats",
+        "summary": "The lower house approved a bill that could expand its strength from 543 to as many as 850 seats and reserve one-third for women. The vote was 363–166; the bill still needs Rajya Sabha approval.",
+        "why": "The proposal ties representation to delimitation, so its next legislative step will shape both the quota and the map of constituencies.",
+        "link": "https://apnews.com/article/india-parliament-reform-modi-expand-lok-sabha-053a707b12e36b66d565e14feedeecd4"
+      },
+      {
+        "category": "Defence technology",
+        "headline": "Jagannath Nayak takes over as DRDO chairman",
+        "summary": "Nayak took charge on 2 December after leading DRDO’s missile cluster. The Defence Ministry says he has more than 35 years in defence research, including avionics, missile guidance and fibre-optic gyroscopes.",
+        "why": "The appointment places a technical leader with missile and guidance experience at the head of India’s defence research organisation.",
+        "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344846&lang=2&reg=48"
+      },
+      {
+        "category": "Health and AI",
+        "headline": "IndiaAI opens second cancer-care AI challenge",
+        "summary": "IndiaAI and the National Cancer Grid launched CATCH 2.0, inviting proposals to develop and clinically validate AI tools across cancer care. Up to 10 pilot teams may receive grants of up to ₹50 lakh each.",
+        "why": "The programme puts clinical validation and hospital integration alongside model development, a practical test for whether health AI can move beyond promising prototypes.",
+        "link": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2344747&lang=2&reg=48"
+      },
+      {
+        "category": "Infrastructure and trade",
+        "headline": "Chennai Port extends cargo-tracking data service",
+        "summary": "Chennai Port Authority and its terminal operators agreed with NICDC Logistics Data Services to continue Logistics Data Bank services through 30 September 2027, supporting visibility of container movement at the port.",
+        "why": "Importers, exporters and logistics firms rely on predictable container movement; the agreement keeps the port’s shared tracking service in place.",
+        "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344687&lang=1&reg=6"
+      },
+      {
+        "category": "Environment",
+        "headline": "Delhi pollution readings remain very poor at several stations",
+        "summary": "CPCB readings cited by the Times of India put 21 Delhi monitoring stations in the very-poor band, with Siri Fort at AQI 386. The report said overall air quality was likely to remain poor over the next few days.",
+        "why": "Station-level readings show exposure can be severe even when a citywide number hides local differences, which matters for daily health decisions.",
+        "link": "https://timesofindia.indiatimes.com/city/delhi/air-quality-likely-to-remain-poor/articleshow/136343102.cms"
+      },
+      {
+        "category": "Education and inclusion",
+        "headline": "Inclusive theatre festival finale scheduled at NSD",
+        "summary": "The Education Ministry scheduled the first National Inclusive Theatre Festival finale for 3 December at the National School of Drama in New Delhi, featuring six regional winning teams of students with and without special needs.",
+        "why": "The event puts inclusive participation and accessible school arts on a national stage; it is scheduled for today, not yet reported as completed.",
+        "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344863&lang=1&reg=3"
+      }
+    ],
+    "world": [
+      {
+        "category": "Geopolitics",
+        "headline": "Kim’s Beijing state visit highlights China–North Korea strains",
+        "summary": "Reuters reported that Xi Jinping hosted Kim Jong Un for the first North Korean leader’s state visit to Beijing since 1982. Pyongyang’s closer ties with Moscow and possible renewed US contact complicate the relationship.",
+        "why": "The visit tests how Beijing maintains influence as Pyongyang widens its diplomatic and military ties elsewhere.",
+        "link": "https://www.investing.com/news/world-news/analysisbeijings-warm-welcome-for-kim-jong-un-belies-tensions-over-russia-and-trump-5060659"
+      },
+      {
+        "category": "Conflict and diplomacy",
+        "headline": "UAE withdraws from US-led Sudan mediation group",
+        "summary": "The UAE withdrew from the Sudan “Quad” of the United States, Egypt, Saudi Arabia and the UAE, saying there was no consensus. US Secretary of State Marco Rubio urged the parties to work toward a 90-day humanitarian truce.",
+        "why": "A mediator’s exit may complicate efforts to coordinate a ceasefire while civilians continue to face the consequences of Sudan’s war.",
+        "link": "https://apnews.com/article/sudan-war-rsf-united-arab-emirates-us-51875c3eaf00c36b7ec17e75d6cc60e4"
+      },
+      {
+        "category": "Climate",
+        "headline": "Copernicus puts November global temperature above 2°C",
+        "summary": "Copernicus data reported by AP put November’s global average at more than 2.05°C above the pre-industrial level, a record for a single month. A monthly reading does not mean the long-term Paris threshold has been crossed.",
+        "why": "The record shows how monthly extremes can move ahead of long-term averages and makes clear why both measures need careful interpretation.",
+        "link": "https://apnews.com/article/november-heat-climate-change-warming-el-nino-f5329672cbf8c7b881f7ec31d4137597"
+      },
+      {
+        "category": "Elections",
+        "headline": "Mexico opposition lawmakers protest electoral seat rules",
+        "summary": "Opposition lawmakers camped inside Mexico’s National Electoral Institute over rules for allocating proportional-representation seats. Civil-society groups planned demonstrations for 6 December; President Claudia Sheinbaum’s government defended the rules as established law.",
+        "why": "The dispute is about how votes translate into legislative power and could influence public confidence ahead of Mexico’s next elections.",
+        "link": "https://www.investing.com/news/world-news/mexico-lawmakers-camp-inside-electoral-authority-nationwide-protests-planned-5062475"
+      }
+    ]
+  },
+  "papers": {
+    "domain1": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "20–30 min",
+      "title": "Collaborative On-Sensor Array Cameras",
+      "authors": "Jipeng Sun, Kaixuan Wei, Thomas Eboli, Congli Wang, Cheng Zheng, Zhihao Zhou, Arka Majumdar, Wolfgang Heidrich, and Felix Heide",
+      "year": "2025",
+      "venue": "ACM Transactions on Graphics 44(4)",
+      "field": "Computational optics and broadband camera systems",
+      "link": "https://doi.org/10.1145/3731200",
+      "scholar": "https://scholar.google.com/scholar?q=Collaborative+On-Sensor+Array+Cameras",
+      "summary": "The authors jointly design a small array of metasurface lenses and a non-generative reconstruction method. Their prototype combines complementary optical measurements to recover broadband images across the visible spectrum.",
+      "problem": "Flat metalens cameras are compact, but their wavelength-dependent focusing can blur color and detail under ordinary broadband light. Earlier arrays often traded image quality for field of view or depended on generative reconstruction, which can invent scene detail.",
+      "difficulty": "The design must coordinate six small lenses across wavelengths and viewing angles while jointly reasoning about what the sensor records and how those measurements can be reconstructed. Its roughly 100-million-parameter optical design creates substantial simulation, memory and optimization demands.",
+      "idea": "Give each of six on-sensor metalenses a complementary optical encoding, then combine their measurements computationally. Joint design lets the optical array and a parallax-aware, noise-aware reconstruction cooperate instead of asking one lens or a generative model to solve the entire problem.",
+      "method": "The paper models the spatially varying image formation of a lens array and learns a neural proxy that maps nanostructure designs to broadband phase behavior. A distributed optimization procedure jointly tunes the array, then a non-generative reconstruction aligns the parallax-shifted views and combines them. The team fabricated the metasurfaces, built a camera prototype, and evaluated simulation plus indoor and outdoor scenes across visible wavelengths.",
+      "results": "The authors report that the collaborative array outperforms prior meta-optics across the visible spectrum in simulation and their experiments. A paper example reconstructs the digits on a book without the hallucinated substitution shown for an earlier array, supporting the value of complementary measurements and non-generative recovery.",
+      "care": "The prototype still needs computationally heavy image recovery, unlike a conventional refractive camera that can record a sharp image directly. The authors also note that sensor-cover-glass constraints limit the prototype’s geometry and light collection, so the result is a research system rather than a ready mobile-camera design.",
+      "learn": [
+        "Optical encoding and reconstruction can be optimized as one imaging system.",
+        "Different small lenses can contribute complementary spectral measurements.",
+        "A reconstruction without generative priors can reduce invented scene detail."
+      ],
+      "concepts": [
+        "Metasurface: a thin optical surface patterned at sub-wavelength scales.",
+        "Point-spread function: the blur pattern produced by a point of light.",
+        "Parallax: apparent viewpoint shifts between spatially separated lenses.",
+        "Broadband imaging: imaging across a continuous range of visible wavelengths.",
+        "Non-generative reconstruction: recovery constrained by measured data rather than image synthesis."
+      ]
+    },
+    "domain2": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "20–30 min",
+      "title": "Modern LLVM-based Compiler Autotuning for WCET Optimization",
+      "authors": "Gabriele Magnani, Davide Baroffio, Federico Reghenzani, Giovanni Agosta, and William Fornaciari",
+      "year": "2025",
+      "venue": "2025 IEEE Real-Time Systems Symposium (RTSS)",
+      "field": "Compiler autotuning and hard real-time systems",
+      "link": "https://doi.org/10.1109/RTSS66672.2025.00043",
+      "scholar": "https://scholar.google.com/scholar?q=Modern+LLVM-based+Compiler+Autotuning+for+WCET+Optimization",
+      "summary": "Lavinium explores LLVM optimization passes for worst-case execution time, selecting and ordering them separately for each function. The work shows that compiler settings tuned for average speed need not minimize a program’s estimated worst-case time.",
+      "problem": "Hard real-time systems must finish tasks within deadlines, so engineers care about a safe upper bound on execution time. Standard compiler levels are chosen for general performance and often average-case speed; they may leave a slower worst-case path in the generated program.",
+      "difficulty": "A compiler pass can speed one path while changing loops, code size, or cache behavior elsewhere. The number of pass combinations and orderings is large, and independently choosing a sequence for each function can interact through calls and shared compilation decisions.",
+      "idea": "Use static worst-case timing estimates to guide compiler tuning at function level. Lavinium searches both which LLVM optimization passes to apply and their order, then emits each function using the sequence with the lowest estimated WCET rather than applying one global O0–O3 recipe.",
+      "method": "The authors integrate LLVM’s pass manager with LLVMTA, a static WCET analyzer, in their Lavinium tool. It generates candidate pass sequences, estimates each function’s worst-case timing, and iteratively retains promising choices. They compare several search policies with standard compiler levels on Mälardalen and PolyBench benchmarks, then run selected binaries on a Renesas RISC-V microcontroller to measure worst-case observed time over repeated executions.",
+      "results": "At least one Lavinium policy beat the baseline estimated WCET in 32 of 36 benchmark cases; the paper reports results up to 69% lower than O3. On the RISC-V board, tuned sequences improved observed worst-case time on most tests, while two cases were 2–3% above the default strategy.",
+      "care": "The search is expensive: the authors report about 5–10 minutes to several hours per benchmark, making it a final implementation step rather than an everyday build. Static estimates depend on LLVMTA’s abstract machine model, and repeated hardware measurements show worst observed time, not a formal proof of the true hardware WCET.",
+      "learn": [
+        "Average-case optimization and worst-case optimization can prefer different code.",
+        "The order of compiler passes can matter as much as which passes are selected.",
+        "WCET-driven tuning is useful late in a real-time build flow despite its search cost."
+      ],
+      "concepts": [
+        "WCET: a conservative estimate of a program’s worst-case execution time.",
+        "Compiler pass: one transformation applied to an intermediate program.",
+        "Autotuning: automated search for a configuration that improves an objective.",
+        "Static timing analysis: timing analysis without running every possible execution.",
+        "WCOT: the longest execution time observed in a finite set of runs."
+      ]
+    },
+    "outside1": {
+      "content_type": "news feature",
+      "level": "accessible",
+      "reading_time": "10–15 min",
+      "title": "Why Does Laughter Have Such a Strange Power Over Us?",
+      "authors": "Kirsten Bell",
+      "year": "2025",
+      "venue": "Smithsonian Magazine (originally published by Sapiens)",
+      "field": "Social anthropology and human behavior",
+      "link": "https://www.smithsonianmag.com/science-nature/why-does-laughter-have-such-a-strange-power-over-us-180985999/",
+      "scholar": null,
+      "summary": "Anthropologist Kirsten Bell explains why laughter is more than a reaction to jokes: it can connect people, mark social rules, and unsettle them. The feature uses familiar examples to show how context changes what a laugh means.",
+      "problem": "People often treat laughter as a simple sign that something is funny. The article asks why the same sound can feel warm in a group, awkward when no one joins in, or disruptive when it challenges a social norm.",
+      "difficulty": "The topic spans biology, psychology, history and culture, but the feature is written for general readers. Its main challenge is to avoid reducing laughter to one universal purpose: social setting and audience change how people interpret it.",
+      "idea": "Read laughter as a social signal as well as a sound. Shared laughter can invite connection, while laughter that breaks expectations can expose a group’s boundaries or power relations; the context determines which meaning is most visible.",
+      "method": "Bell’s feature synthesizes cited psychological research on contagious laughter with observations about babies and other primates, plus historical and cultural examples. It is an accessible anthropology essay rather than a new experiment: the evidence comes from studies and cases used to compare laughter in different social settings.",
+      "results": "The article’s memorable lesson is that laughter can both bind people and disrupt social order. It is contagious and recognizable across settings, yet a laugh without a shared cue may be read as mechanical or unsettling; there is no single social meaning that fits every situation.",
+      "care": "This is a feature essay that interprets selected research and examples, not a systematic review or a definitive account of laughter’s evolution. Treat its broad social reading as a useful lens, and keep the author’s cultural examples distinct from experimentally tested findings.",
+      "learn": [
+        "Laughter often spreads through social contact even when no joke is involved.",
+        "Who laughs, and who is expected to join, changes the meaning of a laugh.",
+        "A behavior that brings groups together can also challenge their rules."
+      ],
+      "concepts": [
+        "Contagious behavior: an action that tends to prompt others to imitate it.",
+        "Social norm: an unwritten expectation about how people should behave.",
+        "Anthropology: the study of people, societies and cultures.",
+        "Context: the surrounding situation that changes how an action is understood."
+      ]
+    },
+    "outside2": {
+      "content_type": "explainer",
+      "level": "introductory",
+      "reading_time": "10–15 min",
+      "title": "Chocolate",
+      "authors": "Colorado State University Food Source Information",
+      "year": "n.d. (accessed 2026)",
+      "venue": "Colorado State University Food Source Information",
+      "field": "Food science",
+      "link": "https://www.chhs.colostate.edu/fsi/food-articles/complex-food/chocolate/",
+      "scholar": null,
+      "summary": "This university explainer follows cocoa beans from harvest to finished chocolate. It shows how fermentation, roasting, grinding, conching and tempering each change flavor, texture or safety.",
+      "problem": "Chocolate seems like a simple sweet, but a cocoa bean needs several biological and manufacturing steps before it becomes a smooth bar. The explainer answers what those stages do and where food-safety risks can enter.",
+      "difficulty": "The page is an introductory process guide with no specialized background required. The useful detail is that flavor and texture emerge in stages: microbes act during fermentation, roasting changes aroma, and later mixing and cooling shape the finished product.",
+      "idea": "Treat chocolate as a designed food process rather than a single ingredient. Fermentation develops flavor and color, roasting adds aroma, conching smooths particles, and tempering controls how the chocolate sets.",
+      "method": "The Colorado State University guide explains how chocolate is made by tracing cocoa from pod harvest through bean fermentation and drying, then through roasting, shelling, grinding, refining, conching and tempering. It also reviews hazards during farming and manufacturing, so its method is a process-based explainer rather than a new laboratory study.",
+      "results": "The page’s central lesson is that small process choices have distinct effects: fermentation supports flavor and color development, roasting enhances flavor, conching changes mouthfeel, and tempering prepares chocolate to cool into a stable molded form. Food safety needs attention across the chain.",
+      "care": "The guide summarizes common production stages and some older trade and outbreak examples; those historical figures should not be read as current market data. Recipes and factories vary, but the sequence is a clear beginner’s model of how processing shapes taste, texture and safety.",
+      "learn": [
+        "Microorganisms help create cocoa flavor during fermentation.",
+        "Conching reduces particle size and gives chocolate a smoother mouthfeel.",
+        "Food safety matters from cocoa harvesting through final processing."
+      ],
+      "concepts": [
+        "Cacao: the tropical tree whose pods contain cocoa beans.",
+        "Fermentation: microbes transform compounds in harvested beans.",
+        "Conching: mixing and refining that smooths chocolate particles.",
+        "Tempering: controlled heating and cooling before molding chocolate."
+      ]
+    }
+  },
+  "stocks": {
+    "us": [
+      {
+        "symbol": "AVGO",
+        "price": "$340.36",
+        "change": -0.44,
+        "reason": "2 Dec 2026 close: $340.36 (−0.44%); Yahoo Finance: https://finance.yahoo.com/quote/AVGO/history/",
+        "thesis": "Semiconductors plus infrastructure software give Broadcom exposure to AI networking and enterprise systems. Company overview: https://www.broadcom.com/company/about-us",
+        "risk": "AI infrastructure spending is cyclical, and large customer programs can make growth uneven."
+      },
+      {
+        "symbol": "GOOGL",
+        "price": "$291.63",
+        "change": -2.78,
+        "reason": "2 Dec 2026 close: $291.63 (−2.78%); Yahoo Finance: https://finance.yahoo.com/quote/GOOGL/history/",
+        "thesis": "Search advertising and Google Cloud make Alphabet a large-scale platform and cloud business. Investor information: https://abc.xyz/investor/",
+        "risk": "Search behavior, regulation and the cost of AI infrastructure could pressure margins or advertising economics."
+      },
+      {
+        "symbol": "GE",
+        "price": "$338.16",
+        "change": 0.34,
+        "reason": "2 Dec 2026 close: $338.16 (+0.34%); Charles Schwab: https://www.schwab.wallst.com/research/Public/Stocks/Summary?symbol=GE",
+        "thesis": "GE Aerospace combines aircraft engines with long-lived service relationships across installed fleets. Company overview: https://www.geaerospace.com/company",
+        "risk": "Engine delivery, maintenance capacity and airline or aircraft-maker schedules can shift revenue and costs."
+      }
+    ],
+    "india": [
+      {
+        "symbol": "LT",
+        "price": "₹4,110",
+        "change": -0.54,
+        "reason": "2 Dec 2026 NSE close: ₹4,110 (−0.54%); https://charting.in/stocks/lt",
+        "thesis": "L&T spans engineering, construction and manufacturing, making project execution central to its growth. Company overview: https://www.larsentoubro.com/corporate/about-lt-group/",
+        "risk": "Large projects expose margins and cash conversion to delays, cost overruns and working-capital needs."
+      },
+      {
+        "symbol": "HCLTECH",
+        "price": "₹1,395",
+        "change": -2.69,
+        "reason": "2 Dec 2026 NSE close: ₹1,395 (−2.69%); Choice India: https://choiceindia.com/stocks/hcl-technologies-ltd-share-price-history",
+        "thesis": "HCLTech combines IT services, software and engineering services for enterprise clients. Company overview: https://www.hcltech.com/about-us",
+        "risk": "Delayed client decisions, project pricing pressure or weaker discretionary technology budgets can slow growth."
+      },
+      {
+        "symbol": "MARUTI",
+        "price": "₹13,640",
+        "change": 0.29,
+        "reason": "2 Dec 2026 NSE close: ₹13,640 (+0.29%); https://charting.in/stocks/maruti",
+        "thesis": "Maruti Suzuki’s passenger-vehicle scale makes model mix and demand a useful window into India’s car market. Company overview: https://www.marutisuzuki.com/corporate/about-us",
+        "risk": "Competition, commodity costs and household affordability can affect volumes and per-vehicle margins."
+      }
+    ]
+  },
+  "earnings": {
+    "us": [
+      {
+        "symbol": "AVGO",
+        "company": "Broadcom Inc.",
+        "report_date": "2026-12-09",
+        "timing": "After market close",
+        "fiscal_period": "Q4 and full fiscal year 2026",
+        "why_watch": "Watch AI semiconductor revenue and the software outlook for evidence that infrastructure demand is broadening beyond a few large programs.",
+        "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+      },
+      {
+        "symbol": "COST",
+        "company": "Costco Wholesale Corporation",
+        "report_date": "2026-12-10",
+        "timing": "Time not confirmed",
+        "fiscal_period": "Q1 fiscal 2027",
+        "why_watch": "Comparable sales excluding fuel and foreign-exchange effects can help separate underlying member demand from price and currency movements.",
+        "link": "https://investor.costco.com/events-and-presentations/default.aspx"
+      },
+      {
+        "symbol": "ORCL",
+        "company": "Oracle Corporation",
+        "report_date": "2026-12-14",
+        "timing": "Time not confirmed",
+        "fiscal_period": "Q2 fiscal 2027",
+        "why_watch": "Cloud infrastructure growth and remaining performance obligations can indicate whether booked demand is converting into delivered capacity and revenue.",
+        "link": "https://investor.oracle.com/faq/default.aspx?print=1"
+      },
+      {
+        "symbol": "MU",
+        "company": "Micron Technology, Inc.",
+        "report_date": "2026-12-17",
+        "timing": "Time not confirmed",
+        "fiscal_period": "Q1 fiscal 2027",
+        "why_watch": "DRAM and high-bandwidth-memory mix, plus gross margin guidance, will show how much AI memory demand reaches company-wide earnings.",
+        "link": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+      }
+    ]
+  },
+  "takeaways": {
+    "remember": [
+      "The proposed women’s quota and seat expansion still need Rajya Sabha approval.",
+      "Delhi’s worst monitoring stations can diverge sharply from the citywide AQI.",
+      "A camera’s optics and reconstruction can be designed as one system.",
+      "Compiler settings that improve average speed can leave worst-case paths slower.",
+      "Laughter can create social bonds and mark who belongs in a moment.",
+      "Fermentation, conching and tempering shape different parts of chocolate’s flavor and texture.",
+      "The earnings calendar gives announced dates, not results or guaranteed release times."
+    ],
+    "explore": "Both the on-sensor camera and WCET compiler paper treat hardware and software choices as a coupled design problem: optical encoding changes the data a reconstruction receives, while compiler pass order changes the paths a timing analyzer must bound. A useful next investigation would profile a mobile-camera reconstruction stack against image quality, energy and worst-case latency, then ask which non-generative algorithm and compiler settings improve the full system rather than one metric in isolation."
+  }
+}
