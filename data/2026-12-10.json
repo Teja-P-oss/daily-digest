@@ -1,0 +1,306 @@
+{
+  "edition": {
+    "kind": "current",
+    "generated_on": "2026-12-10",
+    "note": "Early 10 December IST edition. News checked through 9 December; US prices are 9 December intraday snapshots at about 18:59 UTC (00:29 IST), not closing prices. Indian prices use the 9 December BSE close. Watchlists are observations, not recommendations."
+  },
+  "news": {
+    "india": [
+      {
+        "category": "Culture and governance",
+        "headline": "Cabinet approves a public-private partnership policy for protected heritage sites",
+        "summary": "The Cabinet approved the Heritage PPP policy on 9 December. It proposes private participation in visitor facilities and services at Centrally Protected Monuments, while conservation and regulatory responsibilities remain with government. Expanding ticketed sites from 144 to 500 is a phased policy objective, not a completed rollout.",
+        "why": "The practical test is whether contracts improve accessibility and visitor facilities while protecting conservation standards and public access. Private investment targets should be tracked separately from money actually committed.",
+        "link": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347434"
+      },
+      {
+        "category": "Education and skills",
+        "headline": "Four PM-SETU agreements cover ₹955 crore of ITI modernization projects",
+        "summary": "The skills ministry announced four shareholder agreements for Industrial Training Institute clusters in Odisha, Uttar Pradesh, and Jammu and Kashmir. The approved investment totals ₹955 crore and establishes arrangements for industry participation in upgrading vocational training.",
+        "why": "Industry involvement can help align training with actual equipment and employer needs. Completion, usable training capacity, and employment outcomes will tell more than the investment headline alone.",
+        "link": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347344"
+      },
+      {
+        "category": "Science",
+        "headline": "X-ray imaging reveals an extinct flower lineage preserved in Gujarat amber",
+        "summary": "Researchers at the Birbal Sahni Institute of Palaeosciences examined Umarsaria asahnii, a fossil flower and fruit from Middle Eocene amber in Kutch. Micro-CT imaging revealed internal structures suggesting an extinct lineage related to the mallow family, without a clear match to a living genus.",
+        "why": "Non-destructive imaging lets scientists examine delicate structures that would be difficult to expose physically. The fossil adds evidence about plant diversity and India’s ancient environments, rather than settling the entire evolutionary history.",
+        "link": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347506"
+      },
+      {
+        "category": "Infrastructure",
+        "headline": "Cabinet clears ₹5,451 crore Gumani–Malda Town railway capacity project",
+        "summary": "The approved third- and fourth-line project includes a new four-line bridge across the Ganga. It spans three districts in West Bengal and Jharkhand and adds about 59 km to the railway network. The government’s planned completion horizon is 2029–30.",
+        "why": "Extra tracks and a river crossing can remove capacity bottlenecks for both freight and passenger operations. These are planned benefits; construction progress and service reliability need subsequent verification.",
+        "link": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347444"
+      },
+      {
+        "category": "Society and worker safety",
+        "headline": "NAMASTE update reports worker identification, protective equipment, and health coverage",
+        "summary": "A 9 December ministry update reported 90,194 validated sewer and septic-tank workers and 88,222 protective-equipment kits as of 27 October. Health cards had reached 76,920 workers as of 18 September. The figures describe different reporting cutoffs, not new registrations completed today.",
+        "why": "Formal identification can make occupational protection and welfare delivery more accountable. Coverage counts should be read alongside the scheme’s larger goal of eliminating hazardous manual cleaning and preventing fatalities.",
+        "link": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347693"
+      }
+    ],
+    "world": [
+      {
+        "category": "Global health",
+        "headline": "WHO malaria report finds global 2025 milestones were missed",
+        "summary": "WHO’s 9 December report estimates 287 million malaria cases and 634,000 deaths in 2025. It says the global 2025 milestones were missed despite substantial longer-term gains. Funding gaps, conflict, extreme weather, and drug and insecticide resistance are among the pressures on control efforts.",
+        "why": "These are retrospective disease estimates, not a count of this week’s infections. The report points to the need to sustain prevention and treatment while adapting tools to local resistance and delivery constraints.",
+        "link": "https://www.who.int/publications/i/item/9789240127111"
+      },
+      {
+        "category": "Technology policy",
+        "headline": "EU designates AWS and Microsoft Azure as cloud gatekeepers under the DMA",
+        "summary": "The European Commission designated Amazon Web Services and Microsoft Azure on 8 December, following investigations begun in 2025. The companies have six months to comply with the relevant Digital Markets Act obligations. The Commission highlighted durable market positions and barriers to switching providers.",
+        "why": "Cloud portability and the cost of leaving a platform are becoming competition-policy questions. For engineering organizations, application architecture, data movement, and commercial licensing can all influence dependency.",
+        "link": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+      },
+      {
+        "category": "Environment",
+        "headline": "Reporting from Mexico highlights monitoring gaps around invasive species",
+        "summary": "A 9 December IPS investigation examined non-native species in Quintana Roo. Its analysis identified 119 species, with 65 recorded inside protected areas or other reserves. Records near a reserve do not alone prove a species has established itself there; the reporting distinguishes observed presence from ecological impact.",
+        "why": "Protected boundaries cannot by themselves stop biological invasions. Monitoring quality and early detection matter, and a species list is a starting point for risk assessment rather than a ranking of damage.",
+        "link": "https://www.globalissues.org/news/2026/12/09/44802"
+      },
+      {
+        "category": "Humanitarian affairs",
+        "headline": "Refugee Convention anniversary reporting examines the gap between legal protection and aid capacity",
+        "summary": "IPS reporting published on 9 December describes funding cuts and reduced field capacity at UNHCR as the Refugee Convention reaches 75 years. It reports that, as of September, the agency had received less than 35% of its $8.5 billion requirement for 2026, with effects on services for displaced people.",
+        "why": "A legal right and the operational ability to deliver protection are separate requirements. Funding figures carry a September cutoff and should not be presented as an audited final total for the year.",
+        "link": "https://www.globalissues.org/news/2026/12/09/44801"
+      }
+    ]
+  },
+  "papers": {
+    "domain1": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "25–30 min",
+      "title": "Real Image Denoising with Knowledge Distillation for High-Performance Mobile NPUs",
+      "authors": "Faraz Kayani, Sarmad Kayani, Asad Ahmed, Radu Timofte, and Dmitry Ignatov",
+      "year": "2026",
+      "venue": "arXiv:2605.03680",
+      "field": "ML image denoising and mobile NPU optimization",
+      "link": "https://arxiv.org/abs/2605.03680",
+      "scholar": "https://scholar.google.com/scholar?q=Real+Image+Denoising+with+Knowledge+Distillation+for+High-Performance+Mobile+NPUs",
+      "summary": "A teacher–student denoiser pairs image restoration with an operator set designed for mobile NPUs. Read it as an example of making the deployment backend part of model design.",
+      "problem": "A restoration model has to preserve texture while fitting a device’s actual execution path. A useful design review therefore needs quality, compatibility, and timing evidence together.",
+      "difficulty": "A compact graph can still be awkward to compile or execute. When evaluating a replacement block, ask whether its apparent arithmetic saving survives tensor conversions and accelerator boundaries.",
+      "idea": "Distill a large teacher into a student built from conventional convolutions, ReLU, and simple resampling. Training transfers restoration behavior into a more restricted deployable architecture.",
+      "method": "The student has 1.96M parameters and is exported through AI Edge Torch to TensorFlow Lite. AI Benchmark measures FP16 inference at 1088 × 1920 on the paper’s named Snapdragon 8 Elite and Dimensity 9500 platforms. Quality is evaluated separately at 2432 × 3200. Compare that split protocol with your intended camera workload before using its numbers.",
+      "results": "Reported NPU times are 46.1 ms and 34.0 ms respectively; held-out quality is 37.58 dB PSNR and 0.9098 SSIM. The undistilled student’s validation PSNR is 36.08 dB versus 37.66 dB after distillation at the same reported 46.1 ms runtime.",
+      "care": "Full HD inference timing does not establish end-to-end 8MP camera latency or energy efficiency. Also verify the exact Snapdragon generation: the later organizer report names 8 Elite Gen 5, while this paper says 8 Elite. Reproduce before adopting a device-specific claim. Energy per image and sustained thermal behavior are unreported.",
+      "learn": [
+        "Use distillation to improve quality within a deployable operator budget; inspect whether the inference graph actually changes.",
+        "Keep the quality-test resolution and runtime-test resolution in separate columns of your benchmark sheet.",
+        "For a reproduction, log delegate coverage, tensor layouts, warm-up, sustained temperature, and peak live memory as well as frame time.",
+        "Next experiment: hold training data and runtime graph fixed, then compare student training with and without teacher supervision."
+      ],
+      "concepts": [
+        "Knowledge distillation: train a smaller model using a stronger model’s outputs.",
+        "NPU compatibility: the backend must support the graph’s operators and tensor formats.",
+        "FP16: floating-point representation using 16 bits per value.",
+        "PSNR and SSIM: reference-based image-quality scores that complement visual checks."
+      ]
+    },
+    "domain2": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "25–30 min",
+      "title": "T-MAC: CPU Renaissance via Table Lookup for Low-Bit LLM Deployment on Edge",
+      "authors": "Jianyu Wei, Shijie Cao, Ting Cao, Lingxiao Ma, Lei Wang, Yanyong Zhang, and Mao Yang",
+      "year": "2025",
+      "venue": "EuroSys 2025",
+      "field": "CPU kernels and low-bit edge inference",
+      "link": "https://arxiv.org/abs/2407.00088",
+      "scholar": "https://scholar.google.com/scholar?q=T-MAC%3A+CPU+Renaissance+via+Table+Lookup+for+Low-Bit+LLM+Deployment+on+Edge",
+      "summary": "T-MAC turns low-bit weight computation into table lookups on ordinary CPUs. Its useful systems question is how to convert compressed storage into faster execution without paying a dequantization tax.",
+      "problem": "Reducing stored weight precision creates an opportunity, but a processor still needs a way to consume those values. Inspecting the weight file size alone cannot answer whether the execution path improves.",
+      "difficulty": "Replacing arithmetic with lookup changes the bottleneck. A table that saves multiplies but spills out of fast storage can lose its advantage; data layout becomes part of the computation.",
+      "idea": "Represent weights as bit planes and reuse small tables of activation combinations. A multi-bit product becomes a sequence of indexed partial sums, with table reuse amortizing precomputation.",
+      "method": "The implementation combines register-resident lookup tables, tiling, and table compression with CPU vector lookup instructions. The evaluation covers Apple M2 Ultra, Jetson AGX Orin, Surface Book 3, and Raspberry Pi 5 against llama.cpp. Follow one small matrix-vector example first, then inspect the implementation’s layout choices.",
+      "results": "For BitNet-b1.58-3B, the paper reports 30 tokens/s on one M2 Ultra core, 71 on eight cores, and about 11 on Raspberry Pi 5. Its Llama-2-7B 2-bit end-to-end comparison reports 2.8× speedup; these are workload-specific results.",
+      "care": "Treat the CPU, model, bit width, and baseline revision as part of each performance claim. For your own experiment, measure prompt processing separately from token generation and include table-building cost; a fast kernel does not settle whole-application latency.",
+      "learn": [
+        "Quantization needs a matching execution algorithm to turn storage savings into useful runtime savings.",
+        "Write out a four-element example: there are 16 possible one-bit sign patterns, so a small activation table can serve many weight groups.",
+        "Measure table size, register pressure, and reuse before concluding that replacing multiplication is beneficial.",
+        "Connect to today’s denoiser: in both cases, choose the graph or kernel around the hardware path you can actually execute."
+      ],
+      "concepts": [
+        "Weight-only quantization: compress weights while retaining higher-precision activations.",
+        "Bit plane: values formed from the same bit position across multiple weights.",
+        "Lookup table: precomputed results indexed by a compact input pattern.",
+        "Tiling: process small blocks to improve reuse in fast storage."
+      ]
+    },
+    "outside1": {
+      "content_type": "explainer",
+      "level": "introductory",
+      "reading_time": "10–15 min, including notes",
+      "title": "How Do You Know the Age of Fossils and Other Old Things?",
+      "authors": "National Institute of Standards and Technology",
+      "year": "2025",
+      "venue": "NIST — How Do You Measure It?",
+      "field": "Geology and the measurement of deep time",
+      "link": "https://www.nist.gov/how-do-you-measure-it/how-do-you-know-age-fossils-and-other-old-things",
+      "scholar": null,
+      "summary": "Natural radioactive decay provides clocks for objects far older than written records. The memorable idea is to choose a clock whose running speed fits the age you want to measure.",
+      "problem": "An old object rarely arrives with a date attached. To make an age meaningful, we need a physical process that changes predictably and a clear idea of which event started that process.",
+      "difficulty": "A clock suitable for human history may be unsuitable for Earth’s formation. The first question is therefore which material is being measured, and whether its natural clock covers the relevant timescale.",
+      "idea": "A half-life is the time in which half the radioactive atoms change into other atoms. Counting what remains provides a way to estimate elapsed time when the starting conditions are understood.",
+      "method": "The explainer uses carbon-14 for once-living material and uranium-based dating for much older minerals. Carbon intake stops at death, after which radioactive carbon decays. For a simple exercise, start with 100 imaginary parent atoms: 50 remain after one half-life and 25 after two. That sketch makes the clock’s nonlinear behavior easier to see.",
+      "results": "Carbon-14 has a half-life of about 5,730 years; uranium-238’s is about 4.47 billion years. NIST describes comparisons with tree rings and known historical objects as checks on carbon dating.",
+      "care": "Reading an age claim becomes easier when you ask what was dated and which clock was used. A fossil’s biological identity, the age of surrounding material, and the age of the Earth are different questions; avoid treating every date as a direct measurement of the same event.",
+      "learn": [
+        "Translate half-life into a halving sequence before reaching for an equation.",
+        "Ask which event starts the clock: death, mineral formation, or another physical change.",
+        "Look for independent checks rather than assuming that a precise-looking number validates itself."
+      ],
+      "concepts": [
+        "Isotope: a form of an element with a different neutron count.",
+        "Radioactive decay: unstable atoms transform over time.",
+        "Half-life: a fixed interval for a population to halve.",
+        "Radiometric dating: estimating age from radioactive change."
+      ]
+    },
+    "outside2": {
+      "content_type": "explainer",
+      "level": "accessible",
+      "reading_time": "10–15 min, including notes",
+      "title": "Good Sleep for Good Health",
+      "authors": "NIH News in Health",
+      "year": "2021",
+      "venue": "National Institutes of Health",
+      "field": "Sleep science and everyday behavior",
+      "link": "https://newsinhealth.nih.gov/2021/04/good-sleep-good-health",
+      "scholar": null,
+      "summary": "Healthy sleep has three dimensions: duration, quality, and regular timing. This short NIH guide explains why adding hours alone can miss the biological work sleep needs to accomplish.",
+      "problem": "We often reduce sleep to a single nightly number. That hides interruptions and irregular schedules, making it difficult to distinguish time allocated to sleep from a reliably refreshing sleep pattern.",
+      "difficulty": "A familiar experience can be hard to interpret: feeling better after one long night does not establish that repeated short nights have been fully offset. Everyday impressions and controlled comparisons answer different questions.",
+      "idea": "Treat sleep as an active biological process with several requirements. The useful reading lens is to keep duration, continuity, and schedule distinct, then examine the evidence behind each claim.",
+      "method": "NIH combines expert explanations with links to underlying studies. It describes a human comparison of repeated sleep restriction with and without weekend recovery, and a separate mouse study of waste clearance during sleep. Notice the species and the measured outcome before turning either finding into a broad claim about human health.",
+      "results": "The human study discussed in the guide found that weekend recovery did not prevent the measured metabolic disruption from repeated insufficient sleep. The brain-clearance example came from mice; it is not evidence that a particular sleep routine prevents dementia in people.",
+      "care": "The practical lesson is to examine the pattern, not chase a perfect nightly score. If reflecting on your own routine, keep observations separate from diagnosis; a short personal log cannot identify a medical cause or establish why a change occurred.",
+      "learn": [
+        "Distinguish time in bed, uninterrupted sleep, and a consistent schedule.",
+        "Read animal findings and human experiments as different kinds of evidence.",
+        "Ask whether a reported benefit concerns immediate alertness, memory, or a measured physiological outcome."
+      ],
+      "concepts": [
+        "Sleep duration: how much sleep occurs.",
+        "Sleep quality: whether sleep is continuous and refreshing.",
+        "Sleep regularity: consistency of timing across days.",
+        "Recovery sleep: extra sleep after a period of restriction."
+      ]
+    }
+  },
+  "stocks": {
+    "us": [
+      {
+        "symbol": "AAPL",
+        "price": "$351.49",
+        "change": -0.72,
+        "reason": "9 Dec intraday, 18:59:48 UTC; change versus prior close. Device ecosystem and services economics to study. Source: https://www.google.com/finance/quote/AAPL:NASDAQ",
+        "thesis": "Study how an installed device base can support recurring services revenue alongside periodic hardware replacement.",
+        "risk": "Premium-device demand, competitive products, regulation, and valuation can weaken the economics implied by that ecosystem."
+      },
+      {
+        "symbol": "MSFT",
+        "price": "$458.67",
+        "change": -3.82,
+        "reason": "9 Dec intraday, 18:59:49 UTC; change versus prior close. Cloud investment and monetization watch. Source: https://www.google.com/finance/quote/MSFT:NASDAQ",
+        "thesis": "Track whether cloud and AI usage generate enough durable gross profit to justify infrastructure investment and distribution advantages.",
+        "risk": "Capital intensity, uncertain AI returns, competing platforms, and cloud regulation can pressure returns."
+      },
+      {
+        "symbol": "NVDA",
+        "price": "$132.15",
+        "change": 1.76,
+        "reason": "9 Dec intraday, 18:59:50 UTC; change versus prior close. Accelerator-platform economics to study. Source: https://www.google.com/finance/quote/NVDA:NASDAQ",
+        "thesis": "Evaluate the combination of accelerator hardware, software tooling, and networking as a system rather than judging only chip specifications.",
+        "risk": "Customer concentration, export restrictions, custom accelerators, and rapid investment cycles can alter demand and margins."
+      }
+    ],
+    "india": [
+      {
+        "symbol": "HCLTECH",
+        "price": "₹1,603.00",
+        "change": 3.41,
+        "reason": "9 Dec BSE close; IT services demand and delivery margins. Source: https://www.livemint.com/market/market-stats/stocks-hcl-technologies-share-price-nse-bse-s0003045",
+        "thesis": "Study how engineering, infrastructure, and software services convert customer technology spending into recurring delivery work.",
+        "risk": "Discretionary spending delays, pricing pressure, wage costs, and currency movements can weaken growth or margins."
+      },
+      {
+        "symbol": "INFY",
+        "price": "₹1,251.30",
+        "change": 1.73,
+        "reason": "9 Dec BSE close; enterprise transformation execution watch. Source: https://www.sharemart.co.in/markets/MarketSnapshot.aspx?Exchg=BSE&Grp=BSE_SENSEX&id=10&popt=Vol",
+        "thesis": "Assess whether large enterprise transformation work produces sustained revenue and cash generation as customers change their technology priorities.",
+        "risk": "Project deferrals, client budget pressure, competition, and changing automation economics can affect the delivery model."
+      },
+      {
+        "symbol": "POWERGRID",
+        "price": "₹267.80",
+        "change": 1.98,
+        "reason": "9 Dec BSE close; transmission investment and execution watch. Source: https://www.livemint.com/market/market-stats/stocks-power-grid-corporation-of-india-share-price-nse-bse-s0003068",
+        "thesis": "Study how grid expansion becomes commissioned assets and regulated earnings, including the timing between investment and recovery.",
+        "risk": "Construction delays, financing costs, counterparty payments, and regulatory changes can reduce expected returns."
+      }
+    ]
+  },
+  "earnings": {
+    "us": [
+      {
+        "symbol": "COST",
+        "company": "Costco Wholesale",
+        "report_date": "2026-12-10",
+        "timing": "Time not confirmed",
+        "fiscal_period": "Q1 fiscal 2027",
+        "why_watch": "Investor relations confirms results and the earnings call on 10 December; the retrieved listing does not specify release time. Watch membership-fee income and merchandise margins to see how sales growth converts into profit.",
+        "link": "https://investor.costco.com/events-and-presentations/default.aspx"
+      },
+      {
+        "symbol": "ACN",
+        "company": "Accenture",
+        "report_date": "2026-12-17",
+        "timing": "Before market open",
+        "fiscal_period": "Q1 fiscal 2027",
+        "why_watch": "The release precedes an 08:00 ET call. Watch new bookings and the revenue outlook for evidence that enterprise AI projects are becoming sustained consulting and managed-services spending.",
+        "link": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
+      },
+      {
+        "symbol": "NKE",
+        "company": "NIKE",
+        "report_date": "2026-12-17",
+        "timing": "After market close",
+        "fiscal_period": "Q2 fiscal 2027",
+        "why_watch": "Release planned around 13:15 PT. Watch gross margin and inventory together: improving sales are more valuable when they do not rely on heavier discounting or leave excess stock.",
+        "link": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
+      },
+      {
+        "symbol": "MU",
+        "company": "Micron Technology",
+        "report_date": "2026-12-17",
+        "timing": "Time not confirmed",
+        "fiscal_period": "Q1 fiscal 2027",
+        "why_watch": "The company confirms a 14:30 Mountain earnings call; the announcement does not specify release time. Watch gross-margin guidance and memory supply commitments for the balance between AI demand and investment.",
+        "link": "https://micron.gcs-web.com/node/51226/pdf"
+      }
+    ]
+  },
+  "takeaways": {
+    "remember": [
+      "Hardware-efficient imaging needs an executable operator set and measured device behavior; parameter count alone is insufficient.",
+      "The denoiser reports Full HD runtime and higher-resolution quality separately. Neither number establishes end-to-end camera-pipeline performance.",
+      "T-MAC illustrates how changing the computation to suit CPU lookup and storage capabilities can make low-bit weights useful in practice.",
+      "Choose a radiometric clock to fit the material and timescale, and identify the physical event that starts it.",
+      "Sleep duration, continuity, and schedule are separate dimensions; mouse findings and human outcomes also need separate interpretation.",
+      "Policy announcements, approved investment, completed infrastructure, and measured public benefit are different stages of delivery.",
+      "News statistics and market prices need explicit cutoffs: an intraday US quote is not a completed-session close."
+    ],
+    "explore": "Connect the denoiser and T-MAC through one question: what does the hardware actually spend time moving or converting? Build a small comparison sheet for a camera workload with columns for supported operators, tensor layout, precision, live activation memory, conversion cost, image quality, and sustained latency. First profile a deployable FP16 convolutional baseline, then try one change such as distillation or a lower-bit kernel. Keep input resolution and measurement conditions fixed, and report kernel gains separately from whole-pipeline gains. The useful outcome is a quality-versus-latency curve with traceable assumptions, not a single attractive speedup."
+  }
+}
