@@ -23,4 +23,6 @@ path is reserved for the on-demand GitHub Action and uses `OPENAI_API_KEY`. Do n
 partial updates on failure. When generating several advance editions, check the existing archive so
 learning picks, knowledge briefs, company lessons, and earnings-calendar entries do not repeat across
 adjacent days. Follow the brief's one-anchor-plus-one-adjacent topic rotation instead of defaulting
-both inside slots to RAW/ISP.
+both inside slots to RAW/ISP. The daily `domain1` anchor must cover ML-based image/video processing
+with concrete hardware optimization and clearly qualified hardware-performance evidence, as specified
+in the brief; keep `domain2` on a different interest track.

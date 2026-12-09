@@ -4,6 +4,11 @@ A static, searchable daily research and general-news briefing deployed through V
 two independent generation paths: Codex through a ChatGPT subscription on the Mac, or the OpenAI API
 through an on-demand GitHub Action.
 
+Every edition includes one hardware-optimized ML image/video-processing research paper in the first
+inside-domain slot. Its notes cover the target hardware, optimization, measured efficiency and image
+quality, and deployment limits. The second inside-domain paper rotates through a different engineering
+track. Both generation paths use `DIGEST_BRIEF.md` for this daily learning mix.
+
 ## Option 1: Generate from the Mac with ChatGPT/Codex
 
 The one-command path is:

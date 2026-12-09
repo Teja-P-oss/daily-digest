@@ -33,10 +33,21 @@ key ideas well enough that Teja learns the core contribution even when he skips 
 The inside-domain pair must feel related to Teja's interests without collapsing into an ISP feed.
 Use a deliberate **one anchor + one adjacent** mix:
 
-- `domain1` is one strong research paper from the camera/imaging/vision side of Teja's interests:
-  computational photography, image or video processing, HDR, denoising, super-resolution, computer
-  vision, camera systems, or ISP architecture. RAW/ISP is allowed, but it is only one part of this
-  track—not the automatic topic every day.
+- `domain1` must be one research paper every day on ML-based image or video processing optimized
+  for hardware. Rotate across denoising, super-resolution, enhancement, HDR, deblurring,
+  computational photography, and related imaging tasks. Select work with a concrete hardware
+  optimization: hardware-aware architecture/search, quantization, pruning, distillation for device
+  deployment, operator fusion, tiling, memory/bandwidth reduction, or accelerator co-design.
+  Prefer measured results on mobile/edge CPUs, GPUs, NPUs, DSPs, FPGAs, or ASICs. A small model or
+  low FLOP count alone does not establish hardware efficiency; if measurements are simulated or
+  limited to a desktop GPU, state that limitation explicitly. RAW/ISP is one possible subtopic,
+  not the automatic choice.
+  Use the existing notes fields to teach both the ML contribution and its hardware tradeoffs:
+  name the target device/backend and reported precision/input size when available in `method`;
+  give verified latency, throughput, memory, bandwidth, or energy evidence alongside image quality
+  and the comparison baseline in `results`; explain deployment constraints and practical lessons
+  in `care` and `learn`. Mark unreported measurements as unreported, never invent them, and do not
+  equate parameter/FLOP savings with measured latency or energy savings.
 - `domain2` is one research paper from a different interest track: mobile SoCs, semiconductor or DPU
   architecture, hardware acceleration, edge AI, embedded systems, memory/bandwidth optimization,
   power optimization, C/C++ systems, video codecs, or efficient ML deployment. Do not select a
