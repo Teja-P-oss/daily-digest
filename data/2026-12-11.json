@@ -1,0 +1,310 @@
+{
+  "edition": {
+    "kind": "current",
+    "generated_on": "2026-12-11",
+    "note": "Current issue for 11 December 2026, prepared shortly after the date began in Asia/Kolkata. Market figures use the latest completed sessions: India 10 Dec and US 9 Dec."
+  },
+  "news": {
+    "india": [
+      {
+        "category": "Policy & AI",
+        "headline": "RBI issues voluntary responsible-AI guidance for finance",
+        "summary": "The Reserve Bank released its 2026 Responsible Adoption of AI guidance for the financial sector on Dec 10. It calls for board-approved AI policies, clear accountability and customer safeguards, with controls for autonomous systems.",
+        "why": "Though voluntary, the guidance may shape how banks and service providers document, supervise and intervene in AI-assisted decisions.",
+        "link": "https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13782"
+      },
+      {
+        "category": "Diplomacy",
+        "headline": "Modi begins four-country visit spanning Europe and North America",
+        "summary": "The Prime Minister's Dec 10 departure statement set a Dec 10–17 itinerary for the Czech Republic, Canada, the United States and Belgium; the Canada leg is scheduled for Dec 11–12.",
+        "why": "The trip creates live tests for India's outreach across trade, technology, energy and security, alongside its scheduled participation in the Miami G20 summit.",
+        "link": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347800&lang=2&reg=48"
+      },
+      {
+        "category": "Trade & Infrastructure",
+        "headline": "Cabinet clears India–Myanmar coastal shipping agreement",
+        "summary": "On Dec 9, the Union Cabinet approved signing and ratifying an agreement to ease cargo movement and shipping procedures. The framework provides for a joint shipping committee and reciprocal port access under each country's laws.",
+        "why": "A coastal route could add a maritime trade link with Myanmar, although operational benefits depend on implementation and conditions in the region.",
+        "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347690&lang=1&reg=3"
+      },
+      {
+        "category": "Governance",
+        "headline": "Chhattisgarh Assembly ratifies constitutional amendment bill",
+        "summary": "The state assembly ratified the Constitution (132nd Amendment) Bill, 2026, linked to women's reservation and delimitation. Akashvani reports this makes it the tenth state assembly to ratify the bill.",
+        "why": "The proposal links the reserved-seat framework to delimitation, so state ratifications are part of the constitutional process before the changes can proceed.",
+        "link": "https://newsonair.gov.in/chhattisgarh-assembly-ratifies-constitution-132nd-amendment-bill-on-womens-reservation-and-delimitation/"
+      },
+      {
+        "category": "Weather",
+        "headline": "IMD warns of heavy snow and severe cold in Himachal Pradesh",
+        "summary": "IMD's Dec 10 subdivision warning listed heavy snow and severe cold-day conditions for Himachal Pradesh on Dec 10 and 11, with cold-day conditions on Dec 12.",
+        "why": "The warning matters for mountain travel and local services; it is specific to Himachal Pradesh and should not be read as a broad all-India forecast.",
+        "link": "https://mausam.imd.gov.in/imd_latest/contents/subdivisionwise-warning_mc.php?id=3"
+      }
+    ],
+    "world": [
+      {
+        "category": "Society & Misinformation",
+        "headline": "WhatsApp hoax helped spark deadly unrest in Indonesia's Papua",
+        "summary": "A false audio message claiming 18 Papuan students had died after a dormitory attack spread on WhatsApp, followed by protests and violence across five provinces. AP reports more than 60 deaths and over 11,100 people displaced.",
+        "why": "The account shows how an unverified claim can amplify existing grievances and trigger rapid violence, creating urgent verification and civilian-protection challenges.",
+        "link": "https://apnews.com/article/adc2ccbd8a9d48069afa2f2c886baae3"
+      },
+      {
+        "category": "Economy",
+        "headline": "US November inflation eases year-on-year, but household costs stay high",
+        "summary": "The consumer price index rose 3.7% from a year earlier in November, down from about 4% in October. Food and rent rose, while an 8.6% monthly fall in gasoline prices pulled the headline index down 0.1%.",
+        "why": "The mix matters to households and the Federal Reserve: slower headline inflation does not remove persistent pressure in frequently purchased essentials.",
+        "link": "https://apnews.com/article/91b06fd7c2ed9c66f1bc146f8c0138eb"
+      },
+      {
+        "category": "Geopolitics & Security",
+        "headline": "North Korea fires missiles toward sea for second straight day",
+        "summary": "South Korea's military said several ballistic missiles traveled more than 900 kilometers toward North Korea's eastern waters on Thursday, following a similar test on Wednesday. Japan also detected a suspected launch.",
+        "why": "Back-to-back launches add pressure to regional deterrence talks; attribution matters because North Korean state media had not confirmed the tests at publication.",
+        "link": "https://apnews.com/article/08f76b191dc72a9a1fd33fee04b91cbd"
+      },
+      {
+        "category": "Health & Humanitarian",
+        "headline": "WHO chief seeks a truce to reach eastern Congo Ebola-hit areas",
+        "summary": "WHO chief Tedros urged the UN Security Council to demand at least a six-month truce, saying insecurity is obstructing response to the worsening outbreak. AP reported WHO had verified 119 attacks on health workers and facilities since May.",
+        "why": "Health teams need secure access to treat patients and protect communities; the report also cites late case detection and misinformation as response barriers.",
+        "link": "https://apnews.com/article/acdcbabd36a5d450cea2a2efb2dbe17d"
+      },
+      {
+        "category": "Diplomacy & Intelligence",
+        "headline": "Canada plans a foreign intelligence service focused on overseas affairs",
+        "summary": "Prime Minister Mark Carney said Canada will create a service to gather intelligence abroad on trade, diplomacy and global politics. AP notes the existing CSIS mandate has generally limited broader foreign-intelligence collection to work inside Canada.",
+        "why": "The move signals a shift toward treating economic intelligence as a state capability and raises questions about oversight, scope and international cooperation.",
+        "link": "https://apnews.com/article/883f228117da408785da5c1130d64811"
+      }
+    ]
+  },
+  "papers": {
+    "domain1": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "25–35 min",
+      "title": "MobileDeblurNet: lightweight and efficient image deblurring using a modified ShuffleNet backbone",
+      "authors": "Arti Ranjan, Rajiv Kumar Nath",
+      "year": "2026",
+      "venue": "Scientific Reports",
+      "field": "Mobile image deblurring and edge vision",
+      "link": "https://doi.org/10.1038/s41598-026-80861-y",
+      "scholar": "https://scholar.google.com/scholar?q=MobileDeblurNet%3A+lightweight+and+efficient+image+deblurring+using+a+modified+ShuffleNet+backbone",
+      "summary": "MobileDeblurNet pairs a modified ShuffleNet encoder–decoder with blur-conditioned dynamic attention to recover detail from spatially varying motion blur. The authors combine benchmark quality with Snapdragon NPU, Jetson and phone-CPU measurements, including INT8 speed, memory and energy results.",
+      "problem": "Motion blur varies across an image: camera shake or moving objects can smear edges and background differently, so fixed sharpening or static attention can mis-handle both. Heavy restoration networks may score well but exceed mobile latency, memory and power budgets. This work aims to recover local blur while remaining fast on real devices.",
+      "difficulty": "Intermediate: follow an encoder–decoder, channel and spatial attention, and the role of blur maps. The authors explain these parts, but interpreting PSNR, SSIM, LPIPS, quantization and cross-dataset tests takes some computer-vision background. It is easier to start with the model diagram and deployment tables, then return to the loss equations.",
+      "idea": "Estimate two simple descriptors at each location—blur strength and orientation—and feed them into attention gates so features are refined where smear is strongest. A dynamic residual blend and uncertainty-weighted loss restrain updates where the input does not support a confident reconstruction.",
+      "method": "The team trains a modified ShuffleNet restoration network on GoPro, REDS and RealBlur datasets, using 256 × 256 training crops, blur estimation, Dynamic Attention Blocks and an uncertainty-aware loss. For deployment it exports to TensorFlow Lite 2.16 through NNAPI on the Snapdragon 8 Gen 3 Galaxy S24 Hexagon NPU, testing FP16 and post-training INT8. Reported on-device values are medians from 200 batch-one 1280 × 720 runs after 20 warm-ups; the authors also profile memory and power, a Jetson Orin Nano and a four-thread phone CPU.",
+      "results": "On GoPro, the paper reports 33.42 dB PSNR, 0.965 SSIM and 0.082 LPIPS; against its Restormer comparison this is +1.24 dB and 20% lower LPIPS. On the Snapdragon NPU at 720p, FP16 runs at 41 ms/24.4 FPS, 146 MB and 148 mJ; INT8 runs at 27 ms/37 FPS, 98 MB and 84 mJ. INT8 quality is 33.21 dB, a 0.21 dB PSNR drop; the NAFNet-32 FP16 reference is 164 ms and 836 mJ.",
+      "care": "Separate synthetic GoPro scores from real-scene generalization: a GoPro-trained model scores 29.68 dB on RealBlur-J without fine-tuning. The authors identify saturated night lights, mixed motion and defocus, long blur and sensor noise as failure cases. Full-resolution FP16 is below a 30-FPS target, while INT8 exceeds it in these reported runs. Results come from one phone NPU and do not guarantee the same outcome in another camera stack.",
+      "learn": [
+        "Spatially varying blur needs local cues: one image can contain regions with different smear strength and direction.",
+        "The Dynamic Attention Block uses predicted blur descriptors to condition channel and spatial feature gates.",
+        "On-device evidence includes latency, memory and energy; the paper reports medians over 200 runs rather than relying on GMACs alone.",
+        "INT8 changes the full deployment tradeoff: here it cuts latency and memory while costing 0.21 dB GoPro PSNR."
+      ],
+      "concepts": [
+        "Image deblurring",
+        "Spatially varying motion blur",
+        "Dynamic attention",
+        "ShuffleNet",
+        "Post-training quantization",
+        "PSNR, SSIM and LPIPS"
+      ]
+    },
+    "domain2": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "30–40 min",
+      "title": "Occamy: A 432-Core Dual-Chiplet Dual-HBM2E 768-DP-GFLOP/s RISC-V System for 8-to-64-bit Dense and Sparse Computing in 12nm FinFET",
+      "authors": "Paul Scheffler, Thomas Benz, Viviane Potocnik, Tim Fischer, Luca Colagrande, Nils Wistoff, Yichao Zhang, Luca Bertaccini, Gianmarco Ottavi, Manuel Eggimann, Matheus Cavalcante, Gianna Paulin, Frank K. Gürkaynak, Davide Rossi, Luca Benini",
+      "year": "2025",
+      "venue": "IEEE Journal of Solid-State Circuits",
+      "field": "RISC-V architecture, chiplets and sparse computing",
+      "link": "https://doi.org/10.1109/JSSC.2025.3529249",
+      "scholar": "https://scholar.google.com/scholar?q=Occamy%3A+A+432-Core+Dual-Chiplet+Dual-HBM2E+768-DP-GFLOP%2Fs+RISC-V+System+for+8-to-64-bit+Dense+and+Sparse+Computing+in+12nm+FinFET",
+      "summary": "Occamy is a silicon-demonstrated 432-core RISC-V dual-chiplet system with two HBM2E stacks that handles dense arithmetic and irregular sparse work across 8-to-64-bit formats. Its central lesson is architectural balance: streaming units and a hierarchical interconnect aim to keep compute units busy when memory access patterns scatter.",
+      "problem": "Machine-learning and scientific workloads mix dense matrix operations with sparse graphs and stencil patterns. General CPUs and GPUs can execute both, but irregular address calculation and data movement often leave floating-point units idle. The design goal is a flexible silicon system that sustains dense performance while adding efficient mechanisms for sparse work.",
+      "difficulty": "Intermediate systems reading: the paper assumes familiarity with RISC-V cores, floating-point units, chiplets, HBM and sparse matrix operations. It is manageable if you first read the block diagram and workload definitions, then compare utilization and throughput results. Keep peak specifications separate from the measured utilization on each benchmark.",
+      "idea": "Pair general-purpose RISC-V compute with small in-core streaming units that accelerate indirection-heavy sparse operations. A latency-tolerant hierarchical network and two HBM2E stacks provide data paths for the dual-chiplet package, while multi-precision arithmetic lets one system cover both dense and sparse workloads.",
+      "method": "The authors implement a 432-core, dual-chiplet RISC-V system whose compute chiplets use 12 nm FinFET and whose passive interposer uses 65 nm technology. The design supports FP8 through FP64, dual HBM2E memory, a hierarchical latency-tolerant interconnect and in-core streaming units for sparse operations. They evaluate silicon using dense linear algebra, stencils, sparse-dense and sparse-sparse kernels, plus large-language-model and graph-convolution inference workloads.",
+      "results": "The silicon reports 89% floating-point-unit utilization on dense linear algebra and 83% on stencil codes; sparse-dense linear algebra reaches 42%. Sparse-sparse work reaches up to 187 GCOMP/s at 17.4 GCOMP/s/W. For inference, reported FPU utilization reaches 75% on dense LLM work and 54% on graph-sparse GCN work. These workload-specific results are more informative than the 768-DP-GFLOP/s peak alone.",
+      "care": "This is a research chip for mixed HPC and ML workloads, not a mobile accelerator. Utilization varies substantially with the access pattern, and the headline peak rate is not a universal application throughput. The chiplets are implemented in 12 nm and the interposer in 65 nm; sparse-sparse throughput uses GCOMP/s, so do not compare it directly with floating-point GFLOP/s without matching operation definitions.",
+      "learn": [
+        "Sparse workloads waste compute when address generation and data movement dominate arithmetic.",
+        "Occamy adds streaming units for sparse operations while keeping general RISC-V compute for flexible workloads.",
+        "Two HBM2E stacks and a hierarchical interconnect are part of the system architecture, not incidental packaging details.",
+        "Report FPU utilization and energy-normalized throughput by workload; peak FLOP/s alone hides the dense–sparse gap."
+      ],
+      "concepts": [
+        "RISC-V manycore",
+        "Chiplet integration",
+        "HBM2E",
+        "Sparse linear algebra",
+        "Streaming units",
+        "FPU utilization",
+        "Stencil computation"
+      ]
+    },
+    "outside1": {
+      "content_type": "explainer",
+      "level": "introductory",
+      "reading_time": "10–15 min",
+      "title": "What Is a Black Hole?",
+      "authors": "NASA Space Place",
+      "year": "2022",
+      "venue": "NASA Space Place",
+      "field": "Astronomy",
+      "link": "https://spaceplace.nasa.gov/black-holes/en/",
+      "scholar": null,
+      "summary": "NASA Space Place explains a black hole through its defining boundary: gravity is so strong that even light cannot escape. Its short illustrated account introduces the event horizon and describes how some black holes form from collapsing stars.",
+      "problem": "The page answers a basic curiosity question: what makes a black hole different from an ordinary dark object, and how can one form? It uses plain language and a visual explanation rather than equations or specialist astrophysics.",
+      "difficulty": "Introductory and aimed at younger readers. No physics background is needed: follow the simple idea that light has a speed limit and that gravity can prevent it from leaving a region. The animation and transcript make this a quick first pass into astronomy.",
+      "idea": "A black hole looks black because light that crosses its event horizon cannot get back out to an observer. Think of the horizon as a one-way boundary around a region of extreme gravity, not as a solid surface.",
+      "method": "NASA Space Place teaches the idea with a short narrative, an animation and a transcript. It uses a simple gravitational-escape picture to connect the event horizon with why light cannot reach us, then gives a brief account of stellar collapse as one way black holes form.",
+      "results": "The memorable lesson is that the event horizon defines the boundary beyond which light cannot escape, which explains the black hole's darkness. The page also shows how gravitational effects provide a useful way to reason about an object that cannot be seen by its own emitted light.",
+      "care": "This is a child-friendly overview, not a technical treatment of general relativity or observational methods. Its language about a singularity is simplified; focus on the event horizon and escape of light as the core takeaway, then use NASA's linked resources for a deeper look at how scientists study black holes.",
+      "learn": [
+        "An event horizon is the boundary past which light cannot escape to a distant observer.",
+        "Black holes can form when some stars collapse at the end of their lives.",
+        "A black hole's darkness comes from trapped light, not from a dark solid surface."
+      ],
+      "concepts": [
+        "Black hole",
+        "Gravity",
+        "Event horizon",
+        "Stellar collapse"
+      ]
+    },
+    "outside2": {
+      "content_type": "explainer",
+      "level": "introductory",
+      "reading_time": "10–15 min",
+      "title": "How is money created?",
+      "authors": "Bank of England",
+      "year": "n.d.",
+      "venue": "Bank of England Explainers",
+      "field": "Economics and money",
+      "link": "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+      "scholar": null,
+      "summary": "The Bank of England explains how most money in the UK economy is created as electronic deposits when commercial banks lend. It distinguishes money from wealth and describes how repayment removes the deposit created by a loan.",
+      "problem": "People often imagine money is created mainly by a central bank printing notes. This explainer answers where everyday account balances come from and why lending can add deposits without creating wealth or removing the constraints banks face.",
+      "difficulty": "Introductory: the central example is a bank lending £100 and crediting a customer's account. You do not need accounting knowledge to follow the simple balance-sheet idea; the page introduces reserves and bank capital only after the basic transaction is clear.",
+      "idea": "When a commercial bank makes a loan, it normally creates a matching deposit in the borrower's account. Repaying principal reverses that accounting entry: the deposit money is removed as the debt falls, so the borrower has less cash and less debt rather than an automatic change in wealth.",
+      "method": "The central bank uses a step-by-step £100 loan example, then summarizes the UK's money types and explains limits on lending. It connects deposit creation to bank capital rules and to transfers between banks that require settlement using central-bank reserves.",
+      "results": "The page's principal lesson is that commercial-bank lending creates much of the money people use as account balances. It estimates that bank deposits make up about 79% of UK money, reserves about 18%, and notes and coins about 3%, while emphasizing that regulation and settlement needs constrain lending.",
+      "care": "The percentages and institutional details describe the UK monetary system, not every country's rules. The explainer is a clear accounting model rather than a forecast of credit growth or an argument that banks can lend without limits; capital, settlement liquidity, borrower demand and regulation all matter.",
+      "learn": [
+        "A bank loan can create a matching deposit in the customer's account.",
+        "Repayment removes deposit money alongside the borrower's debt; money creation is not the same as creating wealth.",
+        "Bank capital rules and the need to settle payments between banks constrain lending.",
+        "The UK's money supply includes bank deposits, central-bank reserves, and notes and coins."
+      ],
+      "concepts": [
+        "Bank deposits",
+        "Commercial-bank lending",
+        "Central-bank reserves",
+        "Bank capital",
+        "Money versus wealth"
+      ]
+    }
+  },
+  "stocks": {
+    "us": [
+      {
+        "symbol": "AAPL",
+        "price": "$352.27",
+        "change": -0.5,
+        "reason": "Dec 9 US close, latest completed session: $352.27, down 0.50%; a device-and-services ecosystem read-through. Source: https://www.financecharts.com/stocks/AAPL/summary/price",
+        "thesis": "Apple's integrated hardware, software and services model supports recurring monetization and customer retention; watch whether upgrades and services can sustain growth.",
+        "risk": "A slower replacement cycle, services regulation or weaker ecosystem engagement could pressure growth and margins."
+      },
+      {
+        "symbol": "MSFT",
+        "price": "$457.89",
+        "change": -3.98,
+        "reason": "Dec 9 US close, latest completed session: $457.89, down 3.98%; read-through on cloud and AI spending expectations. Source: https://www.zacks.com/stock/news/3043416/microsoft-msft-stock-dips-while-market-gains-key-facts",
+        "thesis": "Cloud, productivity software and developer tools give Microsoft several routes to monetize AI; watch commercial cloud growth against infrastructure spending.",
+        "risk": "AI capital spending may outpace paid usage; cloud competition, execution and regulatory scrutiny can temper returns."
+      },
+      {
+        "symbol": "NVDA",
+        "price": "$132.82",
+        "change": 2.28,
+        "reason": "Dec 9 US close, latest completed session: $132.82, up 2.28%; tracks appetite for AI accelerator spending. Source: https://finance.yahoo.com/quote/NVDA/history/",
+        "thesis": "A full-stack accelerator platform links GPUs, interconnects and software for data-center AI; demand depends on continued customer build-out.",
+        "risk": "Export controls, in-house accelerators, supply concentration or a slower capital-spending cycle could weaken growth and pricing."
+      }
+    ],
+    "india": [
+      {
+        "symbol": "RELIANCE",
+        "price": "₹1,278.80",
+        "change": -3.47,
+        "reason": "Dec 10 NSE close, latest completed Indian session: ₹1,278.80, down 3.47%. Source: https://www.ndtvprofit.com/stocks/reliance-industries-ltd-share-price-RELIANCE",
+        "thesis": "Energy, retail, telecom and digital businesses diversify earnings, while Jio and consumer operations offer longer-run growth levers.",
+        "risk": "Large capital needs, energy-price swings, regulation and execution across varied businesses create material downside risk."
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "price": "₹2,000.00",
+        "change": -1.53,
+        "reason": "Dec 10 NSE close, latest completed Indian session: ₹2,000.00, down 1.53%. Source: https://economictimes.indiatimes.com/bharti-airtel-ltd/stocks/companyid-2718.cms",
+        "thesis": "India telecom exposure benefits if data usage and tariff realization support average revenue per user and returns on network investment.",
+        "risk": "Spectrum costs, network capex, pricing competition, regulation and leverage can limit cash generation."
+      },
+      {
+        "symbol": "TCS",
+        "price": "₹2,670.10",
+        "change": -0.85,
+        "reason": "Dec 10 NSE close, latest completed Indian session: ₹2,670.10, down 0.85%. Source: https://www.valueresearchonline.com/stocksreport/44811/tata-consultancy-services-ltd/",
+        "thesis": "Global IT services and large client relationships provide recurring transformation, outsourcing and cloud work.",
+        "risk": "Client budget caution, currency swings, competition and automation may pressure growth or labor-based delivery economics."
+      }
+    ]
+  },
+  "earnings": {
+    "us": [
+      {
+        "symbol": "ACN",
+        "company": "Accenture",
+        "report_date": "2026-12-17",
+        "timing": "Time not confirmed",
+        "fiscal_period": "Q1 FY2027",
+        "why_watch": "Watch bookings and AI-related revenue commentary against consulting demand and client spending priorities.",
+        "link": "https://investor.accenture.com/investor-resources/investor-faqs"
+      },
+      {
+        "symbol": "NKE",
+        "company": "NIKE, Inc.",
+        "report_date": "2026-12-17",
+        "timing": "After market close",
+        "fiscal_period": "Q2 FY2027",
+        "why_watch": "Watch North America and China demand, gross margin, inventory and progress on the brand turnaround.",
+        "link": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
+      },
+      {
+        "symbol": "MU",
+        "company": "Micron Technology",
+        "report_date": "2026-12-17",
+        "timing": "Time not confirmed",
+        "fiscal_period": "Q1 FY2027",
+        "why_watch": "Watch DRAM and NAND pricing, HBM supply mix and capex guidance as AI-server demand feeds memory results.",
+        "link": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+      }
+    ]
+  },
+  "takeaways": {
+    "remember": [
+      "MobileDeblurNet estimates local blur strength and direction, then conditions attention on those cues instead of sharpening the whole frame uniformly.",
+      "On one Snapdragon 8 Gen 3 NPU, INT8 reaches 37 FPS at 720p versus 24.4 FPS for FP16, with a reported 0.21 dB GoPro PSNR cost.",
+      "Occamy's silicon results show why dense and sparse workloads need different data paths: FPU utilization ranges from 89% on dense linear algebra to 42% on sparse-dense work.",
+      "The RBI's new responsible-AI guidance is voluntary, while emphasizing board accountability, customer protection and controls for autonomous systems.",
+      "A viral false audio message preceded deadly Papua unrest; AP reports more than 60 deaths and over 11,100 people displaced.",
+      "Accenture, Nike and Micron have confirmed Dec 17 results or earnings calls; Nike has stated its release will follow the market close."
+    ],
+    "explore": "MobileDeblurNet shows that a restoration model's real camera value depends on quantized latency, memory and energy, while Occamy shows that sparse workloads need data-motion-aware hardware to keep compute occupied. A useful next investigation is to measure a deblurring block sharing memory bandwidth with ISP input and output traffic, then compare its tail latency and energy with the paper's isolated NPU figures."
+  }
+}
