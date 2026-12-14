@@ -1,0 +1,296 @@
+{
+  "edition": {
+    "kind": "current",
+    "generated_on": "2026-12-14",
+    "note": "Current edition researched with live sources on 2026-12-14."
+  },
+  "news": {
+    "india": [
+      {
+        "category": "Trade & diplomacy",
+        "headline": "India and Canada conclude CEPA talks, with a signature targeted for 2027",
+        "summary": "A joint statement says seven rounds of negotiations for the Canada-India Comprehensive Economic Partnership Agreement concluded on Dec. 13. The sides describe the pact as a route toward CAD 70 billion in bilateral trade by 2030, while a 2027 signature target still leaves formal steps ahead.",
+        "why": "The proposed pact covers goods, services, digital trade and investment. Its eventual terms could affect market access, but the agreement is not yet in force.",
+        "link": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348952&lang=2&reg=48"
+      },
+      {
+        "category": "Economy",
+        "headline": "India’s November wholesale inflation eased to 11.92%",
+        "summary": "The government’s provisional Wholesale Price Index showed year-on-year inflation slowing from 12.29% in October to 11.92% in November. Fuel and power inflation remained elevated at 31.22%, while manufactured-products inflation was 9.05%.",
+        "why": "Wholesale prices can feed into producer costs and later retail prices. The slower headline rate is useful context, but elevated fuel and power costs remain a pressure point.",
+        "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349238&lang=1&reg=48"
+      },
+      {
+        "category": "Technology & infrastructure",
+        "headline": "Azure outage disrupts IndiGo check-in systems; 287 flights were cancelled",
+        "summary": "India’s aviation ministry said a global Microsoft Azure outage disrupted IndiGo reservation and check-in systems early on Dec. 14. Systems were stable by 6:30 a.m.; 287 of 2,253 scheduled flights had been cancelled, and the airline expected operations to normalize by late evening.",
+        "why": "A failure at a cloud provider can cascade into passenger-facing transport systems. The ministry pointed to business-continuity planning and said passengers opting for refunds should receive them promptly.",
+        "link": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349270&lang=1&reg=3"
+      },
+      {
+        "category": "Law & politics",
+        "headline": "Rajasthan Assembly passes Uniform Civil Code Bill amid opposition boycott",
+        "summary": "The Rajasthan Assembly passed a bill requiring registration of marriages, divorce decrees and live-in relationships. Congress members boycotted the debate after the Speaker rejected their request for a separate discussion on law and order.",
+        "why": "The bill proposes new state-level family-registration duties. Its next legal steps and rules will determine when provisions can take effect, while the boycott raises questions about the debate around it.",
+        "link": "https://indianexpress.com/article/india/rajasthan-assembly-clears-uniform-civil-code-bill-amid-congress-walkout-opposition-boycott-11005124/"
+      }
+    ],
+    "world": [
+      {
+        "category": "International affairs",
+        "headline": "G20 leaders begin two days of talks in Florida",
+        "summary": "World leaders gathered near Miami on Dec. 14 for a two-day G20 summit. The agenda is expected to include artificial-intelligence governance, trade and the war in Ukraine; those are planned discussions, not outcomes announced so far.",
+        "why": "The meeting puts trade and technology rules alongside an active war on the leaders’ agenda. Any joint language will show where major economies can still coordinate.",
+        "link": "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d"
+      },
+      {
+        "category": "Trade",
+        "headline": "Mexico and the US seek an interim trade deal during G20 week",
+        "summary": "Mexico and the United States are trying to reach an interim agreement to ease trade tensions, AP reported on Dec. 14. There is no set deadline for a deal, and the countries’ tariff demands remain unresolved as their leaders meet around the G20 summit.",
+        "why": "A temporary arrangement could shape negotiations over the US-Mexico-Canada Agreement and near-term North American supply chains. The report says no agreement has been reached.",
+        "link": "https://apnews.com/article/mexico-us-g20-trade-usmca-896ea076bb6f0ff76894c01bfdeeb520"
+      },
+      {
+        "category": "Economy",
+        "headline": "Japan’s upper house passes a two-year food consumption-tax cut",
+        "summary": "Japan’s upper house passed legislation to lower the consumption tax on food from 8% to 1% for two years, beginning in April 2027. Reuters reported the measure as household relief amid rising living costs, with the cost adding pressure to public finances.",
+        "why": "The measure could lower grocery bills, but how the government covers lost revenue matters for Japan’s already strained budget and future fiscal choices.",
+        "link": "https://www.investing.com/news/economy-news/japan-upper-house-passes-bill-for-temporary-sales-tax-cut-on-food-items-5084307"
+      },
+      {
+        "category": "Politics",
+        "headline": "Estonia’s prime minister will not seek his party’s top candidacy in 2027",
+        "summary": "Prime Minister Kristen Michal said he will not be the Reform Party’s prime-ministerial candidate in next year’s election. The party named former foreign minister Urmas Paet as its top candidate ahead of Estonia’s March parliamentary vote.",
+        "why": "The choice changes the governing party’s election leadership as it faces weak polling. Paet’s foreign-policy experience will also shape how the party presents Estonia’s security priorities.",
+        "link": "https://www.investing.com/news/world-news/estonias-prime-minister-michal-says-he-wont-seek-new-term-as-pm-in-2027-election-5084730"
+      },
+      {
+        "category": "Governance",
+        "headline": "US funding bill averts a shutdown and sets a March deadline",
+        "summary": "President Donald Trump signed a funding measure on Dec. 12, averting a potential government shutdown. The law funds most federal agencies through March 19, 2027, leaving another budget deadline for Congress to resolve.",
+        "why": "Federal agencies can continue operating for now, but the stopgap keeps spending disputes on the agenda early next year and leaves another deadline for public services and contractors to plan around.",
+        "link": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03"
+      }
+    ]
+  },
+  "papers": {
+    "domain1": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "20–30 min",
+      "title": "Perceptual-Centric Image Super-Resolution using Heterogeneous Processors on Mobile Devices",
+      "authors": "Kai Huang, Xiangyu Yin, Tao Gu, and Wei Gao",
+      "year": "2024",
+      "venue": "ACM MobiCom 2024",
+      "field": "Mobile ML image processing and heterogeneous computing",
+      "link": "https://doi.org/10.1145/3636534.3690698",
+      "scholar": "https://scholar.google.com/scholar?q=Perceptual-Centric+Image+Super-Resolution+using+Heterogeneous+Processors+on+Mobile+Devices",
+      "summary": "FYE-SR assigns image super-resolution layers across a phone’s GPU and neural-processing unit so that the faster low-precision accelerator does not ruin visual quality. The authors report measured speed and quality trade-offs on Google Pixel phones, including comparisons against GPU-only, NPU-only and prior split-compute systems.",
+      "problem": "Neural super-resolution can reconstruct detail in small images, but it is compute-heavy on phones. An NPU’s fast INT8 operations may create visible artifacts, while full-precision GPU inference can be too slow for interactive use. The system must choose where layers run while accounting for both image quality and the cost of switching processors.",
+      "difficulty": "The fastest split is not necessarily the best-looking one. Quantization errors accumulate through successive layers, perceptual quality is not captured by one simple pixel-error score, and moving intermediate feature maps between processors adds time. A useful split must be measured end to end rather than inferred from model size or processor peak throughput.",
+      "idea": "The central idea is to learn a layer-by-layer GPU/NPU split that maximizes perceptual quality under a chosen latency budget. FYE-SR profiles real layer and handoff times, then trains a split learner using a quality objective, so the device can spend its limited full-precision compute where it matters most to the final image.",
+      "method": "The authors implement FYE-SR on Google Pixel 6, 7 and 8 phones, using the on-board GPU for FP32 work and Tensor NPU for INT8 work. An Android-kernel timing profiler reads hardware-access timestamps; a custom OpenCL conversion path moves feature maps between formats and processors. They evaluate EDSR, ESRGAN and other models on DIV2K, Flickr2K and OST-300 across multiple scale and output settings. For example, a Pixel 6 test uses 4× upscaling to a 720×480 output with a 66.6–250 ms latency target; the timing includes processor switching and data conversion.",
+      "results": "Against the strongest tested baselines, FYE-SR reports up to 50% better perceptual image quality at similar compute latency, or up to 5.6× lower latency at comparable quality. On EDSR with a 66.6 ms target, the table reports PIQE 56.45 and 67.3 ms on Pixel 6 versus PIQE 55.12 and 63.72 ms on Pixel 8. In a one-hour foreground-use test, battery drain stayed below 20% under the paper’s stated setup.",
+      "care": "These are measurements on three Pixel models, selected super-resolution networks and a handful of image datasets, not a guarantee for every phone, camera pipeline or real-time video. The 50% and 5.6× figures are best cases against tested baselines, and quality depends on the metric used. The battery test used 50% screen brightness and Wi-Fi without cellular service. Processor handoffs and format conversion remain real costs even when the scheduler accounts for them.",
+      "learn": [
+        "Compare GPU-only, NPU-only and mixed execution on the same input and device before calling a model faster.",
+        "Treat precision changes and processor handoffs as part of end-to-end latency, not invisible plumbing.",
+        "Report perceptual quality alongside timing, energy and the exact hardware and image-size conditions."
+      ],
+      "concepts": [
+        "Image super-resolution",
+        "Perceptual quality metric (PIQE)",
+        "INT8 Tensor NPU inference",
+        "FP32 mobile GPU inference",
+        "Heterogeneous layer scheduling"
+      ]
+    },
+    "domain2": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "20–30 min",
+      "title": "Mobile Foundation Model as Firmware: The Way Towards a Unified Mobile AI Landscape",
+      "authors": "Jinliang Yuan, Chen Yang, Dongqi Cai, Shihe Wang, Xin Yuan, Zeling Zhang, Xiang Li, Dingge Zhang, Hanzi Mei, Xianqing Jia, Shangguang Wang, and Mengwei Xu",
+      "year": "2024",
+      "venue": "ACM MobiCom 2024",
+      "field": "Mobile AI systems and operating-system architecture",
+      "link": "https://doi.org/10.1145/3636534.3649361",
+      "scholar": "https://scholar.google.com/scholar?q=Mobile+Foundation+Model+as+Firmware+The+Way+Towards+a+Unified+Mobile+AI+Landscape",
+      "summary": "M4 proposes that the operating system manage a shared foundation model as a mobile system service, with small task-specific adapters for apps. Its benchmark covers 38 tasks and 50 datasets, testing whether a common AI base can reduce duplicated model storage while retaining useful task accuracy.",
+      "problem": "Phones increasingly ship with many app-specific neural models, each with different operators, libraries and hardware needs. This fragmentation complicates deployment and wastes storage and memory. The paper asks whether a device can offer common AI capabilities through a centrally managed model without making each app package and maintain its own large model.",
+      "difficulty": "One foundation model must support different kinds of language, image, audio and sensor tasks, while small adapters preserve task-specific behavior. A fair comparison needs task-specific baselines and measures of accuracy as well as memory, latency and energy. A result on an edge GPU or data-center GPU also may not transfer directly to a phone’s processor mix.",
+      "idea": "M4 treats a foundation model like firmware: the operating system owns and manages the shared model, while an app supplies a small, offline-fine-tuned adapter for its task. The proposal shifts model delivery and scheduling from individual apps toward a system service that can be optimized across device hardware.",
+      "method": "The authors prototype M4 using publicly available pretrained models and build eAIBench with 38 mobile-AI tasks, 50 public datasets and five input-modality groups. They compare the foundation-model approach with a task-specific model for each dataset. Experiments span an NVIDIA A100, an NVIDIA Jetson Orin NX and a Pixel 7 Pro; the paper uses the A100 and Orin for much of the task-accuracy comparison and real devices to measure runtime resources such as memory, latency and energy.",
+      "results": "The authors report accuracy comparable to task-specific models on 85% of the benchmark tasks, alongside improved storage and memory scalability and simpler operation. This suggests a shared model can cover many functions, but the paper also reports weaker performance on some tasks and does not claim that one model is best for every app.",
+      "care": "The broad accuracy comparison is mainly on the A100 and Jetson Orin; the authors explicitly note limited mobile-device assessment and possible gaps across hardware. Some tasks lag their specialized baselines, and the prototype uses large pretrained models that the paper calls inefficient for mobile. If an NPU cannot run an adapter, CPU/GPU inference and data movement may erode the benefits.",
+      "learn": [
+        "An OS-level AI service could avoid bundling a separate large model in every app.",
+        "Adapters are a compact way to specialize a shared model, but they still need device support.",
+        "Benchmark accuracy, memory and energy on the target phone before treating edge results as mobile results."
+      ],
+      "concepts": [
+        "Mobile foundation model",
+        "Task-specific adapter",
+        "System service and firmware",
+        "Multimodal benchmark",
+        "On-device memory and energy"
+      ]
+    },
+    "outside1": {
+      "content_type": "news feature",
+      "level": "introductory",
+      "reading_time": "10–15 min",
+      "title": "Earth to birds: Take the next left",
+      "authors": "Sophie Fessl",
+      "year": "2020",
+      "venue": "Knowable Magazine",
+      "field": "Animal navigation and biology",
+      "link": "https://knowablemagazine.org/content/article/living-world/2020/earth-birds-take-next-left",
+      "scholar": null,
+      "summary": "This accessible feature asks how migrating birds find their way and explains why Earth’s magnetic field is one important clue. European robins can detect the field, but researchers still debate how a biological magnetic compass works.",
+      "problem": "A bird crossing thousands of kilometres cannot simply follow familiar roads. The striking question is how it keeps a direction over long distances, especially when landmarks or weather are unhelpful, and whether the planet’s magnetic field can act as a compass.",
+      "difficulty": "The memorable point is that evidence for magnetic navigation is stronger than agreement about its mechanism. The feature introduces three competing explanations in plain language and shows how a familiar migration mystery can stay open even after many careful experiments.",
+      "idea": "Think of Earth’s magnetic field as a possible compass signal that migrating birds can sense, rather than a complete map that tells them exactly where to fly. The article uses the contrast between observed navigation and unknown biological mechanism to explain how science narrows possibilities without rushing to a final answer.",
+      "method": "How we know: the feature reviews observations and experiments on migrating birds, including the discovery that European robins detect Earth’s magnetic field and laboratory work that tests animals under controlled magnetic fields. It describes three different hypotheses for how the sense might work, and presents them as active scientific possibilities rather than settled fact.",
+      "results": "The story leaves readers with a useful distinction: scientists have good reason to think magnetic cues guide migration, but the sensory machinery remains unresolved. The open question is a reminder that a reliable animal behavior can be documented before its biological mechanism is fully understood.",
+      "care": "This is a science feature, not a navigation manual or a final verdict on which hypothesis is correct. Its three explanations summarize an evolving field, and the article’s central caveat is that researchers have not settled how a bird detects magnetic direction. The details can be understood without biology coursework.",
+      "learn": [
+        "Separate evidence that an animal senses a cue from proof of the exact receptor that detects it.",
+        "Use competing hypotheses to see what experiment might distinguish them.",
+        "Notice how a behavior can be well established while its underlying biology remains uncertain."
+      ],
+      "concepts": [
+        "Animal migration",
+        "Earth’s magnetic field",
+        "Biological compass",
+        "Competing hypotheses"
+      ]
+    },
+    "outside2": {
+      "content_type": "explainer",
+      "level": "introductory",
+      "reading_time": "15 min",
+      "title": "When the Standardization of Time Arrived in America",
+      "authors": "Smithsonian Magazine",
+      "year": "2016",
+      "venue": "Smithsonian Magazine / Sidedoor",
+      "field": "History of timekeeping and technology",
+      "link": "https://www.smithsonianmag.com/smithsonian-institution/how-standardization-time-changed-american-society-180961503/",
+      "scholar": null,
+      "summary": "Before standard time, neighboring American towns could keep different clocks. The story follows how railroads synchronized their schedules in 1883, gradually shaping factory routines and eventually federal timekeeping.",
+      "problem": "When every town sets noon by its own sun and clocks, a timetable can mean different things just a few miles apart. Rail travel made this mismatch a safety problem, so communities needed a shared time that could coordinate trains across distance.",
+      "difficulty": "Standard time did not instantly replace local time everywhere. Railroads first coordinated their own schedules, towns often kept both local and railroad clocks for a while, and federal enforcement followed decades later. The change came through practical adoption as much as through law.",
+      "idea": "A clock is also a piece of social infrastructure. Shared time makes trains, factories and work schedules fit together, so a technology that appears personal can reorganize how whole communities coordinate daily life.",
+      "method": "How we know: this Smithsonian history feature draws on the chronology of railroad standardization and quotes National Museum of American History curator Carlene Stephens on time as a social idea. It uses historical detail, a local-time anecdote and the dates of railroad and federal changes to explain the shift; it is a narrative feature, not a technical study.",
+      "results": "The railroads adopted standard time on November 18, 1883 to reduce confusion and danger in train operations. Factories then built routines around the shared system, and the federal government began enforcing nationwide standard time 35 years later.",
+      "care": "The account focuses on the United States and simplifies a gradual change into a compact story. A railroad timetable did not make every town switch immediately, and the anecdote about one bar illustrates local confusion rather than proving how common it was. The broader lesson is about coordination, not just clocks.",
+      "learn": [
+        "Look for the coordination problem that made a new standard useful.",
+        "Notice that standards often spread through everyday infrastructure before laws formalize them.",
+        "Treat timekeeping as a social choice shaped by railways, workplaces and public rules."
+      ],
+      "concepts": [
+        "Local solar time",
+        "Railroad timetables",
+        "Standard time",
+        "Technology and society"
+      ]
+    }
+  },
+  "stocks": {
+    "us": [
+      {
+        "symbol": "GOOGL",
+        "price": "$268.85",
+        "change": -1.15,
+        "reason": "Dec. 11 closing price, the latest completed US session before the Dec. 14 market open.",
+        "thesis": "Search, video and cloud exposure make Alphabet a useful bellwether for whether large digital platforms can turn AI adoption into durable revenue.",
+        "risk": "AI answers may redirect search activity, while regulation and heavy infrastructure spending can pressure economics."
+      },
+      {
+        "symbol": "JPM",
+        "price": "$302.90",
+        "change": -0.09,
+        "reason": "Dec. 11 closing price, the latest completed US session before the Dec. 14 market open.",
+        "thesis": "A broad consumer, corporate-lending and markets franchise makes JPMorgan a useful read-through on US credit demand and financial activity.",
+        "risk": "Credit losses, funding costs and market volatility can change earnings even when loan balances grow."
+      },
+      {
+        "symbol": "XOM",
+        "price": "$152.54",
+        "change": -5.26,
+        "reason": "Dec. 11 closing price, the latest completed US session before the Dec. 14 market open.",
+        "thesis": "Integrated oil, gas, refining and chemicals operations provide exposure to global energy demand and commodity-price swings.",
+        "risk": "Lower oil and gas prices or weaker refining margins can reduce cash generation; large projects also carry execution risk."
+      }
+    ],
+    "india": [
+      {
+        "symbol": "LT",
+        "price": "₹4,175.50",
+        "change": 0.29,
+        "reason": "Dec. 14 NSE close, the completed Indian session for this edition.",
+        "thesis": "Engineering and infrastructure projects give L&T broad exposure to investment activity and public works execution.",
+        "risk": "Large projects face cost overruns, delayed approvals and working-capital demands."
+      },
+      {
+        "symbol": "SBIN",
+        "price": "₹1,127.10",
+        "change": -1.22,
+        "reason": "Dec. 14 NSE close, the completed Indian session for this edition.",
+        "thesis": "As India’s largest state-owned bank, SBI is a useful lens on credit growth, deposit competition and borrower health.",
+        "risk": "Asset-quality deterioration or higher deposit costs could weigh on margins and provisions."
+      },
+      {
+        "symbol": "HINDUNILVR",
+        "price": "₹2,184.80",
+        "change": -0.64,
+        "reason": "Dec. 14 NSE close, the completed Indian session for this edition.",
+        "thesis": "A broad household-products portfolio makes Hindustan Unilever a read-through on consumer demand and pricing power.",
+        "risk": "Volume growth, input-cost inflation and competition can pressure margins or limit price increases."
+      }
+    ]
+  },
+  "earnings": {
+    "us": [
+      {
+        "symbol": "CTAS",
+        "company": "Cintas Corporation",
+        "report_date": "2026-12-17",
+        "timing": "Time not confirmed",
+        "fiscal_period": "Second quarter fiscal 2027",
+        "why_watch": "Check organic sales growth and operating margin for signs of resilient business-services demand across workwear, facility and safety products.",
+        "link": "https://www.cintas.com/about/newsroom/details/news/2026/12/03/cintas-corporation-announces-webcast-for-second-quarter-fiscal-year-2027-results/"
+      },
+      {
+        "symbol": "GIS",
+        "company": "General Mills, Inc.",
+        "report_date": "2026-12-17",
+        "timing": "Before market open",
+        "fiscal_period": "Second quarter fiscal 2027",
+        "why_watch": "Track organic sales, volume and price mix alongside input costs to gauge consumer demand and branded-food margins.",
+        "link": "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-to-Webcast-Fiscal-2027-Second-Quarter-Earnings-Results-on-December-17-2026/default.aspx"
+      },
+      {
+        "symbol": "CCL",
+        "company": "Carnival Corporation Ltd.",
+        "report_date": "2026-12-18",
+        "timing": "Time not confirmed",
+        "fiscal_period": "Fourth quarter 2026",
+        "why_watch": "Compare booking strength and net yields with fuel costs and debt reduction to see whether travel demand is supporting cruise profitability.",
+        "link": "https://www.carnivalcorp.com/event/fourth-quarter-2026-earnings/"
+      }
+    ]
+  },
+  "takeaways": {
+    "remember": [
+      "FYE-SR shows that mobile image quality and latency can improve together when FP32 GPU work is reserved for layers where it matters.",
+      "M4 tests a different systems question: whether phones should manage common AI models centrally and let apps add small task adapters.",
+      "India’s wholesale inflation eased in November, but fuel and power remained a high-pressure category.",
+      "A third-party cloud outage showed how an upstream IT failure can disrupt airline check-in and cancellations across a network.",
+      "India-Canada negotiations concluded, but the proposed trade pact still needs formal steps before it can affect commerce.",
+      "The US funding agreement avoided an immediate shutdown while leaving most agencies with a March deadline."
+    ],
+    "explore": "FYE-SR treats a phone’s GPU and NPU as complementary tools that must be scheduled around quality and handoff costs; M4 asks whether the operating system should manage AI models as shared services. Together they suggest a practical investigation: prototype an OS-level mobile runtime that can schedule a vision service and a general model across available accelerators, then measure task quality, cold-start time, memory, handoff latency, offline behavior and battery use on a real device."
+  }
+}
