@@ -1,0 +1,306 @@
+{
+  "edition": {
+    "kind": "current",
+    "generated_on": "2026-12-15",
+    "note": "Current edition for 15 December 2026; market snapshots use the latest completed 14 December closes."
+  },
+  "news": {
+    "india": [
+      {
+        "category": "Trade & diplomacy",
+        "headline": "India and US announce substantial conclusion of an interim trade pact",
+        "summary": "On December 14, leaders announced substantial conclusion of negotiations on the pact's first phase, and the trade minister and U.S. Trade Representative signed a joint statement. Eligible Indian goods face a stated 17% US tariff, while 1,850 product categories receive additional-tariff exemptions; domestic procedures to implement the pact remain.",
+        "why": "The terms could shift export access and sensitive imports. Congress questioned the disclosure of concessions and the treatment of agriculture, so the published terms and domestic process will shape the deal's effect.",
+        "link": "https://indianexpress.com/article/india/india-news-live-updates-15-december-2026-breaking-news-delhi-mumbai-weather-congress-india-us-trade-deal-g20-modi-11006053/"
+      },
+      {
+        "category": "Mining safety and rescue",
+        "headline": "Toxic gases slow rescue at West Bengal's Chinakuri coal mine",
+        "summary": "After a methane explosion at Chinakuri No. 3 near Kulti, one death was confirmed and officials feared up to 57 workers were trapped by Tuesday morning. Toxic gases and damaged ventilation hindered access; the Air Force flew a 24-member specialist mine-rescue team from Nagpur.",
+        "why": "The incident tests mine-safety oversight and emergency coordination. Families also need reliable counts as teams work through a hazardous underground site.",
+        "link": "https://bengali.indianexpress.com/west-bengal/kulti-coal-mine-disaster-rescue-operation-workers-trapped-12909822"
+      },
+      {
+        "category": "Environment & infrastructure",
+        "headline": "Jharkhand airport proposal paused over elephant habitat and tree loss",
+        "summary": "The Forest Advisory Committee deferred a proposal to divert nearly 100 hectares in the Singhbhum Elephant Reserve for a commercial airport and asked the state to examine alternative sites. The plan lists 74,794 trees and 4,538 bamboo clumps for felling; the panel cited possible habitat fragmentation.",
+        "why": "The decision puts access to a new airport against forest connectivity and elephant corridors. The next review depends on alternatives and a wildlife assessment as well as the project's transport case.",
+        "link": "https://indianexpress.com/article/india/jharkhand-airport-forest-land-elephant-reserve-11005789/"
+      },
+      {
+        "category": "Governance & representation",
+        "headline": "Karnataka assembly left 17 of 20 women-related questions unanswered",
+        "summary": "The Indian Express reports that 17 of 20 questions on women and child development were unanswered after the state legislature's winter session. Karnataka has no woman minister, and Chief Minister D.K. Shivakumar holds the portfolio; the department can still reply later.",
+        "why": "Legislative questions are a route to public accountability: unanswered queries leave schemes, payments and implementation harder to scrutinize. The report notes that some replies may arrive after the session.",
+        "link": "https://indianexpress.com/article/political-pulse/karnataka-congress-government-no-woman-minister-11005746/"
+      }
+    ],
+    "world": [
+      {
+        "category": "Natural disaster",
+        "headline": "China quake survivors face freezing weather as relief reaches Gansu",
+        "summary": "A deadly earthquake in Gansu killed at least 62 people and injured more than 150, including casualties in neighboring Ningxia. Thousands were displaced and faced freezing temperatures Tuesday as authorities rushed relief supplies to the area.",
+        "why": "Cold, snow and damaged shelter turn the response into a race to provide warmth, safe housing and medical care. The displacement burden will outlast the initial search-and-rescue phase.",
+        "link": "https://apnews.com/article/21c63b7b68ca0f2603ff6ba3c92d1c45"
+      },
+      {
+        "category": "European diplomacy",
+        "headline": "EU agrees sanctions targeting Russian sports, visas and financial channels",
+        "summary": "EU countries agreed to a package that would bar Russian teams and athletes from competing under their national flag in Europe and restrict visas for people who fought for Russia in Ukraine. It also targets crypto platforms, energy companies and banks; formal adoption still follows.",
+        "why": "The agreement extends pressure from trade into services, public visibility and movement, but its practical scope depends on formal adoption and enforcement by member states.",
+        "link": "https://apnews.com/article/845fcb1f6c621563c5067bcbe033e3e7"
+      },
+      {
+        "category": "Conflict monitoring",
+        "headline": "ACLED records more than 15,400 conflict-related deaths in Nigeria in a year",
+        "summary": "ACLED counted more than 15,400 conflict-related deaths in Nigeria in the 12 months through November, second only to Ukraine in its tally. It also recorded 7,637 violent incidents, up 10.6% from the prior 12 months, across insurgencies, armed-gang attacks and communal clashes.",
+        "why": "The overlapping violence spans regions and armed groups, complicating a single security response. ACLED cautions that killings in rural areas may be reported late or missed, so the count is a monitored estimate.",
+        "link": "https://amp.dw.com/en/nigeria-records-over-15000-conflict-deaths-only-ukraine-more/a-80218668"
+      },
+      {
+        "category": "Global health",
+        "headline": "WHO calls for safe access as insecurity blocks Ebola response in DR Congo",
+        "summary": "The WHO Director-General said insecurity is the biggest barrier to controlling the ongoing Bundibugyo virus outbreak in the Democratic Republic of the Congo and called for six-month truces to guarantee safe access for health and humanitarian workers. WHO describes it as the country's largest Ebola outbreak on record.",
+        "why": "When teams cannot safely reach clinics and communities, case detection and treatment become harder. Protecting medical and humanitarian access is therefore part of the outbreak-control response.",
+        "link": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo-11-december-2026"
+      }
+    ]
+  },
+  "papers": {
+    "domain1": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "20–30 min",
+      "title": "ANVIL: Accelerator-Native Video Interpolation via Codec Motion Vector Priors",
+      "authors": "Shibo Liu",
+      "year": "2026",
+      "venue": "arXiv preprint; submitted to IEEE TCSVT, not yet peer-reviewed",
+      "field": "Mobile video processing and edge vision",
+      "link": "https://arxiv.org/abs/2603.26835",
+      "scholar": "https://scholar.google.com/scholar?q=ANVIL%3A+Accelerator-Native+Video+Interpolation+via+Codec+Motion+Vector+Priors",
+      "summary": "ANVIL reuses motion vectors from H.264 decoding to align video frames, then uses a compact neural network to synthesize the in-between frame. Its main contribution is to shape the full interpolation pipeline around mobile accelerator constraints, including operator support, INT8 quantization and sustained latency.",
+      "problem": "High-quality frame interpolation often depends on optical-flow estimation, irregular warping and repeated refinement. On mobile NPUs, those operators can exceed a 33.3 ms frame budget, lack hardware support or lose quality under 8-bit quantization, even when the model's parameter count looks modest.",
+      "difficulty": "Motion vectors in a compressed stream are coarse and block-based, while the desired middle frame needs smooth motion and must handle occlusion. At the same time, NPU inference favors regular convolutions, so the design has to move alignment work across CPU and GPU stages and leave an INT8-friendly residual task for the NPU.",
+      "idea": "Treat codec motion vectors as a free, coarse motion prior rather than learning optical flow again. Smooth the vectors and use them to prealign both frames; then let a convolution-dominated U-Net predict the remaining RGB correction. This avoids putting grid sampling and recurrent flow accumulation in the NPU graph.",
+      "method": "The paper evaluates 1080p W8A8 INT8 inference on Qualcomm Snapdragon devices, with the detailed Android system run on Snapdragon 8 Gen 3 (SM8650, Adreno 750 GPU and Hexagon V75 HTP). FFmpeg software decoding exposes H.264 motion-vector side data; CPU code densifies and downsamples vectors, Vulkan compute on the GPU smooths and remaps them, and an asymmetric U-Net runs on the HTP. The authors compare Vimeo90K and Xiph quality as well as NPU-only and full-pipeline latency.",
+      "results": "On Snapdragon 8 Gen 3, ANVIL-S reports 12.8 ms for the 1080p INT8 network alone and 28.4 ms median end-to-end interpolation latency over 54,623 frame pairs in a 30-minute run; 94.9% met the 33.3 ms budget. On Xiph 1080p it scores 29.65 dB PSNR versus 28.98 for motion-vector blending and 30.04 for RIFE, which the paper says is not deployable on the tested NPU stack. The paper reports a 16% battery drop in its full-logging 30-minute run, not a controlled energy comparison.",
+      "care": "These are measured results from a preprint and one Android implementation, not a general promise for every phone or video. The demo uses software H.264 decoding because Android MediaCodec does not expose the needed vectors; B-frames reduce quality, and hardware decoding or other codecs remain open constraints. The 16% battery figure includes full-frame logging overhead, so do not read it as a clean power-efficiency win.",
+      "learn": [
+        "Check operator support and memory movement before using FLOPs or parameter count as a proxy for mobile speed.",
+        "Keep the NPU graph regular: put codec-side alignment on CPU/GPU and leave convolutional residual refinement for the accelerator.",
+        "Separate accelerator latency from end-to-end latency; this paper reports 12.8 ms for the network and 28.4 ms for the measured pipeline.",
+        "An H.264 decoder's motion vectors can make frame interpolation deployable, but codec access and B-frame behavior set the practical boundary."
+      ],
+      "concepts": [
+        "Video frame interpolation",
+        "H.264 motion vectors",
+        "INT8 post-training quantization",
+        "Mobile NPU operator support",
+        "CPU-GPU-NPU pipeline",
+        "End-to-end latency"
+      ]
+    },
+    "domain2": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "20–30 min",
+      "title": "Optimizing Memory Latency and Bandwidth of Spiking Neural Network Accelerators on FPGA via Sparse Hashing",
+      "authors": "Shadi Matinizadeh, M. Lakshmi Varshika and Anup Das",
+      "year": "2025",
+      "venue": "2025 IEEE/ACM International Conference on Computer-Aided Design (ICCAD)",
+      "field": "FPGA memory systems and spiking neural accelerators",
+      "link": "https://doi.org/10.1109/ICCAD66269.2025.11240985",
+      "scholar": "https://scholar.google.com/scholar?q=Optimizing+Memory+Latency+and+Bandwidth+of+Spiking+Neural+Network+Accelerators+on+FPGA+via+Sparse+Hashing",
+      "summary": "SPARSH changes how a spiking-neural-network accelerator stores and fetches sparse weights. Hash buckets compact nonzero weights, a Bloom filter skips accesses known to be unnecessary, and a bucket-aware scheduler reduces memory stalls on an FPGA.",
+      "problem": "Spiking networks often have many zero weights and inactive events. A conventional memory layout may reserve space for zeros and issue reads for data that cannot affect the current step, wasting capacity and bandwidth. Those irregular accesses can leave an FPGA accelerator waiting on memory instead of processing useful events.",
+      "difficulty": "The design must compact nonzero weights without creating badly imbalanced buckets, decide when a memory lookup can safely be skipped, and manage concurrent requests that collide on the same memory structure. These are coupled data-layout and controller decisions, and the best parameters depend on the sparsity pattern of the target network.",
+      "idea": "Use a sparse hash to place nonzero weights into compact, FPGA-oriented buckets. A controller-side Bloom filter detects zero weights, zero activations and neurons in a refractory state so those accesses can be skipped; a scheduler then favors requests served from the same bucket to reduce latency.",
+      "method": "The authors implement SPARSH for an existing spiking-neural-network accelerator on a Xilinx Virtex UltraScale FPGA. The design combines a hash function that distributes nonzero weights among compact buckets, a Bloom-filter controller that filters zero or inactive requests, a bucket-local access scheduler, and an algorithm that selects design parameters from the target network's sparsity. They evaluate the implementation on seven SNN models and report memory organization, access latency, bandwidth utilization and FPGA resource overhead.",
+      "results": "Across the seven evaluated SNN models on Virtex UltraScale, the paper reports 3.2× less memory over-provisioning, 77% lower memory-access latency and 68% better bandwidth utilization, with a marginal increase in FPGA resources. These are reported accelerator memory results; the abstract does not quantify energy use or application-level accuracy changes, so the gains should not be recast as measured power savings.",
+      "care": "The results depend on this accelerator, FPGA memory system and tested sparsity patterns. Check bucket balance and Bloom-filter behavior for the network you care about, and confirm that the filtered cases are safe for its update rules. The paper reports memory and resource metrics rather than a phone-style end-to-end workload or direct energy measurement.",
+      "learn": [
+        "Sparse compute helps only when the memory representation and request path can exploit the zeros.",
+        "A Bloom filter can cheaply reject accesses that cannot contribute, while a scheduler can reduce contention among requests to the same bucket.",
+        "The paper's 77% latency and 68% bandwidth figures are FPGA memory-system results, not universal speed or battery claims.",
+        "Match hash parameters to the target network's sparsity instead of assuming one layout fits every SNN."
+      ],
+      "concepts": [
+        "Spiking neural networks",
+        "Sparse weight storage",
+        "Hash buckets",
+        "Bloom filters",
+        "FPGA memory bandwidth",
+        "Refractory-state filtering"
+      ]
+    },
+    "outside1": {
+      "content_type": "explainer",
+      "level": "accessible",
+      "reading_time": "5–10 min",
+      "title": "Life Underground",
+      "authors": "Smithsonian Gardens",
+      "year": "Undated",
+      "venue": "Smithsonian Gardens Habitat exhibition",
+      "field": "Mycology and soil ecology",
+      "link": "https://gardens.si.edu/exhibitions/traveling/habitat/life-underground/",
+      "scholar": null,
+      "summary": "This Smithsonian Gardens explainer looks beneath the visible mushroom to the larger fungal life in the soil. It introduces mycelium, decomposition and the ways fungi can form relationships with plants, using accessible exhibit text rather than specialist terminology.",
+      "problem": "People often notice a mushroom and miss most of the fungus, which lives as fine threads in soil or wood. The exhibit uses that hidden structure to explain how fungi help break down dead material and take part in the habitats around us.",
+      "difficulty": "No biology background is needed; the main new word is mycelium, the network of fungal threads. The exhibit also uses the popular network metaphor for plant-fungus relationships, which is useful as an entry point but should not imply that every plant communicates or shares resources in the same way.",
+      "idea": "Think of the mushroom as a visible fruiting body, not the whole organism. Much of a fungus is mycelium, a branching network that absorbs nutrients and interacts with its surroundings; different fungi decompose material or associate with plant roots in different ways.",
+      "method": "This is a Smithsonian Gardens interpretive exhibition, not a report of a new experiment. Its short panels and examples introduce fungal structure, habitats, reproduction and ecological roles. Read it as a guided overview of established ideas, then use the linked exhibit themes to follow up on decomposition or plant-fungus partnerships if one catches your interest.",
+      "results": "The memorable lesson is that much of a fungus is hidden: mushrooms are reproductive structures, while mycelium does much of the organism's work. Fungi return nutrients from organic matter to ecosystems and some form mutually beneficial associations with plant roots.",
+      "care": "The exhibit simplifies a diverse kingdom for a general audience. Fungi have many lifestyles, and the 'Wood Wide Web' phrase can make ecological relationships sound more coordinated than the evidence warrants. Keep the core points—hidden fungal growth and varied ecological roles—separate from broad claims about communication.",
+      "learn": [
+        "A mushroom is a visible fruiting body; much of the fungus is underground or inside its food source.",
+        "Mycelium is made of branching fungal threads that absorb nutrients.",
+        "Fungi are decomposers, and some form partnerships with plant roots.",
+        "One exhibit's simple metaphor is a starting point, not a rule for every species."
+      ],
+      "concepts": [
+        "Fungi",
+        "Mycelium",
+        "Fruiting body",
+        "Decomposition",
+        "Plant-fungus relationships"
+      ]
+    },
+    "outside2": {
+      "content_type": "explainer",
+      "level": "accessible",
+      "reading_time": "5–10 min",
+      "title": "Pump Up Your Savings with Heat Pumps",
+      "authors": "Vivien Bui, U.S. Department of Energy",
+      "year": "2023",
+      "venue": "Energy.gov, U.S. Department of Energy",
+      "field": "Energy engineering",
+      "link": "https://www.energy.gov/articles/pump-your-savings-heat-pumps",
+      "scholar": null,
+      "summary": "The U.S. Department of Energy introduces heat pumps as devices that move heat rather than make it. A refrigerator analogy explains how one system can warm a home in winter and cool it in summer, with air-source and geothermal systems drawing heat from different places.",
+      "problem": "Heating and cooling are often imagined as separate jobs: make heat in winter and remove it in summer. A heat pump uses a reversible cycle to move heat in either direction, so the same basic equipment can serve both purposes.",
+      "difficulty": "The physics is accessible, but the phrase 'moves heat' can sound mysterious when the outdoor air is cold. The useful starting point is that refrigerant changes state as pressure changes, allowing it to absorb heat outdoors and release it indoors; the article keeps the explanation at household scale.",
+      "idea": "A heat pump spends electricity to move thermal energy from one place to another. In heating mode it collects heat from outside air, water or the ground and concentrates it indoors; reversing the cycle lets it cool a home in warm weather.",
+      "method": "This DOE public explainer uses a refrigerator comparison and short descriptions of air-source and geothermal systems to explain the basic cycle and common home uses. It is a conceptual introduction, not a controlled efficiency study. The article also includes U.S.-specific savings estimates and incentives; those claims should be checked separately for current rules and local conditions.",
+      "results": "The central lesson is that a heat pump transfers heat rather than generating all of it directly, which can let it deliver more heat energy than the electrical energy it consumes. Its practical performance still depends on the equipment, climate, building and system it replaces.",
+      "care": "Savings vary with climate, equipment sizing, insulation, electricity mix and the heating system being replaced. The DOE page dates from 2023 and contains U.S. incentive and cost references; treat the operating principle as durable, but verify current rebates and do not transfer U.S. savings estimates to India.",
+      "learn": [
+        "A heat pump can provide both heating and cooling by reversing the direction of heat flow.",
+        "Air-source systems exchange heat with outdoor air; geothermal systems use the ground or water source.",
+        "The electricity runs the transfer process, so delivered heat can exceed the electrical input.",
+        "Insulation, climate and proper system sizing affect real-world savings."
+      ],
+      "concepts": [
+        "Heat transfer",
+        "Refrigerant cycle",
+        "Air-source heat pump",
+        "Geothermal heat pump",
+        "Coefficient of performance"
+      ]
+    }
+  },
+  "stocks": {
+    "us": [
+      {
+        "symbol": "AAPL",
+        "price": "$332.67",
+        "change": -1.77,
+        "reason": "14 Dec 2026 U.S. close, the latest completed session; Yahoo Finance historical data: https://finance.yahoo.com/quote/AAPL/history/",
+        "thesis": "Watch whether services and ecosystem monetization can soften swings in the hardware replacement cycle.",
+        "risk": "Product-cycle timing, regional demand changes and regulation can all weigh on sales or margins."
+      },
+      {
+        "symbol": "NVDA",
+        "price": "$123.62",
+        "change": -3.07,
+        "reason": "14 Dec 2026 U.S. close, the latest completed session; Yahoo Finance historical data: https://finance.yahoo.com/quote/NVDA/history/",
+        "thesis": "The key question is whether demand for accelerated computing and its software ecosystem remains broad enough to support growth.",
+        "risk": "Customer concentration, competing accelerators, export rules and large infrastructure budgets can change demand quickly."
+      },
+      {
+        "symbol": "JPM",
+        "price": "$294.09",
+        "change": -2.91,
+        "reason": "14 Dec 2026 U.S. close, the latest completed session; Yahoo Finance historical data: https://finance.yahoo.com/quote/JPM/history/",
+        "thesis": "Track how lending, deposits, trading and fee income respond to a changing rate and credit environment.",
+        "risk": "Higher credit losses, funding costs, rate shifts and regulatory requirements can pressure bank earnings."
+      }
+    ],
+    "india": [
+      {
+        "symbol": "HDFCBANK",
+        "price": "₹875.00",
+        "change": 0.85,
+        "reason": "14 Dec 2026 NSE close, the latest completed session; NSE end-of-day data: https://charting.in/stocks/hdfcbank",
+        "thesis": "Deposit growth, net interest margin and asset quality are useful checks on the bank's operating momentum.",
+        "risk": "Deposit competition, loan stress and changes in funding costs can weaken margins or raise credit costs."
+      },
+      {
+        "symbol": "INFY",
+        "price": "₹1,189.20",
+        "change": -1.23,
+        "reason": "14 Dec 2026 NSE close, the latest completed session; Investing.com historical data: https://www.investing.com/equities/infosys-historical-data",
+        "thesis": "Watch whether client spending and deal conversion sustain growth in large IT services projects.",
+        "risk": "Weak discretionary technology budgets, currency movements and faster automation may pressure growth or pricing."
+      },
+      {
+        "symbol": "RELIANCE",
+        "price": "₹1,283.70",
+        "change": -0.08,
+        "reason": "14 Dec 2026 NSE close, the latest completed session; S&P Global Market Intelligence data: https://stockanalysis.com/quote/nse/RELIANCE/history/",
+        "thesis": "Follow the balance and investment returns across energy, retail and telecom businesses.",
+        "risk": "Commodity-price volatility, heavy capital spending and execution across several businesses can affect returns."
+      }
+    ]
+  },
+  "earnings": {
+    "us": [
+      {
+        "symbol": "ACN",
+        "company": "Accenture",
+        "report_date": "2026-12-17",
+        "timing": "Before market open",
+        "fiscal_period": "FY2027 Q1",
+        "why_watch": "Bookings, consulting growth and guidance will show whether enterprise technology projects are converting into broader client demand.",
+        "link": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
+      },
+      {
+        "symbol": "NKE",
+        "company": "NIKE, Inc.",
+        "report_date": "2026-12-17",
+        "timing": "After market close",
+        "fiscal_period": "FY2027 Q2",
+        "why_watch": "North America and Greater China revenue, inventory trends and gross margin will help assess the brand's recovery and product mix.",
+        "link": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
+      },
+      {
+        "symbol": "MU",
+        "company": "Micron Technology",
+        "report_date": "2026-12-17",
+        "timing": "Time not confirmed",
+        "fiscal_period": "FY2027 Q1",
+        "why_watch": "DRAM and NAND pricing, high-bandwidth-memory supply and capital spending connect near-term margins to the memory-cycle outlook.",
+        "link": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+      },
+      {
+        "symbol": "DRI",
+        "company": "Darden Restaurants",
+        "report_date": "2026-12-18",
+        "timing": "Before market open",
+        "fiscal_period": "FY2027 Q2",
+        "why_watch": "Same-restaurant sales and guest traffic at Olive Garden and LongHorn can help separate customer growth from menu-price effects.",
+        "link": "https://investor.darden.com/news-releases/news-release-details/darden-restaurants-release-fiscal-2027-second-quarter-results"
+      }
+    ]
+  },
+  "takeaways": {
+    "remember": [
+      "ANVIL turns codec motion vectors into a deployable interpolation prior, but its tested flow is tied to H.264 software decoding.",
+      "A 12.8 ms NPU result is not the same as a full video pipeline: ANVIL measured 28.4 ms median end to end and reported 94.9% within budget in one sustained run.",
+      "SPARSH shows how sparse memory layout and request scheduling can matter alongside compute for FPGA acceleration.",
+      "The India-US trade announcement still needs domestic legal steps before the interim pact formally takes effect.",
+      "The latest verified market observations in this issue are 14 December closes because 15 December trading had not completed at preparation time.",
+      "A heat pump moves heat; the savings depend on the home, climate, equipment and replaced system."
+    ],
+    "explore": "Compare ANVIL's mobile video pipeline with SPARSH's FPGA memory design: both suggest that hardware efficiency comes from matching dataflow to the accelerator's operators and memory behavior, not from model size alone. For a follow-up, map each paper's full cost boundary—preprocessing, data movement, sustained clocks, quality or workload effects, and energy measurement—and ask which metrics would transfer to a real phone camera or edge system."
+  }
+}
