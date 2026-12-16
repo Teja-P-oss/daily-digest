@@ -2,67 +2,74 @@
   "edition": {
     "kind": "current",
     "generated_on": "2026-12-16",
-    "note": "Current edition for 16 December 2026, refreshed with live research. All market observations use completed 15 December sessions; Indian prices use NSE closes. Watchlists are company observations, not recommendations."
+    "note": "Current edition prepared from information available on 16 December 2026; market observations use the latest completed session, 15 December."
   },
   "news": {
     "india": [
       {
-        "category": "Trade and governance",
-        "headline": "India and US report substantial conclusion of interim trade negotiations",
-        "summary": "A 15 December official briefing describes substantial conclusion of negotiations on an interim bilateral trade agreement. It outlines proposed market-access and supply-chain cooperation. Signature of the final text and completion of domestic legal procedures are still required before entry into force.",
-        "why": "An announced negotiating outcome is different from an operative tariff schedule. Businesses need the final text, implementation dates, and product-level rules before changing sourcing or export plans.",
-        "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350011&lang=2&reg=48"
+        "category": "Trade and economy",
+        "headline": "EU–India free-trade agreement scheduled for signature in Brussels today",
+        "summary": "The EU Council authorised signature and provisional application of the pact, with signing scheduled during the leaders’ meeting on 16 December. It would still require the EU’s remaining approval steps before taking full effect.",
+        "why": "The agreement could change market access and trade rules across a major bilateral relationship; the path from signature to implementation will determine when businesses can use it.",
+        "link": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
       },
       {
-        "category": "Employment and society",
-        "headline": "November labour survey shows higher participation and a lower unemployment rate",
-        "summary": "The PLFS bulletin released on 15 December puts labour-force participation among people aged 15 and above at 56.3% in November, up from 55.7% in October. Female participation reached 36.1%. The overall unemployment rate declined to 4.7% from 4.9%, using the survey’s current-weekly-status approach.",
-        "why": "Participation, employment, and unemployment measure different things. Reading them together helps distinguish people entering the workforce from changes in the share of jobseekers unable to find work; a one-month movement needs context.",
-        "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349810&lang=2&reg=48"
+        "category": "Energy and infrastructure",
+        "headline": "Centre plans village consultations on proposed Siang multipurpose project",
+        "summary": "The Home Ministry says two inter-ministerial teams are due to visit Siang and Upper Siang from 17 December to hear residents and other stakeholders about the proposed project. The government cites both the river’s electricity potential and strategic concerns over a dam across the border.",
+        "why": "The consultation is an early test of how energy and security goals will be weighed against the concerns of communities in the project area.",
+        "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349742&lang=1&reg=3"
       },
       {
-        "category": "Infrastructure and energy",
-        "headline": "India and ADB sign $516.83 million in road and clean-electricity loans",
-        "summary": "Two agreements signed on 15 December allocate $341.33 million to rural-road improvements in Karnataka and $175.5 million to renewable-energy access in Tripura. The Karnataka project targets over 5,000 km of roads; the Tripura programme includes rooftop solar, grid modernization, and support for household upfront costs.",
-        "why": "Road maintenance and affordable electricity both influence access to jobs and essential services. These are financing commitments and programme objectives; completed assets and actual household benefits require later tracking.",
-        "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349931&lang=2&reg=48"
+        "category": "Public safety and labour",
+        "headline": "Four more bodies found after West Bengal mine blast as rescue continues",
+        "summary": "Rescuers found four bodies in the Chinakuri No. 3 mine, bringing the reported death toll to five after Sunday’s explosion; at least 50 miners remained trapped. Hazardous gas, damaged ventilation and debris were slowing access.",
+        "why": "The disaster puts mine safety and the risks faced by rescue crews back under scrutiny while families wait for news of workers underground.",
+        "link": "https://theprint.in/world/bodies-of-four-miners-found-from-at-least-50-trapped-in-indian-coal-mine/3127719/"
       },
       {
-        "category": "Public health",
-        "headline": "AIIMS Delhi opens endoscopy and ultrasound facilities and demonstrates clinical AI tools",
-        "summary": "The health ministry reported the inauguration of a GI endoscopy operating theatre and an ultrasound facility at AIIMS New Delhi on 15 December. The visit also included demonstrations of locally developed AI applications for mammography, diabetic-retinopathy screening, and tobacco cessation.",
-        "why": "The useful distinction is between a technology demonstration and evidence that a deployed service improves care. Access, staffing, clinical validation, and patient outcomes determine whether new facilities and software deliver their intended benefits.",
-        "link": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350013&lang=1&reg=1"
+        "category": "Courts and governance",
+        "headline": "Supreme Court says it will remove broad religious remarks from Madras High Court judgment",
+        "summary": "While hearing a plea from the National Council of Churches in India, the Supreme Court said it intended to use Article 142 to expunge general remarks about Christianity in a Madras High Court ruling. The matter remained at the hearing stage, with the Court asking government counsel to review the observations.",
+        "why": "The proceedings highlight how judicial language can affect communities beyond the specific legal dispute a court is deciding.",
+        "link": "https://www.barandbench.com/news/litigation/we-wont-allow-these-observations-supreme-court-says-it-will-delete-madras-hc-comments-on-christianity"
       }
     ],
     "world": [
       {
         "category": "Geopolitics",
-        "headline": "Russia and Ukraine exchange 500 prisoners each in the first stage of a larger swap",
-        "summary": "Moscow and Kyiv said 500 prisoners from each side were exchanged on 15 December in Belarus. Further transfers were expected on 16 December; completion should not be assumed from that schedule.",
-        "why": "Humanitarian exchanges can produce tangible benefits while wider negotiations remain stalled. A prisoner transfer does not by itself establish a ceasefire or a settlement.",
+        "headline": "Russia and Ukraine exchange 500 prisoners each in first stage of a major swap",
+        "summary": "Moscow and Kyiv said 500 prisoners of war from each side were exchanged on Tuesday in Belarus; the exchange was expected to continue on Wednesday. The release came as peace negotiations remained stalled.",
+        "why": "Returning captives is a concrete humanitarian result, but the reported exchange does not indicate progress on the central terms of a peace settlement.",
         "link": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
       },
       {
-        "category": "Technology governance",
-        "headline": "UN General Assembly debate focuses on access to AI benefits and management of risks",
-        "summary": "The Assembly’s 15 December informal plenary brought governments, industry, and civil society into a discussion of responsible AI. Its agenda connects national experience and unequal capacity with preparations for the next Global Dialogue on AI Governance in May 2027.",
-        "why": "Access to compute, expertise, and a voice in rulemaking can shape who benefits from AI. The meeting is a consultation process; it should not be described as a new binding global AI treaty.",
-        "link": "https://www.globalissues.org/news/2026/12/15/44858"
+        "category": "Space and science",
+        "headline": "ESA members mandate preparations for European astronaut transport capability",
+        "summary": "At a meeting in Rome, ESA member states adopted a resolution directing the agency to prepare an autonomous system for transporting astronauts to low Earth orbit, while advancing lunar and Mars exploration plans. This begins studies and development work; it is not a ready-to-fly spacecraft.",
+        "why": "Europe is planning for access to orbit beyond the International Space Station era, with implications for its scientific autonomy and partnerships.",
+        "link": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration"
       },
       {
-        "category": "Child protection",
-        "headline": "UNICEF alert describes the impact of armed violence on children in Latin America and the Caribbean",
-        "summary": "A UNICEF briefing dated 15 December reports a regional child and adolescent homicide rate more than three times the global average. It also highlights recruitment, displacement, and interrupted schooling. The comparative rate uses underlying historical mortality estimates rather than a real-time count of deaths in 2026.",
-        "why": "Homicide statistics capture only part of the harm. Keeping children in safe schools and connected to health and protection services requires coordination beyond policing alone, while statistical comparisons need explicit reference periods.",
-        "link": "https://www.unicef.org/press-releases/violence-taking-childhood-away-children-across-latin-america-and-caribbean"
+        "category": "Economy",
+        "headline": "China’s November data pairs steady factory growth with weak retail sales",
+        "summary": "China’s National Bureau of Statistics reported industrial output up 4.6% year on year in November, while retail sales rose 0.5%; fixed-asset investment fell 8.9% over January–November. The figures point to different momentum across production, consumption and investment.",
+        "why": "The split matters for China’s effort to rely more on domestic demand and for trading partners assessing the strength of its recovery.",
+        "link": "https://english.www.gov.cn/archive/statistics/202612/15/content_WS6b20a47ac6d00ca5f9a0eeaf.html"
       },
       {
-        "category": "Environment and science",
-        "headline": "Maldives reef-restoration project trials underwater sound alongside coral gardening",
-        "summary": "Reporting published on 15 December describes an acoustic-enrichment experiment at Feridhoo, using underwater sound and a solar-powered buoy alongside an existing restoration project. Researchers are examining fish recruitment and coral recovery, with analysis still underway and effect sizes not yet established.",
-        "why": "A promising restoration intervention needs measured ecological outcomes and follow-up. Early observations should guide testing rather than be presented as proof that sound can reverse reef decline at scale.",
-        "link": "https://www.globalissues.org/news/2026/12/15/44848"
+        "category": "Conflict and security",
+        "headline": "Militant attack on Pakistan’s coastal highway kills 10 civilians",
+        "summary": "Pakistani officials said attackers fired on vehicles near Pasni in Balochistan, killing 10 civilians and wounding three; a soldier and six militants also died during the subsequent operation. No group had claimed responsibility at the time of the report.",
+        "why": "The attack underscores the danger to civilians in a province where separatist violence also threatens transport and resource projects.",
+        "link": "https://apnews.com/article/pakistan-militant-attack-costal-highway-balochistan-73760c003f55aed2f4c22c0d48f7a90c"
+      },
+      {
+        "category": "Politics and governance",
+        "headline": "Trump rejects self-dealing questions over hosting G20 at his Florida resort",
+        "summary": "At the summit’s closing news conference, President Donald Trump defended his decision to host the G20 at Trump National Doral. The White House said the resort hosted the event at cost and would make no profit, while reporters pressed him on the appearance of private benefit.",
+        "why": "The episode keeps conflict-of-interest standards and public accountability in view when governments use private property for official events.",
+        "link": "https://apnews.com/article/trump-g20-corruption-doral-581fbb14c0355814e7f8657aeb9c9912"
       }
     ]
   },
@@ -71,240 +78,231 @@
       "content_type": "research paper",
       "level": "intermediate",
       "reading_time": "20–30 min",
-      "title": "AutoLUT: LUT-Based Image Super-Resolution with Automatic Sampling and Adaptive Residual Learning",
-      "authors": "Yuheng Xu, Shijie Yang, Xin Liu, Jie Liu, Jie Tang and Gangshan Wu",
+      "title": "Foveated HDR: Efficient HDR Content Generation on Edge Devices Leveraging User’s Visual Attention",
+      "authors": "Ziyu Ying, Sandeepa Bhuyan, Yingtian Zhang, Yan Kang, Mahmut T. Kandemir, and Chita R. Das",
       "year": "2025",
-      "venue": "CVPR 2025",
-      "field": "Learned super-resolution and mobile CPU optimization",
-      "link": "https://arxiv.org/abs/2503.01565",
-      "scholar": "https://scholar.google.com/scholar?q=AutoLUT%3A+LUT-Based+Image+Super-Resolution+with+Automatic+Sampling+and+Adaptive+Residual+Learning",
-      "summary": "AutoLUT improves learned lookup-table super-resolution by learning which pixel information reaches each table. Its useful hardware lesson is that better sampling can permit fewer table branches, trading stored computation against image quality on a real mobile CPU.",
-      "problem": "Lookup tables replace repeated neural-network computation with stored answers, but their size grows exponentially with the number of inputs. Restricting each table to a few hand-picked pixels keeps storage manageable while losing useful spatial context.",
-      "difficulty": "A wider receptive field normally demands larger tables or more branches. Ordinary residual addition creates another problem: adding two bounded pixel values expands the index range, increasing storage or requiring a lossy clamp.",
-      "idea": "Learn four weighted summaries of a neighborhood before table lookup, then blend information from successive stages with bounded residual weights. The aim is to improve the information carried by each table input, rather than increase table dimensionality.",
-      "method": "AutoSample learns spatial weights normalized to be nonnegative and sum to one; AdaRL uses a convex blend of stage outputs. Both preserve the 0–255 index range. Training uses DIV2K, followed by table export and LUT-aware fine-tuning. The mobile experiment converts models to ONNX and runs ×4 super-resolution on a 224×224 image on a OnePlus Ace 3 Pro, Snapdragon 8 Gen 3 Cortex-X4 at 2.4 GHz, with ColorOS 14. The paper does not specify the mobile arithmetic precision or ONNX execution-provider version; the index range alone does not establish INT8 execution.",
-      "results": "On the mobile benchmark, SPF-Light takes 9,910.95 ms versus 31,921.65 ms for SPF-LUT+DFC. Set5 PSNR is 31.02 versus 31.05 dB, while table storage falls from 2.018 to 0.907 MB. A smaller MuLUT variant with one branch and sample size five takes 2,043.95 ms versus MuLUT’s 5,938.10 ms, with Set5 PSNR of 30.62 versus 30.60 dB. These are measured latency and stored-table comparisons, not energy or peak-RAM measurements.",
-      "care": "The improvements are substantial within the tested LUT family, but even the faster cited configuration takes seconds for a small image. This evidence does not establish real-time video or mobile-NPU efficiency. For deployment, profile lookup locality, interpolation and sampling overhead together, and check image quality on the intended camera distribution.",
+      "venue": "ICCAD ’24 (ACM proceedings, published 2025)",
+      "field": "HDR computational photography and gaze-aware edge inference",
+      "link": "https://doi.org/10.1145/3676536.3676729",
+      "scholar": "https://scholar.google.com/scholar?q=Foveated+HDR+Efficient+HDR+Content+Generation+on+Edge+Devices+Leveraging+User%27s+Visual+Attention",
+      "summary": "Foveated HDR applies gaze-guided compute allocation to deep HDR generation: it spends more inference work near a viewer’s focus and less on less important regions. The authors report an edge-GPU implementation on NVIDIA Jetson Orin Nano, aimed at reducing the high cost of HDR reconstruction for immersive and other edge uses.",
+      "problem": "Deep-network HDR reconstruction can take seconds per image and demands substantial compute and memory, which makes edge deployment difficult. Uniformly processing every pixel spends the same effort on regions with different visual importance. The paper asks whether attention-aware allocation can accelerate HDR generation while preserving the quality viewers need.",
+      "difficulty": "Foveation is not simply shrinking the whole image: the method must preserve convincing HDR detail in the viewed region while reducing effort elsewhere, and it must respond to changing user focus. The allocation also depends on the chosen DNN architecture. Assessing the trade-off therefore requires separating edge-GPU measurements from claims about phone-camera behavior.",
+      "idea": "Use the viewer’s visual focus to distribute inference effort spatially: prioritize computation around the looked-at region and spend less on peripheral regions. The authors make that allocation user-driven and account for the selected DNN architecture, treating attention as a compute budget rather than reducing the entire model uniformly.",
+      "method": "The authors present a user-driven DNN-inference design that dynamically identifies a user’s focus and allocates computation according to visual importance, while taking the selected network architecture into account. The official institutional record says they implemented and evaluated it on an NVIDIA Jetson Orin Nano edge GPU SoC. The verified accessible abstract does not identify the DNN architecture, gaze-input source, image dimensions, numerical precision, quality metric, or detailed comparison baseline; those details are unreported here.",
+      "results": "On the NVIDIA Jetson Orin Nano edge GPU SoC, the authors report 3.6× faster DNN inference and 75% energy savings with negligible HDR quality degradation. The verified accessible record does not give the exact baseline network, image size, precision, absolute latency or energy, or quality metric, so these relative results should not be generalized to phones or other models.",
+      "care": "Treat this as edge-SoC evidence for gaze-aware HDR content generation, not as a measured phone-camera ISP pipeline. Its benefit depends on focus estimates and model-specific quality behavior; gaze latency, scene motion, and focus errors could change the trade-off. The accessible abstract leaves input resolution, precision, dataset, and quality metric unreported, so the headline speed and energy figures are not portable guarantees.",
       "learn": [
-        "Treat a lookup-table input as a limited information channel: a learned spatial summary may carry more useful context than a fixed neighboring pixel.",
-        "A convex combination preserves an existing numeric range, allowing a residual path without automatically enlarging the table address space.",
-        "Compare quality, stored-table size and measured runtime for the same configuration; fewer parameters or smaller tables alone cannot predict energy savings."
+        "Spatially adaptive inference can save work by aligning compute with where a person is looking.",
+        "A useful foveated design must account for the network architecture as well as the gaze region.",
+        "A reported edge-device speedup is strongest when paired with image-quality and energy measurements under a named setup."
       ],
       "concepts": [
-        "Learned lookup tables",
-        "Automatic spatial sampling",
-        "Convex combinations",
-        "Bounded residual learning",
-        "Quality–storage–latency tradeoffs"
+        "Foveation",
+        "High dynamic range reconstruction",
+        "Gaze-aware inference",
+        "Edge GPU SoC",
+        "Perceptual quality trade-off"
       ]
     },
     "domain2": {
       "content_type": "research paper",
       "level": "intermediate",
       "reading_time": "20–30 min",
-      "title": "LithOS: An Operating System for Efficient Machine Learning on GPUs",
-      "authors": "Patrick H. Coppock, Brian Zhang, Eliot H. Solomon, Vasilis Kypriotis, Leon Yang, Bikash Sharma, Dan Schatzberg, Todd C. Mowry and Dimitrios Skarlatos",
+      "title": "OS Rendering Service Made Parallel with Out-of-Order Execution and In-Order Commit",
+      "authors": "Yuanpei Wu, Dong Du, Chao Xu, Yubin Xia, Yang Yu, Ming Fu, Binyu Zang, and Haibo Chen",
       "year": "2025",
-      "venue": "SOSP 2025",
-      "field": "GPU operating systems, scheduling and power management",
-      "link": "https://arxiv.org/abs/2504.15465",
-      "scholar": "https://scholar.google.com/scholar?q=LithOS%3A+An+Operating+System+for+Efficient+Machine+Learning+on+GPUs",
-      "summary": "LithOS moves GPU resource management toward an operating-system model. It shares compute clusters between unmodified applications, splits long kernels into smaller scheduling units, and adjusts resource allocation and frequency to the work actually running.",
-      "problem": "A latency-sensitive inference service may leave GPU capacity idle, yet a background job can delay its next request when the two share hardware. Maximizing total utilization therefore does not by itself ensure predictable service response times.",
-      "difficulty": "A GPU kernel is often too coarse a scheduling unit: once a long kernel occupies compute resources, later urgent work can wait. Static partitions avoid some interference but cannot cheaply adapt to changing demand or different kernels within one model.",
-      "idea": "Schedule subsets of a kernel’s thread blocks, called atoms, onto Texture Processing Clusters. Shorter scheduling units let urgent work reclaim clusters sooner, while online measurements reveal when extra clusters or higher frequency provide little benefit.",
-      "method": "The Rust prototype interposes on the CUDA Driver API and builds on NVIDIA MPS, preserving application interfaces. Its scheduler allocates and temporarily lends TPCs; kernel atomization creates opportunities to change allocations before a long kernel finishes. Separate mechanisms fit resource-scaling behavior and select GPU frequency under a latency tolerance. The final SOSP evaluation uses one A100 SXM4 with 108 SMs and 40 GB of memory, CUDA 12.6, and serving backends including TensorRT, TensorRT-LLM and ONNX Runtime. This is measured datacenter-GPU work, not an embedded-NPU evaluation.",
-      "results": "In the final paper’s mixed inference/training experiment, average P99 service latency is 4.7× lower than native MPS, and aggregate throughput is 1.35× that of TGS. Separate right-sizing tests reduce time-weighted allocated GPU capacity by 26% on average, with a 4% mean P99 increase and throughput decrease. Separate DVFS tests save 26% of GPU energy on average with a 7% mean P99 increase. Energy uses equal completed work and nvidia-smi power samples every 100 ms; these gains must not be multiplied together.",
-      "care": "Capacity savings describe compute-cluster allocation, not chip area or energy. The energy figures cover the GPU rather than whole-server electricity. Persistent kernels and kernels with cross-block synchronization disable atomization and stealing; memory-bandwidth contention can still matter. Recheck these constraints before transferring the design to another accelerator or driver stack.",
+      "venue": "19th USENIX Symposium on Operating Systems Design and Implementation (OSDI ’25)",
+      "field": "Mobile operating systems and parallel graphics",
+      "link": "https://www.usenix.org/conference/osdi25/presentation/wu-yuanpei",
+      "scholar": "https://scholar.google.com/scholar?q=OS+Rendering+Service+Made+Parallel+with+Out-of-Order+Execution+and+In-Order+Commit",
+      "summary": "Spars turns smart-device 2D rendering into three stages: ordered preparation, parallel out-of-order drawing, and ordered commit. By separating state and drawing-order dependencies, it uses idle CPU cores to help foldable and multi-screen interfaces keep up, while preserving the order in which graphics appear.",
+      "problem": "Smart-device rendering services are commonly sequential because drawing depends on mutable state, command order, and API behavior. Foldable and multi-screen displays increase the work per frame, while a single render thread can limit frame rate and leave other CPU cores underused. The paper explores how to parallelize the work without changing visible draw order.",
+      "difficulty": "The system must find tasks that can execute independently without breaking graphics state, resource reuse, or overlay order. Parallel work adds preparation, synchronization, and commit costs, so gains depend on how much of each frame can run concurrently. The key challenge is adapting processor-style out-of-order execution while retaining an ordered graphics result.",
+      "idea": "Prepare self-contained drawing tasks in order, let worker threads execute independent tasks out of order, then commit completed work in the original order. This borrows the central processor idea of separating execution order from retirement order, while addressing the state and overlap constraints of a mobile rendering service.",
+      "method": "The authors implement Spars with a stateless Spade2D drawing engine in C++ using a Vulkan GPU backend. It builds tasks from OpenHarmony render trees through in-order preparation, parallel worker execution, and an in-order commit thread. Evaluation covers Huawei Mate 70, Mate X5, and Mate XT phones plus two-to-six 2K virtual-screen configurations on Kirin 9010. The prototype bypasses the normal Android/OpenHarmony renderer for measurement.",
+      "results": "Across single-screen, foldable, tri-fold, and multi-screen evaluations, the paper reports average frame-rate improvements of 1.76×–1.91×. On Kirin 9010 with two-to-six 2K virtual screens, its five-worker standard setup averages 1.91×, reaching 2.16× for six desktops. The authors also report 3% lower device power or 2.31× more graphics primitives at the same stable frame rate.",
+      "care": "The measured prototype implements a subset of graphics features and bypasses the shipping renderer, so its results do not establish a drop-in production replacement. The authors reconstruct real OpenHarmony render trees, and gains depend on how much work is parallelizable, available cores, and preparation/commit overhead. The headline figures are specific to the tested devices and virtual-screen setup.",
       "learn": [
-        "Choose the scheduling unit around the response-time goal: subdividing a long kernel can make spare compute useful without letting background work block urgent requests.",
-        "Plot each kernel’s latency against allocated compute resources; stop assigning more clusters once the curve flattens, then test the effect on end-to-end P99 latency.",
-        "Evaluate scheduling, capacity allocation and frequency control separately so that a throughput gain is not mistaken for a measured energy saving."
+        "Parallelize rendering by separating dependency handling from the work that can safely run concurrently.",
+        "In-order commit preserves compositing order even when workers finish tasks at different times.",
+        "More cores help only when enough rendering tasks are independent and synchronization stays controlled."
       ],
       "concepts": [
-        "GPU multitenancy",
-        "Kernel atomization",
-        "Texture Processing Clusters",
-        "Tail latency and P99",
-        "Dynamic voltage and frequency scaling",
-        "Compute and bandwidth contention"
+        "Out-of-order execution",
+        "In-order commit",
+        "Self-contained rendering tasks",
+        "Vulkan backend",
+        "Multi-core mobile SoC rendering"
       ]
     },
     "outside1": {
       "content_type": "explainer",
       "level": "introductory",
-      "reading_time": "10–15 min",
-      "title": "Developing the theory",
-      "authors": "W. Jacquelyne Kious and Robert I. Tilling",
-      "year": "1996",
-      "venue": "U.S. Geological Survey — This Dynamic Earth",
-      "field": "Geology and the history of science",
-      "link": "https://pubs.usgs.gov/gip/dynamic/developing.html",
+      "reading_time": "10 min",
+      "title": "What Causes Lightning and Thunder?",
+      "authors": "NOAA NESDIS education team",
+      "year": "2025",
+      "venue": "NOAA National Environmental Satellite, Data, and Information Service",
+      "field": "Atmospheric electricity",
+      "link": "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-causes-lightning-and-thunder",
       "scholar": null,
-      "summary": "The seafloor acts like an archive: cooling lava records Earth's magnetic direction, and matching bands on opposite sides of a ridge reveal that ocean crust moves.",
-      "problem": "Continents look as though they could fit together, but resemblance alone cannot prove movement. How could scientists test an idea whose changes take millions of years?",
-      "difficulty": "The clues lie beneath deep water, and magnetic patterns cannot be seen with the eye. A convincing explanation had to connect rock ages, hidden mountains and the same pattern on both sides of a ridge.",
-      "idea": "Picture two recording tapes moving away from one starting line. New lava becomes solid there, retaining the magnetic field's direction; later reversals produce matching bands as the floor spreads.",
-      "method": "The chapter joins three observations: sonar revealed long submarine ridges, shipborne instruments mapped alternating magnetic bands, and drilling supplied samples whose ages could be checked. Rock ages increasing away from the ridge turned a striking pattern into a test of where and when crust formed.",
-      "results": "Young rocks cluster near ridge crests while older rocks lie farther away. Together with the magnetic pattern, this supports seafloor spreading; crust sinking at deep trenches explains how creation can continue without an expanding planet.",
-      "care": "Read this historical chapter as a lesson in testing explanations. Ask which separate measurement could expose a wrong explanation; a persuasive pattern becomes much more useful when an independent clock agrees.",
+      "summary": "A short NOAA lesson uses a static-electricity analogy to show how charge separation in a thundercloud can trigger a lightning discharge, then traces how rapidly heated air makes thunder.",
+      "problem": "Lightning is familiar, but the path from moving water and ice inside a storm to a visible flash is difficult to picture. The lesson asks how clouds build charge, how a ground strike finds a path, and why the flash is followed by thunder.",
+      "difficulty": "Introductory, aimed at middle-school learners; it defines static charge and uses a familiar doorknob spark as a model. The analogy simplifies a complicated process, and NOAA's fuller JetStream discussion notes that the exact way lightning forms has not been completely verified.",
+      "idea": "The memorable chain is that collisions among ice, hail and liquid droplets separate charge; when the electric field becomes strong enough, the air stops insulating and a discharge follows a path. Air heated by the discharge expands and creates a shock wave heard as thunder.",
+      "method": "NOAA NESDIS packages a 10-minute educational video and illustrated reading, credited to NOAA's GOES-R program and NASA's Jet Propulsion Laboratory. It explains the standard charge-separation model with a carpet-static analogy, then uses diagrams and slow-motion video to show a descending stepped leader meeting an upward streamer. The lesson also links satellite lightning maps to storm monitoring. This is a teaching explanation, not a new experiment; NOAA's broader JetStream explainer cautions that the exact initiation process remains incompletely verified.",
+      "results": "The lesson connects storm microphysics to familiar static electricity: rising droplets and descending ice or hail exchange charge, creating separated regions in the cloud; once the insulating air breaks down, the discharge appears. Lightning heats nearby air sharply, driving an expansion and shock wave that produces thunder. It also notes that many flashes stay within a cloud.",
+      "care": "Treat charge separation as a useful model, not a settled, complete account of every lightning initiation; NOAA's fuller discussion says details remain unverified. For safety, remember the lesson's practical rule: if thunder is audible, go indoors. A tall object is not a safe refuge, and lightning can strike away from the rain shaft.",
       "learn": [
-        "A magnetic stripe records field direction when volcanic rock cooled.",
-        "Opposing bands become meaningful when rock ages fit the spreading story.",
-        "Sketch a ridge and predict where its youngest rock should be."
+        "A storm's updrafts and downdrafts move liquid droplets and ice in opposite directions, creating collisions that help separate electrical charge.",
+        "A stepped leader and an upward streamer are the developing channels that connect before a visible cloud-to-ground flash.",
+        "Thunder is a pressure wave: lightning rapidly heats nearby air, which expands and then vibrates as it cools."
       ],
       "concepts": [
-        "Seafloor spreading: crust forms as plates separate",
-        "Magnetic reversal: Earth's field changes direction",
-        "Sonar: depth measured with sound echoes",
-        "Subduction: crust sinks beneath another plate"
+        "Static charge: an imbalance of electrical charge that can build up before a discharge.",
+        "Updraft and downdraft: rising and sinking air currents inside a storm.",
+        "Stepped leader: the descending path of charge that advances toward the ground in rapid steps.",
+        "Streamer: an upward path of charge that can connect with the descending leader.",
+        "Shock wave: a pressure disturbance created when lightning rapidly heats and expands air."
       ]
     },
     "outside2": {
-      "content_type": "explainer",
-      "level": "introductory",
-      "reading_time": "10–15 min",
-      "title": "The Printed Image in the West: Woodcut",
-      "authors": "Wendy Thompson",
-      "year": "2003",
-      "venue": "Metropolitan Museum of Art, Heilbrunn Timeline of Art History",
-      "field": "Art history and printmaking",
-      "link": "https://www.metmuseum.org/essays/the-printed-image-in-the-west-woodcut",
+      "content_type": "news feature",
+      "level": "accessible",
+      "reading_time": "10–15 min with diagrams",
+      "title": "How fingerprints form is no longer a mystery",
+      "authors": "McKenzie Prillaman",
+      "year": "2023",
+      "venue": "Science News Explores",
+      "field": "Developmental biology",
+      "link": "https://www.snexplores.org/article/how-fingerprints-form",
       "scholar": null,
-      "summary": "A woodcut turns subtraction into an image: ink touches the raised wood, while cut-away areas remain white. The Met shows how that simple rule shaped expressive prints and illustrated books.",
-      "problem": "A drawing makes one image, while a prepared printing surface can produce many impressions. The practical question is how to build a surface that repeatedly transfers the marks an artist wants.",
-      "difficulty": "It takes a small mental reversal: carving a groove removes a future mark in a woodcut. Keeping this distinction clear makes unfamiliar prints easier to read without knowing artists' names or styles.",
-      "idea": "Think of a rubber stamp. A woodcut preserves the shapes that should take ink and removes their surroundings, so an apparently empty area can be an artist's most deliberate decision.",
-      "method": "Thompson explains the process using surviving museum objects, including Dürer's woodblock and its printed image. She then compares black-and-white prints, images built from several blocks and early books. Looking between the objects and the explanation makes the production steps visible.",
-      "results": "Because woodcut images and movable letters both print from raised surfaces, they could share a press and appear together on one page. This production compatibility helped make woodcuts useful for illustrating early printed books.",
-      "care": "Give the illustrations as much attention as the text. Try tracing one white patch back to a removed part of the block. The exercise changes looking into a reconstruction of choices, without requiring any artistic training.",
+      "summary": "A readable report on a Cell study describes how fingerprint ridges grow outward from three sites on a developing fingertip, with interactions among signaling molecules helping produce arches, loops or whorls.",
+      "problem": "A fingerprint's broad pattern is easy to name, but harder to explain: how do skin ridges start, spread and meet before birth to make arches, loops and whorls? The article explains how researchers connected cell signals and ridge growth to this everyday developmental puzzle.",
+      "difficulty": "Accessible to general readers and built around a familiar body feature. It explains molecules as signals between cells and uses stripes and spots as pattern-making examples; the names WNT, EDAR and BMP are useful details, but no biology background is needed to follow the central idea.",
+      "idea": "The standout idea is that no tiny blueprint draws each ridge. A reaction-diffusion process, where signals promote and inhibit growth at different rates, can produce repeating patterns; in a fingertip, ridges spread from three starting regions, and their timing and geometry shape the final broad pattern.",
+      "method": "Science News Explores reports a March 2023 Cell study led by Denis Headon's group. The researchers compared developing hair follicles and fingerprint ridges, found WNT, EDAR and BMP signaling molecules in both, and changed molecule levels in mouse toe skin—mice have ridges but not human fingerprints—to see stripes become wider, more spaced or spot-like. The team then used mathematical models to test how ridges spreading from three fingertip starting points could create human arch, loop and whorl forms. This combines biological observation, mouse experiments and simulations; it does not mean a person's complete fingerprint can be predicted from DNA.",
+      "results": "Experiments linked WNT and EDAR activity with ridge growth and BMP with restraint between ridges; changing their balance altered patterns on mouse toes. Mathematical simulations showed that shifting the timing and geometry of three starting points can generate familiar human pattern families. The result offers a mechanism for how ridge shapes arise, while fine individual details still vary.",
+      "care": "Do not read this as fingerprints being either wholly genetic or wholly random. Genes influence broad pattern tendencies, while development in the womb helps vary the finer details; the mouse experiments and human fingertip simulations address pattern formation, not forensic certainty or a method for identifying people from DNA. The headline's claim that the mystery is solved is broader than the study's specific findings.",
       "learn": [
-        "In relief printing, raised areas carry ink; recessed areas do not.",
-        "A print can be an original artwork even when multiple impressions exist.",
-        "Compare one block and print, then predict how a missing fragment would appear."
+        "Fingerprint ridges begin before birth and spread from three regions of the fingertip: near the nail, the center pad and the joint crease.",
+        "WNT and EDAR encourage ridge growth, while BMP helps limit it; their interactions create alternating ridges and valleys.",
+        "Changing when and where ridges begin can change the overall print family, helping explain arches, loops and whorls."
       ],
       "concepts": [
-        "Relief: printing from a raised surface",
-        "Woodblock: reusable carved printing surface",
-        "Impression: one image transferred from a prepared surface",
-        "Tone block: a separate block that prints shading"
+        "Dermatoglyphs: the raised skin-ridge patterns on fingers, palms, toes and soles.",
+        "Signaling molecule: a chemical message that changes what nearby cells do.",
+        "Reaction-diffusion: a pattern-forming process in which interacting signals spread and counteract one another.",
+        "Ridge: a raised line of skin separated from neighboring ridges by a valley.",
+        "Simulation: a mathematical model used to explore how a process could produce an observed pattern."
       ]
     }
   },
   "stocks": {
     "us": [
       {
-        "symbol": "AAPL",
-        "price": "$327.68",
-        "change": -1.5,
-        "reason": "15 Dec 2026 US close; quote stamped 3:59 p.m. ET. Track the device upgrade cycle. Source: https://finviz.com/stock?t=AAPL,MSFT,NVDA",
-        "thesis": "An installed base of devices supports repeat hardware purchases and paid services. Watch whether useful on-device AI features can strengthen upgrades and spending per customer.",
-        "risk": "A weak replacement cycle, competition in China and regulation of App Store economics can pressure revenue and margins."
+        "symbol": "AMZN",
+        "price": "$250.87",
+        "change": -0.95,
+        "reason": "Latest completed U.S. session: Dec 15, 2026 regular close, 4:00 p.m. ET; $250.87, down 0.95% on the day.",
+        "thesis": "AWS growth, advertising and retail cost discipline show whether AI investment can translate into durable cash generation.",
+        "risk": "Heavy data-center spending and cloud competition could pressure returns while retail margins remain sensitive to consumer demand."
       },
       {
-        "symbol": "MSFT",
-        "price": "$422.28",
-        "change": -1.38,
-        "reason": "15 Dec 2026 US close; quote stamped 3:59 p.m. ET. Compare cloud demand with AI spending. Source: https://finviz.com/stock?t=AAPL,MSFT,NVDA",
-        "thesis": "Azure and Microsoft 365 provide distribution for enterprise AI. The central question is whether additional usage and subscriptions can earn attractive returns on computing infrastructure.",
-        "risk": "Data-center spending and depreciation can rise faster than AI revenue; competition and cloud reliability problems can weaken returns."
+        "symbol": "AVGO",
+        "price": "$349.95",
+        "change": 0.53,
+        "reason": "Latest completed U.S. session: Dec 15, 2026 regular close, 4:00 p.m. ET; $349.95, up 0.53% on the day.",
+        "thesis": "Custom accelerators and networking, alongside infrastructure software, give Broadcom several routes to benefit from AI infrastructure demand.",
+        "risk": "AI revenue is concentrated among a small set of hyperscalers, and valuation or software integration could magnify execution setbacks."
       },
       {
-        "symbol": "NVDA",
-        "price": "$119.22",
-        "change": -3.56,
-        "reason": "15 Dec 2026 US close; quote stamped 3:59 p.m. ET. Follow AI infrastructure demand. Source: https://finviz.com/stock?t=AAPL,MSFT,NVDA",
-        "thesis": "GPUs, networking and software form an integrated AI computing platform. Watch whether inference workloads sustain system demand as customers focus more closely on cost per useful result.",
-        "risk": "Customer concentration, custom accelerators and export restrictions can weaken growth; rapid product transitions create inventory risk."
+        "symbol": "IBM",
+        "price": "$265.64",
+        "change": -1.89,
+        "reason": "Latest completed U.S. session: Dec 15, 2026 regular close, 4:00 p.m. ET; $265.64, down 1.89% versus the prior close.",
+        "thesis": "Hybrid cloud and consulting support an established enterprise base while Red Hat and watsonx position IBM for AI workload growth.",
+        "risk": "Consulting demand or software execution could weaken growth; IBM's large installed base does not guarantee fast AI monetization."
       }
     ],
     "india": [
       {
-        "symbol": "RELIANCE",
-        "price": "₹1,271.00",
-        "change": -0.99,
-        "reason": "15 Dec 2026 completed NSE session. Compare consumer businesses with energy cash generation. Source: https://www.equitypandit.com/historical-data/reliance",
-        "thesis": "The group combines refining and petrochemicals with telecom and retail. Study whether consumer cash generation and returns on new projects can improve the quality of consolidated earnings.",
-        "risk": "Commodity margins fluctuate, while large projects can absorb cash before producing returns; retail and telecom face strong competition."
+        "symbol": "ICICIBANK",
+        "price": "₹1,667.50",
+        "change": -0.65,
+        "reason": "Latest completed NSE session: Dec 15, 2026 close, quote as of 4:00 p.m. IST; ₹1,667.50, down 0.65% from ₹1,678.40.",
+        "thesis": "A large private-bank franchise lets investors track deposit growth, credit quality and net interest margin together.",
+        "risk": "Deposit competition and unsecured-credit stress could erode margins or raise provisions."
       },
       {
-        "symbol": "HDFCBANK",
-        "price": "₹874.20",
-        "change": -0.09,
-        "reason": "15 Dec 2026 completed NSE session; Dhan quote stamped 3:58 p.m. IST. Watch funding quality. Source: https://dhan.co/stocks/hdfc-bank-ltd-share-price/",
-        "thesis": "A large deposit and lending franchise makes funding costs central to profitability. Compare deposit growth, loan growth and net interest margin rather than relying on loan expansion alone.",
-        "risk": "Competition for deposits can raise funding costs; faster credit growth can conceal later loan losses and put pressure on margins."
+        "symbol": "SBIN",
+        "price": "₹1,119.40",
+        "change": -0.68,
+        "reason": "Latest completed NSE session: Dec 15, 2026 close, official NSE quote at 4:00 p.m. IST; ₹1,119.40, down 0.68% from ₹1,127.10.",
+        "thesis": "State Bank's scale and broad loan mix make it a read-through on Indian credit demand and public-bank profitability.",
+        "risk": "Deposit-cost pressure, policy exposure and cyclical bad loans can weigh on returns."
       },
       {
-        "symbol": "TCS",
-        "price": "₹2,630.00",
-        "change": 0.59,
-        "reason": "15 Dec 2026 completed NSE session. Watch conversion of AI work into profitable revenue. Source: https://www.eoddata.com/stockquote/NSE/TCS.htm",
-        "thesis": "Enterprise technology services provide a window into discretionary IT spending. Assess whether AI and cloud engagements generate durable revenue while automation improves delivery productivity.",
-        "risk": "Client spending delays, pricing pressure from automation and wage or currency movements can weaken revenue growth and operating margins."
+        "symbol": "LT",
+        "price": "₹4,261.00",
+        "change": 2.05,
+        "reason": "Latest completed NSE session: Dec 15, 2026 close, quote at 3:59 p.m. IST; ₹4,261.00, up 2.05% from ₹4,175.50.",
+        "thesis": "Its engineering and infrastructure order book offers exposure to public and private capital spending in India.",
+        "risk": "Project delays, working-capital demands and valuation swings can mute the benefit of order growth."
       }
     ]
   },
   "earnings": {
     "us": [
       {
-        "symbol": "JBL",
-        "company": "Jabil",
-        "report_date": "2026-12-16",
-        "timing": "Before market open",
-        "fiscal_period": "Q1 FY2027",
-        "why_watch": "Compare AI infrastructure revenue with non-AI demand and operating margin. Manufacturing results can show whether customer investment is converting into shipped systems.",
-        "link": "https://investors.jabil.com/news/news-details/2026/Jabils-First-Quarter-of-Fiscal-Year-2027-Earnings-Announcement-Set/default.aspx"
-      },
-      {
-        "symbol": "LEN",
-        "company": "Lennar",
-        "report_date": "2026-12-16",
-        "timing": "After market close",
-        "fiscal_period": "Q4 FY2026",
-        "why_watch": "Watch new orders, sales incentives and homebuilding gross margin for evidence of the tradeoff between affordable monthly payments and builder profitability. The call follows on 17 December.",
-        "link": "https://investors.lennar.com/press-releases/2026/12-02-2026-213019513"
-      },
-      {
-        "symbol": "ACN",
-        "company": "Accenture",
+        "symbol": "KMX",
+        "company": "CarMax",
         "report_date": "2026-12-17",
         "timing": "Before market open",
-        "fiscal_period": "Q1 FY2027",
-        "why_watch": "Compare consulting bookings, managed-services growth and AI-related demand. The useful question is whether experiments are becoming larger implementation contracts rather than displacing other spending.",
-        "link": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
+        "fiscal_period": "Q3 FY2027 (quarter ended November 30, 2026)",
+        "why_watch": "Retail used-unit comps, gross profit per retail unit and CarMax Auto Finance credit losses will test the used-car recovery and lending quality.",
+        "link": "https://investors.carmax.com/news-and-events/news/news-details/2026/CarMax-Reports-Second-Quarter-Fiscal-2027-Results/default.aspx"
       },
       {
-        "symbol": "MU",
-        "company": "Micron Technology",
+        "symbol": "FDS",
+        "company": "FactSet",
         "report_date": "2026-12-17",
         "timing": "Time not confirmed",
-        "fiscal_period": "Q1 FY2027",
-        "why_watch": "Watch high-bandwidth memory demand, DRAM pricing and gross margin. The announced call is at 4:30 p.m. ET; the IR notice does not separately state the release time.",
-        "link": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+        "fiscal_period": "Q1 FY2027 (quarter ended November 30, 2026)",
+        "why_watch": "Organic annual subscription value growth and renewal trends show whether demand for financial data and workflow tools is sustaining recurring revenue.",
+        "link": "https://investor.factset.com/news-releases/news-release-details/factset-schedules-first-quarter-2027-earnings-call"
       },
       {
-        "symbol": "NKE",
-        "company": "NIKE",
-        "report_date": "2026-12-17",
+        "symbol": "PAYX",
+        "company": "Paychex",
+        "report_date": "2026-12-22",
+        "timing": "Before market open",
+        "fiscal_period": "Q2 FY2027 (quarter ended November 30, 2026)",
+        "why_watch": "Client growth and the PEO and HR-outsourcing revenue trend will show whether small-business hiring is supporting payroll volumes and recurring fees.",
+        "link": "https://investor.paychex.com/news-events/press-releases/detail/862/paychex-schedules-second-quarter-fiscal-2027-earnings"
+      },
+      {
+        "symbol": "KBH",
+        "company": "KB Home",
+        "report_date": "2026-12-22",
         "timing": "After market close",
-        "fiscal_period": "Q2 FY2027",
-        "why_watch": "Watch revenue by channel, inventory and gross margin to judge whether demand and full-price selling are improving together. Greater China offers a useful regional demand check.",
-        "link": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
+        "fiscal_period": "Q4 and FY2026 (year ended November 30, 2026)",
+        "why_watch": "Net orders, cancellations and gross margin will reveal whether mortgage costs continue to suppress homebuyer demand and builder pricing.",
+        "link": "https://s21.q4cdn.com/462588783/files/doc_news/KB-HOME-TO-RELEASE-2026-FOURTH-QUARTER-AND-FULL-YEAR-EARNINGS-ON-DECEMBER-22-2026-2026.pdf"
       }
     ]
   },
   "takeaways": {
     "remember": [
-      "AutoLUT shows that learned sampling can improve the quality–storage–latency balance of lookup-table super-resolution, but its cited mobile timings remain seconds per small image.",
-      "A bounded lookup index is not proof of an INT8 execution backend. Record actual arithmetic precision and runtime support separately.",
-      "LithOS treats GPU scheduling, resource allocation, and frequency as coordinated systems decisions. Its capacity and energy savings come from separate experiments.",
-      "Magnetic bands become stronger evidence for seafloor spreading when independent rock-age measurements agree with their predicted ordering.",
-      "Woodcut and movable type could share printing equipment because both transfer ink from raised surfaces: process compatibility can matter as much as individual technique.",
-      "Trade negotiations, signature, entry into force, and realized economic effects are distinct stages; announced financing likewise differs from delivered infrastructure.",
-      "Labour-force participation and unemployment have different denominators. Read them together, and preserve the survey reference period.",
-      "Early reef-restoration observations deserve testing; pending analysis does not establish a robust effect size."
+      "The EU Council authorized the EU–India trade pact’s signature, which was scheduled for 16 December; signature and the remaining approval steps still determine when its rules can take effect.",
+      "The Chinakuri mine rescue remained hazardous, with five reported dead and at least 50 still trapped when the report was filed.",
+      "Russia and Ukraine exchanged 500 prisoners each in an initial stage, while the wider peace negotiations remained stalled.",
+      "China’s November data diverged: industrial output grew 4.6% year on year, retail sales 0.5%, and fixed-asset investment fell 8.9% over January–November.",
+      "Foveated HDR reports 3.6× faster inference and 75% lower energy on a Jetson Orin Nano; missing model, input, precision and quality details limit how far those gains can be generalized.",
+      "Spars runs independent rendering work out of order and commits results in order; its frame-rate and power results come from a limited prototype and specific Huawei/Kirin setups.",
+      "Fingerprint ridges emerge through interacting growth signals and three starting regions; the study explains broad pattern formation, not a person’s complete print from DNA."
     ],
-    "explore": "Connect AutoLUT, LithOS, and woodcut through the role of compatibility with an execution process. A model, scheduler, or printing block becomes practical when its representation matches what the underlying machinery can do efficiently. For a camera experiment, compare a convolutional baseline and a learned lookup-table alternative at identical input and output sizes. Record arithmetic precision, table storage, live working memory, interpolation overhead, sustained latency, and image quality separately. Then ask whether scheduling or data movement dominates the remaining cost. Keep each measured gain attached to its own baseline and workload rather than multiplying improvements from unrelated experiments."
+    "explore": "Both Foveated HDR and Spars allocate compute according to structure: HDR spends inference effort near visual attention, while Spars identifies independent drawing tasks and preserves display order at commit. Explore whether a mobile imaging-and-rendering pipeline could combine perceptual prioritization with dependency-aware scheduling. Measure end-to-end frame latency, energy and image quality under moving gaze and scene changes, and compare against a uniform workload with the same hardware and quality target."
   }
 }
