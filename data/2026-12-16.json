@@ -1,0 +1,306 @@
+{
+  "edition": {
+    "kind": "current",
+    "generated_on": "2026-12-16",
+    "note": "Current edition for 16 December 2026; market prices use the latest completed session, 15 December, where the 16 December session had not closed."
+  },
+  "news": {
+    "india": [
+      {
+        "category": "Governance and environment",
+        "headline": "MHA teams to consult Arunachal communities on the proposed Siang dam",
+        "summary": "The Home Ministry is sending two interministerial teams to Siang and Upper Siang for consultations after local opposition to the proposed Siang Upper Multipurpose Project. The 11,200 MW plan has raised concerns among Adi residents about displacement and its effects on their land.",
+        "why": "The consultations will test whether project planning can address community consent and livelihood concerns alongside the government’s stated hydropower and strategic aims.",
+        "link": "https://indianexpress.com/article/india/arunachal-pradesh-siang-mega-dam-project-consultation-11007472/"
+      },
+      {
+        "category": "Law and politics",
+        "headline": "Supreme Court questions UBT Sena’s route to challenge six MPs’ merger",
+        "summary": "The Supreme Court asked how the Shiv Sena (UBT) could invoke the anti-defection law to challenge the Speaker’s recognition of six MPs merging with the Shinde faction when no disqualification petitions against them had been filed.",
+        "why": "The case tests how the Tenth Schedule applies to a group merger and the procedural route available to parties contesting a Speaker’s decision.",
+        "link": "https://indianexpress.com/article/legal-news/supreme-court-shiv-sena-mps-merger-case-11007469/"
+      },
+      {
+        "category": "Infrastructure and digital services",
+        "headline": "Delhi PWD starts QR-based road complaint and tracking service",
+        "summary": "Delhi’s Public Works Department has begun installing QR signboards so residents can report potholes with location details and receive WhatsApp updates. More than 300 boards are installed, with over 1,250 planned across the department’s roughly 1,400-kilometre road network.",
+        "why": "The system creates a public feedback loop for road maintenance; its value will depend on whether reports lead to timely repairs and clear closure updates.",
+        "link": "https://indianexpress.com/article/delhi/delhi-pwd-know-your-road-qr-code-pothole-complaints-whatsapp-11007608/"
+      },
+      {
+        "category": "Health",
+        "headline": "Lancet analysis links a larger share of India’s deaths to dietary risks",
+        "summary": "A global dietary-risk study reported that the share of deaths in India linked to diet-related risks rose from 11.7% in 1990 to 14.8% in 2023. Low fruit and whole-grain intake and excess salt were among the major risks; sugary-drink consumption also increased over the period.",
+        "why": "The findings frame diet as a population-health issue shaped by food access and habits, while reminding readers that modeled risk attribution does not prove a single food caused an individual death.",
+        "link": "https://indianexpress.com/article/health-wellness/fruit-salt-lancet-study-india-diet-taking-toll-health-11007589/"
+      }
+    ],
+    "world": [
+      {
+        "category": "Technology policy and diplomacy",
+        "headline": "G20 leaders leave Miami divided on AI rules, trade and Ukraine",
+        "summary": "An Associated Press account of the G20 summit described sharp differences over artificial-intelligence governance, trade, and Russia’s war in Ukraine. European leaders pushed for safeguards while the US president resisted broad international rules, and Russian President Vladimir Putin joined the opening session by video.",
+        "why": "The disagreements show how AI standards are becoming part of wider diplomatic bargaining, with different governments weighing safety, innovation, and national control differently.",
+        "link": "https://apnews.com/article/82bb74d00ac9029900fabd2302971d4e"
+      },
+      {
+        "category": "Conflict and diplomacy",
+        "headline": "Russia and Ukraine exchange 500 prisoners each in first swap stage",
+        "summary": "Russia and Ukraine each returned 500 prisoners in the first stage of a wider exchange process. The reported handover was a limited humanitarian agreement amid continuing fighting, not a ceasefire or settlement.",
+        "why": "Prisoner exchanges provide a concrete channel for negotiation during war, but the swap does not itself change front lines or resolve the conflict’s political issues.",
+        "link": "https://apnews.com/article/80cd80e16240f05f9f13f17ba5768142"
+      },
+      {
+        "category": "Industrial safety",
+        "headline": "Serbia explosives-plant blasts expose a strategic supply-chain vulnerability",
+        "summary": "Explosions at the Prva Iskra explosives plant near Belgrade killed at least 14 people and injured about 1,700, according to AP. The factory is one of a small number of European sites making TNT and other high explosives, and the cause remained under investigation.",
+        "why": "The incident is a worker-safety tragedy and a reminder that Europe’s defense rearmament depends on a limited industrial base whose production can be disrupted by accidents.",
+        "link": "https://apnews.com/article/beb2385e4ea476a03436dee667087c11"
+      },
+      {
+        "category": "Trade and regional diplomacy",
+        "headline": "Brazil, Canada and Mexico agree to deepen trade and security cooperation",
+        "summary": "The three countries announced a framework on the sidelines of the G20 to strengthen trade ties and cooperation against organized crime. Their joint agenda also includes critical minerals, food security, climate issues, and countering disinformation.",
+        "why": "The initiative shows middle powers seeking practical regional coordination as tariff uncertainty and competition for critical-mineral supply chains reshape trade relationships.",
+        "link": "https://apnews.com/article/7c1c2acc7410681e06c0b61f8d4d3a77"
+      }
+    ]
+  },
+  "papers": {
+    "domain1": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "20–30 min",
+      "title": "MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices",
+      "authors": "Hailong Yan, Ao Li, Xiangtao Zhang, Zhe Liu, Zenglin Shi, Ce Zhu, Le Zhang",
+      "year": "2025",
+      "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "field": "Mobile ML image enhancement and efficient inference",
+      "link": "https://openaccess.thecvf.com/content/ICCV2025/papers/Yan_MobileIE_An_Extremely_Lightweight_and_Effective_ConvNet_for_Real-Time_Image_ICCV_2025_paper.pdf",
+      "scholar": "https://scholar.google.com/scholar?q=MobileIE+An+Extremely+Lightweight+and+Effective+ConvNet+for+Real-Time+Image+Enhancement+on+Mobile+Devices",
+      "summary": "MobileIE targets low-light and underwater enhancement with a compact CNN that uses training-time multi-branch features but folds them into ordinary convolutions for inference. It pairs that deployment-oriented design with lightweight feature interaction, attention, and a locally weighted reconstruction loss.",
+      "problem": "Image enhancement models can recover detail and color but often carry too much compute or memory overhead for real-time mobile use. A small parameter count alone does not guarantee fast execution, so the design must also map cleanly to device operators and preserve visual quality on real enhancement benchmarks.",
+      "difficulty": "The key idea is to separate a richer training graph from a simpler inference graph. Re-parameterization merges parallel convolution branches after training; the feature-transform and attention modules must still add useful nonlinear and global/local context without creating costly runtime operators.",
+      "idea": "MobileIE’s multi-branch re-parameterized convolution learns across several receptive-field paths, then algebraically merges them into a standard convolution at inference. Incremental weight optimization supports that compact kernel, while a feature self-transform and hierarchical dual-path attention add feature interactions without retaining the training-time branch structure.",
+      "method": "The authors train in PyTorch and evaluate low-light enhancement on LOLv1 and LOLv2, reporting 600×400 timing for that task. Their complexity measurements cover a single NVIDIA 4090 GPU and a smartphone SoC identified as Snapdragon 8 Gen 3; the paper does not state the arithmetic precision or a named inference runtime/backend. MBRConv is re-parameterized for inference, while a local-variance-weighted loss adjusts pixel-error contributions.",
+      "results": "On LOLv1, MobileIE reports 23.62 dB PSNR and 0.812 SSIM versus IAT’s 23.38 dB and 0.808. At 600×400, latency is 0.895 ms on the 4090 and 6.72 ms on Snapdragon 8 Gen 3; IAT reports 6.204 ms and 202.3 ms respectively. MobileIE uses 4.047K parameters and 0.02 MB. These are the paper’s benchmark results, not a general FPS guarantee.",
+      "care": "The useful hardware result is the separately reported GPU and Snapdragon latency, not the small model size by itself. The paper does not specify precision or a software backend, and its 600×400 benchmark cannot establish performance at higher camera resolutions, other SoCs, or a production camera pipeline; validate quality and end-to-end latency on the intended device.",
+      "learn": [
+        "Re-parameterization can use parallel branches while learning, then collapse them into a simpler inference graph.",
+        "Report GPU and mobile SoC timing separately; MobileIE gives 0.895 ms and 6.72 ms for the same low-light task.",
+        "Judge compact enhancement models with both perceptual metrics and deployment measurements at a stated input size."
+      ],
+      "concepts": [
+        "Low-light enhancement",
+        "Convolution re-parameterization",
+        "Mobile SoC latency",
+        "PSNR and SSIM",
+        "Local-variance-weighted loss"
+      ]
+    },
+    "domain2": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "20–30 min",
+      "title": "A measurement-based calibration approach for highly scalable timing and energy modeling of EdgeAI multi-core systems",
+      "authors": "Quentin Dariol, Sébastien Le Nours, Sébastien Pillement, Ralf Stemmer, Domenik Helms, Kim Grüttner",
+      "year": "2026",
+      "venue": "Journal of Systems Architecture, 175, article 103738",
+      "field": "Edge AI multi-core timing and energy modeling",
+      "link": "https://doi.org/10.1016/j.sysarc.2026.103738",
+      "scholar": "https://scholar.google.com/scholar?q=A+measurement-based+calibration+approach+for+highly+scalable+timing+and+energy+modeling+of+EdgeAI+multi-core+systems",
+      "summary": "This paper builds a fast timing-and-energy estimation flow for mapping neural networks onto embedded multi-core systems. It combines SystemC electronic-system-level simulation with analytical models, then calibrates the estimates against measured prototype behavior.",
+      "problem": "A neural network’s latency and energy depend on how its layers are mapped across cores and on effects such as shared-resource contention and power management. Running every mapping on hardware is slow, while an uncalibrated simulator can miss these platform effects and mislead design-space exploration.",
+      "difficulty": "The work connects ANN mapping, an electronic-system-level platform model, and measurements from a real prototype. The main challenge is to calibrate timing and energy predictions so that many candidate mappings can be screened quickly without losing the accuracy needed to compare them.",
+      "idea": "Use a small set of measured executions to tune reusable analytical and SystemC models, then evaluate many mappings in simulation. The model makes design-space exploration practical: estimate each mapping’s timing and energy, compare it to a baseline, and send promising candidates to more detailed validation.",
+      "method": "The authors implement a tile-based multi-core prototype model and compare it against real measurements for 54 ANN mappings, including cases with and without power management. The flow combines SystemC electronic-system-level simulation with analytical models and a measurement-based calibration process, so platform effects such as parallelism and shared-resource contention are represented without executing every candidate on the prototype.",
+      "results": "For the evaluated prototype and 54 mappings, the paper reports timing prediction above 97% accuracy and energy prediction above 93%, with less than two seconds to evaluate a mapping. Design-space exploration found implementations up to 24% faster and 16% lower in energy than the selected baseline. These gains describe the tested platform and mappings, not every EdgeAI system.",
+      "care": "The model’s value depends on the quality and coverage of its calibration measurements. The reported prediction accuracy and best-case improvements are specific to one tile-based prototype and its evaluated ANN mappings; a different memory hierarchy, accelerator, voltage policy, or workload needs new calibration and validation.",
+      "learn": [
+        "Calibrating models with real measurements can make architecture simulation both faster and more credible.",
+        "Timing and energy must be evaluated together because the mapping with lowest latency need not use the least energy.",
+        "Use simulation to rank candidates, then validate the best mappings on target hardware."
+      ],
+      "concepts": [
+        "Electronic-system-level modeling",
+        "SystemC",
+        "Measurement-based calibration",
+        "ANN mapping",
+        "Design-space exploration"
+      ]
+    },
+    "outside1": {
+      "content_type": "explainer",
+      "level": "accessible",
+      "reading_time": "10–15 min",
+      "title": "Bioluminescence",
+      "authors": "The Ocean Portal Team",
+      "year": "undated",
+      "venue": "Smithsonian Ocean",
+      "field": "Marine biology and ocean ecology",
+      "link": "https://ocean.si.edu/ocean-life/fish/bioluminescence",
+      "scholar": null,
+      "summary": "The Smithsonian guide explains how marine organisms make light and use it for feeding, mating, and defense. Ocean physics shapes which colors travel far enough to work as signals, so a glow is both a chemical trick and an ecological tool.",
+      "problem": "Sunlight fades with depth, leaving many ocean animals in darkness. The guide asks how organisms can produce a visible signal there, and how those signals help them find food, attract mates, or avoid becoming food themselves.",
+      "difficulty": "No specialist biology is needed: the page introduces light-producing chemicals and then groups examples by purpose. It explains luciferin as a molecule involved in producing light and luciferase as a catalyst that speeds the reaction, with illustrations to make the examples easy to follow.",
+      "idea": "Think of bioluminescence as a controllable signaling system. An animal can choose when to glow, while the ocean limits which colors travel; the same ability can lure a meal, attract a mate, startle a predator, or help an animal blend against light from above.",
+      "method": "The Smithsonian Ocean Portal synthesizes marine-biology examples into a public explainer. It describes the chemical reaction involving luciferin and oxygen, the role of luciferase in many organisms, and observations of light-producing life across the water column. It then connects those mechanisms to feeding, courtship, and protection.",
+      "results": "Most ocean bioluminescence is blue-green because shorter wavelengths travel farther underwater than red light. The page’s examples make the central lesson memorable: biological light serves many jobs, from attracting prey to hiding an animal through counterillumination.",
+      "care": "This is a public-facing synthesis, not a primary research review. The page says bioluminescence may be the most common form of communication on the planet; keep the word may in mind because that statement is presented as a possibility rather than a settled count.",
+      "learn": [
+        "Luciferin reacts with oxygen to produce light; luciferase helps speed the reaction in many organisms.",
+        "Blue-green light travels farther through seawater than longer red wavelengths.",
+        "An animal’s glow can attract prey or mates, distract predators, or conceal its outline."
+      ],
+      "concepts": [
+        "Bioluminescence",
+        "Luciferin",
+        "Luciferase",
+        "Counterillumination"
+      ]
+    },
+    "outside2": {
+      "content_type": "news feature",
+      "level": "accessible",
+      "reading_time": "15–20 min",
+      "title": "US Postal Service turns 250. Here’s how it has evolved over the years",
+      "authors": "Associated Press",
+      "year": "2026",
+      "venue": "AP News",
+      "field": "Public infrastructure and United States history",
+      "link": "https://apnews.com/article/us-postal-service-250th-anniversary-f3767d7216b8779a95a6b27cd8082737",
+      "scholar": null,
+      "summary": "This AP feature traces how postal routes and the US Postal Service helped connect a growing country, from colonial-era correspondence through the Pony Express and rural delivery. Its memorable example is the shift from recipients paying cash to prepaid postage stamps.",
+      "problem": "Before fast electronic communication, a dependable mail network was one of the few ways to connect distant communities and government. The feature follows how the postal system adapted to a larger nation and changing needs, including the practical problem of collecting postage from recipients.",
+      "difficulty": "The article is a chronological history told through familiar examples of mail and transportation. It needs no prior knowledge of postal policy; the change from recipient-paid letters to prepaid postage is an easy entry point to a broader story about building public infrastructure.",
+      "idea": "A postal network does more than move letters: it helps people, markets, and public institutions reach across distance. Standardized prepaid stamps, first issued in the United States in 1847, made payment easier to collect and helped turn delivery into a more predictable service.",
+      "method": "The AP feature walks through dated milestones in the postal system’s development, including early routes, the first US postage stamp in 1847, and later delivery innovations. It uses those examples to explain how transportation, payment rules, and public demand changed the service over time.",
+      "results": "The story shows the post office as a changing national network rather than a static mail carrier. Prepaid postage shifted the burden of payment from the recipient to the sender, while expanding routes and delivery options helped connect communities that private services might not reach consistently.",
+      "care": "This is a US-centered historical feature written for a broad audience, so it compresses a long institutional history into selected milestones. Read it for the link between communication and public infrastructure; a detailed chronology or policy history would require additional archival sources.",
+      "learn": [
+        "Postal routes helped connect communities and public institutions across long distances.",
+        "Prepaid stamps simplified collection by making the sender pay before delivery.",
+        "A national delivery network changes as transport, settlement, and communication needs change."
+      ],
+      "concepts": [
+        "Postal routes",
+        "Prepaid postage",
+        "Public infrastructure",
+        "Pony Express"
+      ]
+    }
+  },
+  "stocks": {
+    "us": [
+      {
+        "symbol": "AAPL",
+        "price": "$327.68",
+        "change": -1.5,
+        "reason": "15 Dec 2026 close, latest completed US session; source: https://finance.yahoo.com/quote/AAPL/history/",
+        "thesis": "Hardware and services together make repeat customer spending an important read-through beyond a single device cycle.",
+        "risk": "Premium device demand is exposed to consumer spending, product-cycle execution, and competition."
+      },
+      {
+        "symbol": "JPM",
+        "price": "$290.41",
+        "change": -1.25,
+        "reason": "15 Dec 2026 close, latest completed US session; source: https://stockanalysis.com/stocks/jpm/history/",
+        "thesis": "A diversified banking business provides a read-through on credit conditions, deposits, and capital-markets activity.",
+        "risk": "Credit losses, deposit competition, and rate changes can pressure earnings and capital."
+      },
+      {
+        "symbol": "NVDA",
+        "price": "$119.22",
+        "change": -3.56,
+        "reason": "15 Dec 2026 close, latest completed US session; source: https://stockanalysis.com/stocks/nvda/history/?period=daily",
+        "thesis": "Its accelerator and software ecosystem remains a key barometer for AI infrastructure spending.",
+        "risk": "High expectations, export controls, and concentrated customer investment can amplify volatility."
+      }
+    ],
+    "india": [
+      {
+        "symbol": "RELIANCE",
+        "price": "₹1,271.00",
+        "change": -0.99,
+        "reason": "15 Dec 2026 close, latest completed India session; source: https://www.nse.in/get-quote/equity/RELIANCE/Reliance-Industries-Limited",
+        "thesis": "Energy, retail, and telecom exposure gives a broad view of Indian consumption and investment trends.",
+        "risk": "Capital intensity, commodity prices, and execution across distinct businesses can affect returns."
+      },
+      {
+        "symbol": "HDFCBANK",
+        "price": "₹874.20",
+        "change": -0.09,
+        "reason": "15 Dec 2026 close, latest completed India session; source: https://www.nseindia.in/get-quote/equity/HDFCBANK/HDFC%20BANK%20LIMITED",
+        "thesis": "Loan growth, deposit costs, and asset quality make the bank a useful read-through on private-sector credit.",
+        "risk": "Deposit competition, credit quality, and interest-rate changes can squeeze margins or raise provisions."
+      },
+      {
+        "symbol": "INFY",
+        "price": "₹1,164.10",
+        "change": -2.11,
+        "reason": "15 Dec 2026 close, latest completed India session; source: https://www.nseindia.in/get-quote/equity/INFY/Infosys-Limited",
+        "thesis": "Enterprise-services revenue offers a signal for global IT budgets and digital-transformation work.",
+        "risk": "Slow client spending, pricing pressure, and staffing costs can weigh on growth and margins."
+      }
+    ]
+  },
+  "earnings": {
+    "us": [
+      {
+        "symbol": "ACN",
+        "company": "Accenture",
+        "report_date": "2026-12-17",
+        "timing": "Before market open",
+        "fiscal_period": "Q1 FY2027",
+        "why_watch": "Watch new bookings and revenue growth, including whether AI demand converts into billable consulting and managed-services work.",
+        "link": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
+      },
+      {
+        "symbol": "NKE",
+        "company": "NIKE, Inc.",
+        "report_date": "2026-12-17",
+        "timing": "After market close",
+        "fiscal_period": "Q2 FY2027",
+        "why_watch": "Watch regional revenue, especially North America and Greater China, alongside inventory and gross-margin progress.",
+        "link": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
+      },
+      {
+        "symbol": "MU",
+        "company": "Micron Technology",
+        "report_date": "2026-12-17",
+        "timing": "Time not confirmed",
+        "fiscal_period": "Q1 FY2027",
+        "why_watch": "Watch DRAM and HBM supply-demand, memory pricing, and gross-margin guidance for signs of AI-server demand spreading through memory markets.",
+        "link": "https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-report-fiscal-first-quarter-results-december-7"
+      },
+      {
+        "symbol": "GIS",
+        "company": "General Mills",
+        "report_date": "2026-12-17",
+        "timing": "Time not confirmed",
+        "fiscal_period": "Q2 FY2027",
+        "why_watch": "Watch organic net sales and volume to see whether pricing and promotions are translating into durable consumer demand.",
+        "link": "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-to-Webcast-Fiscal-2027-Second-Quarter-Earnings-Results-on-December-17-2026/default.aspx"
+      },
+      {
+        "symbol": "DRI",
+        "company": "Darden Restaurants",
+        "report_date": "2026-12-18",
+        "timing": "Before market open",
+        "fiscal_period": "Q2 FY2027",
+        "why_watch": "Watch same-restaurant sales and traffic alongside food and labor costs across its restaurant brands.",
+        "link": "https://investor.darden.com/news-releases/news-release-details/darden-restaurants-release-fiscal-2027-second-quarter-results"
+      }
+    ]
+  },
+  "takeaways": {
+    "remember": [
+      "MobileIE learns with multiple convolution branches, then folds them into standard inference convolutions to simplify deployment.",
+      "The paper reports mobile SoC latency separately from GPU latency; hardware, resolution, and runtime context change the meaning of an FPS headline.",
+      "Measurement-calibrated models can screen many embedded ANN mappings quickly, but calibration must match the platform and workload.",
+      "Delhi’s QR road service turns a maintenance complaint into a geo-tagged, trackable public-service request; execution will determine its value.",
+      "India’s diet-risk story points to a combination of low protective-food intake and excess salt or sugary drinks, not one isolated dietary cause."
+    ],
+    "explore": "MobileIE shows how a training graph can be re-parameterized into a device-friendly inference graph, while the EdgeAI calibration paper shows how measured timing and energy can guide mapping choices. A useful next investigation is to reproduce MobileIE on a target phone at several resolutions, record SoC latency and energy with the exact runtime and precision, and compare those results with a calibrated model while tracking PSNR and SSIM. That would test whether operator simplification delivers an end-to-end camera benefit under realistic memory and power limits."
+  }
+}
