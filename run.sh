@@ -229,6 +229,7 @@ for index in "${!TARGET_DATES[@]}"; do
     "$CODEX_BIN" --search exec \
         --model "$selected_model" \
         --config "model_reasoning_effort=\"$selected_reasoning\"" \
+        --config 'plugins."canva@openai-curated-remote".enabled=false' \
         "${agent_args[@]}" \
         --approve-for-me \
         -C "$SCRIPT_DIR" \
