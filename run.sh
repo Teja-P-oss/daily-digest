@@ -8,6 +8,7 @@ TARGET_DATE=""
 DAYS=""
 REPLACE=false
 CHECK_ONLY=false
+SERIAL=false
 MAX_ADVANCE_DAYS=7
 CODEX_MODEL="${CODEX_MODEL:-gpt-6-luna}"
 # Keep the desktop default on the known-good model; set CODEX_ADVANCE_MODEL to a cheaper
@@ -17,11 +18,12 @@ CODEX_REASONING_EFFORT="${CODEX_REASONING_EFFORT:-xhigh}"
 CODEX_ADVANCE_REASONING_EFFORT="${CODEX_ADVANCE_REASONING_EFFORT:-$CODEX_REASONING_EFFORT}"
 
 usage() {
-    echo "Usage: bash run.sh [NUMBER_OF_DAYS] [--date YYYY-MM-DD] [--force] [--check]"
+    echo "Usage: bash run.sh [NUMBER_OF_DAYS] [--date YYYY-MM-DD] [--force] [--serial] [--check]"
     echo "  N        Prepare tomorrow through the next N future calendar days (maximum 7)."
     echo "  --date   Generate today or a historical date; default is today in Asia/Kolkata."
     echo "  --force  Deliberately replace editions that already exist."
     echo "  --check  Verify the local Codex installation and ChatGPT login only."
+    echo "  --serial Research directly without parallel subagents (useful for troubleshooting)."
 }
 
 while [[ $# -gt 0 ]]; do
@@ -40,6 +42,10 @@ while [[ $# -gt 0 ]]; do
             ;;
         --check)
             CHECK_ONLY=true
+            shift
+            ;;
+        --serial)
+            SERIAL=true
             shift
             ;;
         -h|--help)
@@ -177,6 +183,16 @@ fi
 echo "Current/historical model: $CODEX_MODEL ($CODEX_REASONING_EFFORT reasoning)"
 echo "Advance model: $CODEX_ADVANCE_MODEL ($CODEX_ADVANCE_REASONING_EFFORT reasoning)"
 
+if [[ "$SERIAL" == "true" ]]; then
+    research_instruction="Research all sections directly without spawning subagents. Retain all editorial checks from RESEARCH_WORKFLOW.md."
+    agent_args=(--disable multi_agent --config agents.enabled=false)
+    echo "Research mode: serial (subagents disabled)."
+else
+    research_instruction="Follow RESEARCH_WORKFLOW.md. Spawn three research workers concurrently for the inside papers, outside learning, and markets/earnings. Research both news feeds yourself while they work. Collect complete JSON fragments, write the editorial fragment, and use assemble_digest.py to merge and validate without rewriting every section. Only you may publish. Record section timings and total elapsed time. If native subagent tools are unavailable, report that limitation and research serially."
+    agent_args=(--enable multi_agent --config agents.enabled=true --config agents.max_concurrent_threads_per_session=3)
+    echo "Research mode: three parallel workers plus the news coordinator."
+fi
+
 if [[ "$CHECK_ONLY" == "true" ]]; then
     echo "Codex desktop generation is ready."
     exit 0
@@ -207,12 +223,13 @@ for index in "${!TARGET_DATES[@]}"; do
         selected_reasoning="$CODEX_REASONING_EFFORT"
     fi
 
-    prompt="You are running the Teja's Daily Digest desktop publishing task. Read AGENTS.md and DIGEST_BRIEF.md before acting. Generate the edition for $date_value. $mode_instruction Use live web search and verify every factual claim and source URL. Inspect recent archive titles and fields: avoid exact repeats, rotate overused subtopics, use the required one-anchor-plus-one-adjacent inside mix with a hardware-optimized ML image/video-processing paper in domain1 every day and a different interest track in domain2, and keep outside learning picks beginner-friendly. Include the verified upcoming US earnings calendar. Keep prose compact while satisfying the schema. Prepare the complete digest JSON in a temporary file outside data/. Do not change application code. Do not call run.sh recursively. Publish only through bash publish.sh with the correct --date and --input arguments. $replace_instruction Complete the task only after validation, commit, and push succeed; otherwise preserve the existing archive and explain the failure."
+    prompt="You are running the Teja's Daily Digest desktop publishing task. Read AGENTS.md and DIGEST_BRIEF.md before acting. Generate the edition for $date_value. $mode_instruction $research_instruction Use live web search and verify every factual claim and source URL. Inspect recent archive titles and fields: avoid exact repeats, rotate overused subtopics, use the required one-anchor-plus-one-adjacent inside mix with a hardware-optimized ML image/video-processing paper in domain1 every day and a different interest track in domain2, and keep outside learning picks beginner-friendly. Include the verified upcoming US earnings calendar. Keep prose compact while satisfying the schema. Prepare the complete digest JSON in a temporary file outside data/. Do not change application code. Do not call run.sh recursively. Publish only through bash publish.sh with the correct --date and --input arguments. $replace_instruction Complete the task only after validation, commit, and push succeed; otherwise preserve the existing archive and explain the failure."
 
     echo "Launching Codex for $date_value through your ChatGPT subscription with $selected_model ($selected_reasoning reasoning)..."
     "$CODEX_BIN" --search exec \
         --model "$selected_model" \
         --config "model_reasoning_effort=\"$selected_reasoning\"" \
+        "${agent_args[@]}" \
         --approve-for-me \
         -C "$SCRIPT_DIR" \
         "$prompt"

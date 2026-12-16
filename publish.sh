@@ -11,7 +11,7 @@ if ! command -v python3 &> /dev/null; then
 fi
 
 echo "Checking/Installing publishing dependencies..."
-python3 -m pip install -q --disable-pip-version-check -r "$SCRIPT_DIR/requirements.txt"
+python3 -m pip install -q --no-cache-dir --disable-pip-version-check -r "$SCRIPT_DIR/requirements.txt"
 
 echo "Fetching latest changes from GitHub..."
 git -C "$SCRIPT_DIR" pull --rebase

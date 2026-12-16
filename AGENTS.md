@@ -26,3 +26,12 @@ adjacent days. Follow the brief's one-anchor-plus-one-adjacent topic rotation in
 both inside slots to RAW/ISP. The daily `domain1` anchor must cover ML-based image/video processing
 with concrete hardware optimization and clearly qualified hardware-performance evidence, as specified
 in the brief; keep `domain2` on a different interest track.
+
+## Parallel research in Codex
+
+For generation, the coordinating agent must use the bounded parallel workflow in
+`RESEARCH_WORKFLOW.md`: three research workers plus the coordinator researching news, followed by
+one editorial review and one publisher. This applies to desktop chats and the Codex launcher.
+Research workers must not delegate further, change application/archive files, or publish. If the
+user requests serial work or subagent tools are unavailable, complete the same sections serially.
+Keep separate edition dates sequential so later editions see the updated archive.

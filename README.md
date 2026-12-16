@@ -22,11 +22,21 @@ generation to `gpt-6-luna` with xhigh reasoning, then asks Codex to research the
 valid JSON, run the safe publisher, commit the result, and push it to GitHub. This path uses the
 ChatGPT subscription rather than `OPENAI_API_KEY` billing.
 
+Research now uses three parallel Codex workers: inside-domain papers, outside learning, and
+markets/earnings. The main agent researches India/world news at the same time, then reviews the
+results, writes takeaways, and uses `assemble_digest.py` to merge the section files directly.
+Only the main agent validates and publishes. The same workflow applies when generating from a
+desktop chat through `AGENTS.md`; see `RESEARCH_WORKFLOW.md` for section ownership and checks.
+Parallel work can reduce elapsed time but can use more tokens. No fixed speedup is guaranteed.
+
 Useful commands:
 
 ```bash
 # Confirm that Codex is installed and signed in with ChatGPT
 bash run.sh --check
+
+# Troubleshoot with direct research and no subagents
+bash run.sh --serial
 
 # Generate a historical edition
 bash run.sh --date 2026-08-15

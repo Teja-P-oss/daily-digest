@@ -1,8 +1,10 @@
 from __future__ import annotations
 
+import io
 import json
 import tempfile
 import unittest
+from contextlib import redirect_stderr
 from datetime import date, timedelta
 from pathlib import Path
 from types import SimpleNamespace
@@ -292,8 +294,11 @@ class OpenAIRequestTests(unittest.TestCase):
 
     def test_future_days_argument_is_positional_and_capped_at_seven(self) -> None:
         self.assertEqual(api_generator.build_parser().parse_args(["7"]).days, 7)
-        with self.assertRaises(SystemExit):
+        expected_error = io.StringIO()
+        with redirect_stderr(expected_error), self.assertRaises(SystemExit) as raised:
             api_generator.build_parser().parse_args(["8"])
+        self.assertEqual(raised.exception.code, 2)
+        self.assertIn("invalid choice", expected_error.getvalue())
 
     def test_days_mode_marks_every_api_request_as_advance(self) -> None:
         today = digest_app.today_in_ist()
