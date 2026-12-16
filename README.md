@@ -29,11 +29,13 @@ Only the main agent validates and publishes. The same workflow applies when gene
 desktop chat through `AGENTS.md`; see `RESEARCH_WORKFLOW.md` for section ownership and checks.
 Parallel work can reduce elapsed time but can use more tokens. No fixed speedup is guaranteed.
 
-The launcher disables the unused Canva plugin for its own Codex invocation. This avoids loading
-its OAuth-dependent connector during digest research without changing your account connection.
+The launcher and trusted-project `.codex/config.toml` disable the unused Canva connector by its
+app ID and bundled MCP server. A local plugin activation flag alone does not disable the remote
+account connection. The project settings apply to new Codex sessions opened in this checkout.
 An `AuthRequired` / `invalid_token` error mentioning `openai.canva.com` is a Canva authentication
 failure, not digest validation or Git publishing. Reconnect Canva in your plugin settings to restore
-design tasks. Desktop chats may still load account-managed connectors independently of this launcher.
+design tasks. Existing desktop chats may retain already-started connector transports; reopen the
+project in a fresh chat after changing these settings.
 
 Useful commands:
 

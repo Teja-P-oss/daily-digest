@@ -1,0 +1,7 @@
+# Digest research uses built-in web search and shell tools, not Canva.
+# Remote account plugins are not disabled by plugins.<id>.enabled alone.
+[apps.connector_68df33b1a2d081918778431a9cfca8ba]
+enabled = false
+
+[plugins."canva@openai-curated-remote".mcp_servers.canva]
+enabled = false
