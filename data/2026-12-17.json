@@ -1,0 +1,322 @@
+{
+  "edition": {
+    "kind": "current",
+    "generated_on": "2026-12-17",
+    "note": "Current edition for 17 December 2026."
+  },
+  "news": {
+    "india": [
+      {
+        "category": "Maritime security",
+        "headline": "Two Indian sailors feared missing after vessel attack off Djibouti",
+        "summary": "India condemned the 16 December attack on the commercial vessel MT Lilac off Djibouti. The Ministry of External Affairs said two Indian nationals were feared missing and that the Indian Navy and embassy were coordinating with local responders; the projectile's source was unknown.",
+        "why": "The Gulf of Aden is a major route between the Indian Ocean and Red Sea. The incident puts crew safety, consular response and the security of commercial shipping back in focus.",
+        "link": "https://www.indiatoday.in/amp/india/story/mt-lilac-attack-two-indians-feared-missing-off-djibouti-coast-3063275-2026-12-17"
+      },
+      {
+        "category": "Defence",
+        "headline": "IAF airlifts indigenous Zorawar light tank from Chandigarh to Leh",
+        "summary": "The Indian Air Force transported the 25-tonne Zorawar to Leh, at 10,628 feet, aboard a C-17 Globemaster III. DRDO and Larsen & Toubro developed the light tank for terrain where heavier armour is harder to move.",
+        "why": "The airlift demonstrates a key deployment constraint for high-altitude armour: a platform must be light and compact enough to reach remote areas quickly, as well as capable once there.",
+        "link": "https://www.hindustantimes.com/india-news/iaf-airlifts-indigenous-zorawar-light-tank-from-chandigarh-to-leh-in-c-17-aircraft-101797432323381.html"
+      },
+      {
+        "category": "Law and governance",
+        "headline": "Supreme Court clarifies RTI limits in sensitive INX Media case records",
+        "summary": "The Supreme Court set aside a Delhi High Court order permitting disclosure of underlying prosecution-sanction material sought by a former Finance Ministry official facing trial. It said RTI exemptions may protect sensitive information when disclosure could hinder proceedings.",
+        "why": "The ruling draws a boundary between public access and fair-trial safeguards. Its reasoning concerns statutory exemptions and sensitive case material, rather than a blanket rule against access to government records.",
+        "link": "https://indianexpress.com/article/legal-news/supreme-court-draws-rti-line-in-inx-media-case-11009127/"
+      },
+      {
+        "category": "Education",
+        "headline": "Nilekani-led panel may recommend paper or computer choice for NEET 2027",
+        "summary": "The task force is expected to propose letting candidates choose between pen-and-paper and computer-based NEET formats for an initial period. The government retains the final decision, and the panel expects to submit its report by 28 December.",
+        "why": "A gradual switch could make a high-stakes exam more accessible while testing the logistics of computer delivery. The format remains a proposal, so candidates still need a formal decision from the government.",
+        "link": "https://indianexpress.com/article/education/nilekani-led-committee-likely-to-suggest-hybrid-mode-for-neet-2027-11009152/"
+      },
+      {
+        "category": "Science and aerospace",
+        "headline": "Former DRDO chief Satheesh Reddy elected an AIAA Fellow",
+        "summary": "The American Institute of Aeronautics and Astronautics elected G. Satheesh Reddy as a Fellow, recognizing his work in defence and aerospace research. Hindustan Times reports he is the second Indian scientist to receive the distinction in the past nine decades.",
+        "why": "The award puts Indian contributions to aerospace engineering in an international professional context and recognizes work spanning research, development and national defence programmes.",
+        "link": "https://www.hindustantimes.com/india-news/former-drdo-chief-satheesh-reddy-elected-fellow-of-american-institute-of-aeronautics-and-astronautics-aiaa-101797500624859.html"
+      }
+    ],
+    "world": [
+      {
+        "category": "Conflict and peacekeeping",
+        "headline": "Israeli artillery strike kills four UN personnel at a facility in Syria",
+        "summary": "Israeli artillery hit a UN facility in southern Syria on 16 December, killing four personnel, including Nepalese peacekeepers. Israel said its initial inquiry found a shell had deviated from its target and that the investigation would continue.",
+        "why": "The deaths raise immediate questions about protecting peacekeepers in a volatile buffer zone and could intensify regional tensions while Israel and Syria seek to preserve a ceasefire.",
+        "link": "https://apnews.com/article/israel-syria-united-nations-assad-sharaa-b49c46a551c63afd2408e6856d735e7c"
+      },
+      {
+        "category": "Technology policy",
+        "headline": "Google will let schools disable AI features after a $1 billion FTC settlement",
+        "summary": "Google said schools and parents will be able to turn off AI features in Search after agreeing to a $1 billion settlement with the Federal Trade Commission. The FTC alleged the company integrated AI into tools used by children without giving parents a way to disable it.",
+        "why": "The case shows that school technology choices, parental controls and children’s data protections can shape how quickly AI features are deployed in classrooms.",
+        "link": "https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27"
+      },
+      {
+        "category": "Monetary policy",
+        "headline": "Bank of England holds rate at 4% in a narrow 5–4 vote",
+        "summary": "The Bank of England’s Monetary Policy Committee kept Bank Rate at 4%, with five members voting to hold and four preferring a quarter-point increase. The Bank cited persistent inflation pressure while noting that lower energy prices had eased some risks.",
+        "why": "The close vote signals real disagreement about how to respond to energy-driven inflation. Pay, prices and economic slack will help determine whether the Bank raises rates again in February.",
+        "link": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/2026/monetary-policy-summary-and-minutes-december-2026.pdf"
+      },
+      {
+        "category": "Migration",
+        "headline": "Rwanda says it could sign an EU migrant-return deal in January",
+        "summary": "Rwanda’s interior minister said an agreement with Austria, Denmark, Germany, Greece and the Netherlands could be signed in January, with initial arrivals possible around mid-2027. The UN refugee agency has said it is advising the countries on human-rights standards.",
+        "why": "The proposal could expand cross-border migration enforcement and will test how states reconcile return arrangements with protections for people who may face harm if sent elsewhere.",
+        "link": "https://apnews.com/article/rwanda-migration-eu-return-hub-asylum-f90a629b1ae0afc6758aa23d878f6ac4"
+      },
+      {
+        "category": "Climate and energy",
+        "headline": "China’s emissions may fall in 2026 for the first time in a decade",
+        "summary": "A Global Carbon Project forecast reported by Reuters suggests China’s carbon emissions could decline 0.9% to 12.3 billion tonnes this year, helped by renewable power growth and lower fossil-fuel use in transport. New coal capacity and winter demand remain risks to the forecast.",
+        "why": "A sustained fall in the world’s largest emitter would affect global climate trajectories, but one year of lower emissions would not establish a durable peak while coal use can still rebound.",
+        "link": "https://uk.marketscreener.com/news/china-s-carbon-emissions-set-for-first-fall-in-decade-as-early-peak-looks-likelier-ce7850dcde8af623"
+      }
+    ]
+  },
+  "papers": {
+    "domain1": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "25–35 min",
+      "title": "EdgeTAM: On-Device Track Anything Model",
+      "authors": "Chong Zhou, Chenchen Zhu, Yunyang Xiong, Saksham Suri, Fanyi Xiao, Lemeng Wu, Raghuraman Krishnamoorthi, Bo Dai, Chen Change Loy, Vikas Chandra, Bilge Soran",
+      "year": "2025",
+      "venue": "CVPR 2025",
+      "field": "Video object segmentation and mobile ML",
+      "link": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhou_EdgeTAM_On-Device_Track_Anything_Model_CVPR_2025_paper.pdf",
+      "scholar": "https://scholar.google.com/scholar?q=EdgeTAM%3A+On-Device+Track+Anything+Model",
+      "summary": "EdgeTAM adapts SAM 2 for promptable video segmentation on phones. It finds that dense memory cross-attention remains expensive even after replacing the image encoder, then compresses frame memories with a spatially structured Perceiver and distills from SAM 2 to recover mask quality without added inference work.",
+      "problem": "SAM 2 stores dense features from prior frames, then repeatedly attends to them while segmenting the current frame. This memory attention can dominate mobile latency, so shrinking the image backbone alone does not make the whole video model practical. Aggressively pooling memories is faster but removes spatial detail needed for accurate object masks.",
+      "difficulty": "The paper combines video segmentation, promptable masks, attention, and teacher–student distillation. The central engineering problem is easier to follow than its training setup: reduce the history the model must revisit while preserving enough spatial structure to keep object boundaries and identity stable across occlusion and motion.",
+      "idea": "Compress each frame's dense memory into a fixed number of learned tokens while retaining a 2D layout. Global queries summarize the whole frame; local queries each cover a non-overlapping region, so the representation stays spatially anchored. Then distill image and memory features from SAM 2 into the compact student to repair the accuracy lost through compression.",
+      "method": "For deployment, the authors convert EdgeTAM to Core ML and state that iPhone benchmarks use the CPU and Neural Engine (NPU) on an iPhone 15 Pro Max. The default model uses a RepViT-M1 image encoder, two memory-attention blocks, and 256 global plus 256 spatial latents; the model input is 1024×1024. The repository describes the 16-FPS model as running without quantization, while the paper does not state the exact numeric precision used by each Core ML operation. It reports no phone energy or peak-memory measurements; A100 results use a separate torch.compile backend.",
+      "results": "The paper reports 15.7 FPS (rounded to 16) on iPhone 15 Pro Max. In a shorter-schedule ablation, adding the 2D Perceiver and distillation raises SA-V J&F from 63.5/62.1 to 65.7/65.8 on validation/test while reported speed rises from 2.5 to 15.7 FPS. In the full comparison, EdgeTAM reaches 72.3/71.7 J&F versus SAM 2.1-B+'s 76.8/77.0, so the speed gain carries an accuracy gap.",
+      "care": "A later Core ML comparison script in the project precomputes the image embedding and times only prompt encoding plus mask decoding. That is useful for measuring interactive re-prompt latency, but it does not establish fresh-frame video throughput. Read the 15.7-FPS result as the paper's reported device benchmark, not a guaranteed camera-stream rate; test image encoding, memory transfer, post-processing, and sustained thermals together on the target phone.",
+      "learn": [
+        "Profile memory attention before spending all the optimization budget on the image backbone.",
+        "For dense masks, compress history while preserving spatial position; generic pooling can erase detail that prompts and boundaries need.",
+        "Separate prompt-response latency from per-frame video throughput, and include the image encoder in an end-to-end mobile benchmark."
+      ],
+      "concepts": [
+        "Video object segmentation",
+        "Promptable segmentation",
+        "2D Spatial Perceiver",
+        "Feature distillation",
+        "Core ML and Neural Engine"
+      ]
+    },
+    "domain2": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "20–30 min",
+      "title": "vMCU: Coordinated Memory Management and Kernel Optimization for DNN Inference on MCUs",
+      "authors": "Size Zheng, Renze Chen, Meng Li, Zihao Ye, Luis Ceze, Yun Liang",
+      "year": "2024",
+      "venue": "Proceedings of Machine Learning and Systems 6 (MLSys 2024)",
+      "field": "TinyML runtimes and embedded memory optimization",
+      "link": "https://proceedings.mlsys.org/paper_files/paper/2024/file/d5a655b8b373737b4f2aea8f78e5e754-Paper-Conference.pdf",
+      "scholar": "https://scholar.google.com/scholar?q=vMCU%3A+Coordinated+Memory+Management+and+Kernel+Optimization+for+DNN+Inference+on+MCUs",
+      "summary": "vMCU changes how neural-network kernels use tiny microcontroller RAM. By coordinating memory allocation with the kernel's tiling, it overlaps tensor segments whose lifetimes do not conflict, allowing larger existing networks to run within very small SRAM budgets without retraining their weights.",
+      "problem": "Microcontrollers may have only 128 KB of RAM, while even one ordinary convolution layer can need more activation storage than that. Existing runtimes often allocate memory at whole-tensor granularity; when input and output tensors cannot overlap completely, they reserve separate buffers and can hit out-of-memory even if portions of those tensors are no longer needed at the same time.",
+      "difficulty": "This is a systems paper: its gains depend on kernel loop order, tile size, register use, and each tensor segment's lifetime. Readers who know convolution will recognize the dataflow, but will need to track why partial overlap is safe and how circular-buffer wraparound and output writes avoid corrupting input values.",
+      "idea": "Treat SRAM as a circular pool of fixed-size segments rather than reserving a whole buffer for each tensor. A kernel streams through tiles, frees input segments once their last read is complete, and writes output segments into the released space. Kernel-aware scheduling makes memory allocation and computation cooperate instead of asking a separate runtime to guess safe whole-tensor overlaps.",
+      "method": "The authors implement generated kernels and evaluate them on physical STM32-F411RE (ARM Cortex-M4, 128 KB RAM) and STM32-F767ZI (Cortex-M7, 512 KB RAM) boards. Single-layer pointwise-convolution tests compare against TinyEngine; multi-layer inverted bottlenecks from MCUNet are compared with TinyEngine and HMCOS. The implementation uses two-level tiling coordinated with segment sizes and does not require retraining or changing model weights. The paper reports RAM use and energy, and also lists latency for the MCUNet-VWW modules.",
+      "results": "Against TinyEngine, single-layer tests on the Cortex-M4 reduce RAM by 12.01%–49.45%, with three cases that TinyEngine cannot fit now running. On the Cortex-M7, the same cases use 20.6%–53.0% less energy and 18.5%–40.0% less latency. For the MCUNet-5fps-VWW graph, vMCU lowers the peak memory bottleneck by 61.5% versus TinyEngine while overall module latency remains comparable at 1.03×; this is a systems resource result, not an increase in model accuracy.",
+      "care": "The savings depend on the model's layer shapes and opportunities for safe segment overlap; changing tile sizes also changes address checks, scratch-buffer needs, and generated code. Results cover selected ARM Cortex-M4/M7 boards and CNN workloads, so they do not directly predict behavior on mobile NPUs or arbitrary operators. The practical lesson is to measure peak live activations and energy on the actual target rather than infer deployability from parameter count.",
+      "learn": [
+        "Whole-tensor lifetime analysis leaves avoidable SRAM unused when only part of an input is still live.",
+        "Kernel tiling and memory allocation can be co-designed so freed input regions hold output tiles.",
+        "Post-training runtime work can make a fixed network fit smaller hardware without changing its weights."
+      ],
+      "concepts": [
+        "TinyML",
+        "Microcontroller unit (MCU)",
+        "Segment-level memory management",
+        "Circular buffer",
+        "Two-level tiling",
+        "Peak activation memory"
+      ]
+    },
+    "outside1": {
+      "content_type": "explainer",
+      "level": "introductory",
+      "reading_time": "10–15 min",
+      "title": "Language Is Everywhere: How Languages Change",
+      "authors": "Yale University Library; Claire Bowern",
+      "year": "2019–2022",
+      "venue": "Yale University Library Online Exhibitions",
+      "field": "Historical linguistics",
+      "link": "https://onlineexhibits.library.yale.edu/s/language-is-everywhere/page/change",
+      "scholar": null,
+      "summary": "This Yale exhibit uses familiar examples, from older generations' speech to English words borrowed from French and Latin, to show that languages change in patterned ways. Its central insight is that small differences in how people speak can accumulate into new dialects and, over longer periods, separate languages.",
+      "problem": "A language can feel fixed when we learn it from books or school, yet older writing can become hard to read and everyday speech shifts between generations. The exhibit asks how those gradual changes become evidence about relationships among languages and about the movement of people and culture.",
+      "difficulty": "No linguistics background is needed. The page starts from examples a reader can recognize, then introduces ideas such as language families and borrowing in context. A short linked talk and word-history tool make the examples concrete; the main challenge is noticing that change is systematic rather than simply a list of new slang words.",
+      "idea": "Think of a language as something people continually learn and use, rather than a fixed object handed down unchanged. Children interpret the language they hear, speech habits make some changes more likely, and social groups help some forms spread. When variations cluster over time, they can reveal family relationships and cultural contact.",
+      "method": "The exhibit explains how linguists compare language across time and communities. It points to older texts that differ from present-day speech, variation between generations, and recurring patterns across related languages. Family-tree diagrams summarize those relationships, while examples of English borrowing and a linked Oxford English Dictionary tool let readers inspect where words came from. A short TED-Ed talk extends the English-language example.",
+      "results": "The useful lesson is that language variation can preserve history: related languages share patterns because they changed from earlier forms, while borrowing records contact among speakers. Change is driven partly by how new learners interpret what they hear and partly by social patterns that make pronunciations or words spread.",
+      "care": "A language-family tree is a helpful model, not a claim that languages develop in perfectly separate branches. The exhibit notes that languages borrow from one another and that some have more than one parent influence. Treat the tree as one clue to history, and combine it with evidence of contact and multilingual life.",
+      "learn": [
+        "Languages change continually, even while speakers across generations remain mutually understandable.",
+        "Systematic similarities in words and grammar help linguists infer language relationships.",
+        "Borrowed words preserve traces of contact between communities."
+      ],
+      "concepts": [
+        "Language family: a group of languages descended from a shared earlier language.",
+        "Language change: gradual shifts in how people pronounce, combine, and use language.",
+        "Borrowing: adopting a word or feature from another language.",
+        "Language tree: a diagram that represents inferred relationships and splits over time."
+      ]
+    },
+    "outside2": {
+      "content_type": "explainer",
+      "level": "introductory",
+      "reading_time": "10–15 min",
+      "title": "Selecting a Map Projection",
+      "authors": "National Geographic Society cartographers",
+      "year": "2012 (updated 2026)",
+      "venue": "National Geographic Education",
+      "field": "Cartography and geography",
+      "link": "https://education.nationalgeographic.org/resource/selecting-map-projection/",
+      "scholar": null,
+      "summary": "National Geographic explains why a flat world map cannot preserve every property of the globe. Through a video, plain-language descriptions, and examples of maps made for different jobs, it shows how cartographers choose which qualities—such as area, shape, or direction—to keep most accurate.",
+      "problem": "People often treat a familiar world map as a neutral picture of Earth. But flattening a curved surface necessarily changes some relationships. The explainer makes the problem visible: any map projection is a purposeful compromise, so the map's intended use matters when judging what it represents well.",
+      "difficulty": "The resource is designed for school students and needs no geography background. It defines map projection, distortion, and cartographer in ordinary language, then uses visual examples and short questions. A reader can understand the main point without doing the classroom activity or knowing projection equations.",
+      "idea": "A projection is a choice about what to preserve when flattening Earth. A map for navigation may prioritize direction and local shape; a map comparing the size of regions may prioritize area. Instead of asking which flat map is simply correct, ask what the map is meant to help someone see or do.",
+      "method": "The resource combines a short video with descriptions and quiz questions about real map designs. It contrasts projection families and explains that conformal maps preserve the shapes of small areas while distorting size, whereas equal-area maps preserve relative area while distorting shape and direction. It then shows why National Geographic selected an interrupted Mollweide projection for an ocean-floor map: the design reduced distortion where readers' attention should go.",
+      "results": "There is no single projection that preserves area, shape, distance, and direction everywhere. Each one makes different tradeoffs, and the appropriate choice depends on purpose. The example of the ocean-floor map shows that a cartographer can also center, interrupt, or otherwise shape a map to reduce distortion in the areas most relevant to its story.",
+      "care": "Do not read distortion as proof that a map is useless or deceptive: a projection can be accurate for one task and misleading for another. The source notes that equal-area designs preserve relative size but alter shape and direction, while Mercator-style maps are useful for preserving angles but distort regions near the poles. Always check the map's purpose and scale.",
+      "learn": [
+        "Turning a globe into a flat map forces tradeoffs; distortion cannot be removed everywhere.",
+        "Equal-area maps preserve relative regional sizes, while conformal maps preserve local angles and shapes.",
+        "A projection should be judged against the question the map is meant to answer."
+      ],
+      "concepts": [
+        "Map projection: a method for transferring positions from a curved surface to a flat map.",
+        "Distortion: a change in represented area, shape, distance, or direction.",
+        "Equal-area projection: a design that preserves relative areas.",
+        "Conformal projection: a design that preserves local angles and shapes."
+      ]
+    }
+  },
+  "stocks": {
+    "us": [
+      {
+        "symbol": "AMD",
+        "price": "$454.45",
+        "change": 9.3,
+        "reason": "Latest completed U.S. session: 16 Dec 2026 close; the 17 Dec regular session was underway at 11:11 a.m. ET.",
+        "thesis": "AMD spans server CPUs, AI accelerators, GPUs and embedded compute, giving several routes to benefit from data-center and AI spending.",
+        "risk": "A fast ramp depends on product execution, advanced-chip supply and export rules; semiconductor demand and pricing can reverse quickly."
+      },
+      {
+        "symbol": "META",
+        "price": "$677.91",
+        "change": 3.07,
+        "reason": "Latest completed U.S. session: 16 Dec 2026 close; the 17 Dec regular session was underway at 11:11 a.m. ET.",
+        "thesis": "Its ad-funded social apps can monetize engagement; AI-driven recommendations and advertising tools are central growth levers.",
+        "risk": "AI infrastructure spending is large, while advertising is cyclical and privacy, competition and safety regulation can constrain monetization."
+      },
+      {
+        "symbol": "ORCL",
+        "price": "$112.42",
+        "change": 3.79,
+        "reason": "Latest completed U.S. session: 16 Dec 2026 close; the 17 Dec regular session was underway at 11:11 a.m. ET.",
+        "thesis": "Cloud infrastructure and database services can capture enterprise workloads, including rising demand for AI computing capacity.",
+        "risk": "The AI buildout requires heavy capital; execution, utilization, debt and dependence on a few very large customer commitments matter."
+      },
+      {
+        "symbol": "LLY",
+        "price": "$1,331.11",
+        "change": -1.21,
+        "reason": "Latest completed U.S. session: 16 Dec 2026 close; the 17 Dec regular session was underway at 11:11 a.m. ET.",
+        "thesis": "Mounjaro and Zepbound are driving rapid revenue growth, with more obesity and diabetes medicines advancing through the pipeline.",
+        "risk": "Results depend on trial outcomes, manufacturing supply, reimbursement and pricing; competitors or regulatory changes could slow growth."
+      }
+    ],
+    "india": [
+      {
+        "symbol": "TRENT",
+        "price": "₹3,221.00",
+        "change": 2.08,
+        "reason": "NSE close, 17 Dec 2026 (Angel One summary updated 21:27 IST); Trent was among the Nifty 50's leading gainers.",
+        "thesis": "Westside and value-priced Zudio give Trent exposure to organized apparel retail across different price points.",
+        "risk": "Rapid store expansion raises execution and inventory risks; discretionary fashion demand is sensitive to household spending."
+      },
+      {
+        "symbol": "ITC",
+        "price": "₹304.40",
+        "change": 1.91,
+        "reason": "NSE close, 17 Dec 2026 (Angel One summary updated 21:27 IST); ITC was among the Nifty 50's leading gainers.",
+        "thesis": "FMCG, cigarettes, paperboards and agribusiness give ITC earnings exposure across consumer and commodity-linked markets.",
+        "risk": "Higher cigarette taxes can hurt legal volumes, while commodity and packaging input costs can pressure other businesses."
+      },
+      {
+        "symbol": "MAXHEALTH",
+        "price": "₹1,127.00",
+        "change": 1.85,
+        "reason": "NSE close, 17 Dec 2026 (Angel One summary updated 21:27 IST); Max Healthcare was among the Nifty 50's leading gainers.",
+        "thesis": "A growing hospital network and planned bed additions position Max Healthcare for rising demand for specialist care.",
+        "risk": "Expansion needs capital, clinicians and high utilization; execution, reimbursement and healthcare regulation can constrain returns."
+      }
+    ]
+  },
+  "earnings": {
+    "us": [
+      {
+        "symbol": "RPM",
+        "company": "RPM International Inc.",
+        "report_date": "2027-01-05",
+        "timing": "Before market open",
+        "fiscal_period": "Fiscal 2027 second quarter",
+        "why_watch": "Track quarterly net sales and segment operating margins for evidence that demand and pricing are stabilizing; note any change to fiscal 2027 guidance.",
+        "link": "https://www.rpminc.com/media/2nfjbiuk/2q27-rpm-conference-call-release.pdf"
+      },
+      {
+        "symbol": "STZ",
+        "company": "Constellation Brands, Inc.",
+        "report_date": "2027-01-06",
+        "timing": "After market close",
+        "fiscal_period": "Fiscal 2027 third quarter, ended November 30, 2026",
+        "why_watch": "U.S. beer depletions and comparable operating income will show whether core beer demand and pricing offset pressure in wine and spirits; check the full-year outlook.",
+        "link": "https://ir.cbrands.com/news-events/press-releases/detail/349/constellation-brands-to-report-third-quarter-fiscal-2027-financial-results-on-january-6-2027-after-market-close-and-host-conference-call-on-january-7-2027-at-8-00-am-et"
+      },
+      {
+        "symbol": "CAG",
+        "company": "Conagra Brands, Inc.",
+        "report_date": "2027-01-06",
+        "timing": "Before market open",
+        "fiscal_period": "Fiscal 2027 second quarter",
+        "why_watch": "Compare price and mix with sales volume and gross margin: can cost savings offset input-cost and promotional pressure in branded foods?",
+        "link": "https://www.conagrabrands.com/news-room/news-conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-prn-122975"
+      },
+      {
+        "symbol": "LW",
+        "company": "Lamb Weston Holdings, Inc.",
+        "report_date": "2027-01-07",
+        "timing": "Before market open",
+        "fiscal_period": "Fiscal 2027 second quarter",
+        "why_watch": "Track North American volume, price and mix, plus adjusted EBITDA outlook, to see whether restaurant demand and potato-input costs are still squeezing margins.",
+        "link": "https://news.lambweston.com/news-releases/news-release-details/lamb-weston-announce-fiscal-year-2027-second-quarter-financial"
+      }
+    ]
+  },
+  "takeaways": {
+    "remember": [
+      "EdgeTAM targets video-segmentation memory attention with 2D-structured memory tokens and distillation from SAM 2.",
+      "Its authors report 15.7 FPS at 1024×1024 on an iPhone 15 Pro Max using Core ML across CPU and Neural Engine; the paper does not report phone energy or peak memory, and its full comparison retains an accuracy gap to SAM 2.1-B+.",
+      "A prompt-and-mask timing that starts from a precomputed image embedding is not the same measure as processing every fresh video frame.",
+      "vMCU reduces peak SRAM needs by coordinating kernel tiling with the lifetimes of tensor segments on selected Cortex-M4/M7 boards; its resource gains do not imply higher model accuracy.",
+      "The common deployment lesson is to profile the full workload's live memory, data movement, latency, and energy on the target hardware.",
+      "The NEET hybrid-format story is still a panel proposal; the government has the final decision.",
+      "Four issuer-confirmed U.S. reports fall between 5 and 7 January: RPM, Conagra, Constellation Brands, and Lamb Weston."
+    ],
+    "explore": "EdgeTAM and vMCU address memory pressure at different levels: EdgeTAM learns a compact spatial summary of video history, while vMCU reuses SRAM as tiled tensor segments become free. That suggests a useful systems investigation: on a phone-class accelerator, measure how learned state compression and runtime buffer reuse separately affect fresh-frame throughput, peak memory, memory traffic, energy, mask quality, and sustained thermals. Compare each change against an end-to-end baseline so an apparent prompt-response speedup is not mistaken for faster video processing."
+  }
+}
