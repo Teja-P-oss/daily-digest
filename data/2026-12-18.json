@@ -1,0 +1,334 @@
+{
+  "edition": {
+    "kind": "current",
+    "generated_on": "2026-12-18",
+    "note": "Current edition prepared on 2026-12-18; market notes identify the latest completed session for each exchange."
+  },
+  "news": {
+    "india": [
+      {
+        "category": "Environment and courts",
+        "headline": "Supreme Court bars construction across Ganga floodplain zones",
+        "summary": "The Court barred construction across the active Ganga floodplain and the 1-in-25-year and 1-in-100-year regulatory zones. It directed removal of unauthorised structures and continuous satellite mapping with support from ISRO and remote-sensing agencies.",
+        "why": "The order links flood risk, river protection and enforcement across 11 basin states, with satellite monitoring intended to make encroachment easier to detect.",
+        "link": "https://www.livelaw.in/pdf_upload/2026/12/17/order-212222020-16-12-2026-718047.pdf#page=5"
+      },
+      {
+        "category": "Labour and mine safety",
+        "headline": "Chinakuri rescue pauses after ventilation damage; mine-blast toll reaches 42",
+        "summary": "Rescue work at the West Bengal mine was halted Friday after further damage to its ventilation system. The mine owner said nine more bodies had been located, taking the death toll to 42; 19 bodies had yet to be brought to the surface.",
+        "why": "The pause shows how underground ventilation failures can endanger rescuers as well as workers, sharpening questions about safety oversight at the privately operated mine.",
+        "link": "https://apnews.com/article/india-coal-mine-workers-trapped-west-bengal-ac731228e358c4618576d9e6d4d056ce"
+      },
+      {
+        "category": "Public health",
+        "headline": "Telangana reports no new Nipah positives; seven cases remain confirmed",
+        "summary": "The state said all 34 samples tested Thursday were negative. The cumulative count remained seven confirmed infections among 549 samples tested, with five deaths reported since the outbreak began.",
+        "why": "A stable case count is encouraging, but continued testing and contact monitoring remain central while health authorities track a serious zoonotic outbreak.",
+        "link": "https://www.theweek.in/wire-updates/national/2026/12/18/no-new-nipah-cases-in-telangana-govt.amp.html"
+      },
+      {
+        "category": "Climate",
+        "headline": "India’s first half of December was its warmest in IMD records",
+        "summary": "The India Meteorological Department recorded a national mean temperature of 20.67°C for December 1–15, 0.74°C above normal and the highest first-half December mean in its 125-year record. Night temperatures were the highest on record for that period.",
+        "why": "The national record shows that unusually warm winter conditions extend beyond isolated local reports and matter for public-health, water and energy planning.",
+        "link": "https://www.newindianexpress.com/india/2026/Dec/18/hottest-december-in-125-years"
+      },
+      {
+        "category": "Parliament and governance",
+        "headline": "Winter Session agenda lists six bills for consideration from December 21",
+        "summary": "The Rajya Sabha’s proposed agenda includes six bills during the December 21–30 session, covering three GST amendments, anti-doping rules, banking governance and an extension of a Delhi special-provisions law.",
+        "why": "The proposals could change tax administration, public-sector banking rules and sports regulation; their listing begins a short period of parliamentary scrutiny, not enactment.",
+        "link": "https://www.newindianexpress.com/amp/story/india/2026/Dec/17/rajya-sabha-likely-to-take-up-six-bills-during-winter-session-from-december-21-2"
+      }
+    ],
+    "world": [
+      {
+        "category": "Maritime security",
+        "headline": "Germany convenes partners to discuss disrupted shipping routes",
+        "summary": "Germany scheduled a Berlin consultation with France, the UK, Italy, Egypt, Pakistan, Saudi Arabia and Turkey on freedom of navigation and protecting trade routes in the Middle East and Black Sea. The meeting follows attacks and blockades that have disrupted commercial shipping.",
+        "why": "The routes carry energy and food supplies, so maritime security has direct consequences for prices and access well beyond the countries bordering these waters.",
+        "link": "https://apnews.com/article/germany-maritime-security-iran-russia-houthis-3b9c8cabeea340f2e2840462fc15b3e0"
+      },
+      {
+        "category": "Global health and conflict",
+        "headline": "WHO chief seeks a truce in eastern Congo to protect Ebola response",
+        "summary": "WHO Director-General Tedros Adhanom Ghebreyesus arrived in Congo to meet partners and press for a pause in fighting. Attacks, insecurity and population movements have disrupted efforts to reach communities affected by the Ebola outbreak.",
+        "why": "Disease control depends on safe access for health workers and public trust; conflict can break both the care and surveillance networks needed to contain an outbreak.",
+        "link": "https://apnews.com/article/ebola-congo-tedros-who-dg-disease-virus-583b97c3750a5f22a83e89577734a4ba"
+      },
+      {
+        "category": "US governance",
+        "headline": "Congress overrides Trump veto, making Epstein records bill law",
+        "summary": "The House voted 415–5 and the Senate 98–1 to override President Donald Trump’s veto of legislation concerning the release of additional Jeffrey Epstein records, making the measure law. The Justice Department now faces the law’s disclosure and enforcement requirements.",
+        "why": "The near-unanimous overrides show both chambers asserting their constitutional power and shift the dispute to implementation, including what records can be released and when.",
+        "link": "https://apnews.com/article/de06349c70ec020b657821abf48e9105"
+      },
+      {
+        "category": "European diplomacy",
+        "headline": "Ukraine opens its final two negotiating clusters in EU membership talks",
+        "summary": "Ukraine opened the last two of six clusters in its accession negotiations, covering areas including environment, transport, energy, agriculture and regional policy. EU membership still depends on completing reforms and winning unanimous approval from member states.",
+        "why": "The step advances a long accession process with political and security significance for Kyiv, while keeping attention on rule of law, judicial independence and anti-corruption reforms.",
+        "link": "https://apnews.com/article/eu-ukraine-membership-accession-talks-1b958276a53b2865b253668e6a3a11d8"
+      },
+      {
+        "category": "Energy transition",
+        "headline": "South Korea targets closing 60 coal plants by 2040, with reserves possible",
+        "summary": "South Korea’s new roadmap aims to close its 60 operating coal-fired plants by 2040, while considering up to nine as emergency security power sources. The plan also weighs converting some units to gas and supporting regions affected by closures.",
+        "why": "The roadmap exposes the tension between cutting coal emissions and keeping reliable power for peak demand and energy-intensive industries such as semiconductors.",
+        "link": "https://en.yna.co.kr/view/AEN20261216006600315?section=national/national"
+      }
+    ]
+  },
+  "papers": {
+    "domain1": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "20–30 min",
+      "title": "Exploring Efficient Hardware Accelerator for Learning-Based Image Compression",
+      "authors": "Chen Chen, Haoyang Zhang, Kaicheng Guo, Xingzi Yu, Weidong Qiu, Zhengwei Qi, and Haibing Guan",
+      "year": "2025",
+      "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+      "field": "Learned image compression and FPGA acceleration",
+      "link": "https://ieeexplore.ieee.org/document/10793077/",
+      "scholar": "https://scholar.google.com/scholar?q=%22Exploring+Efficient+Hardware+Accelerator+for+Learning-Based+Image+Compression%22",
+      "summary": "X-LIC treats a learned image codec as a full hardware workload: it measures utilization bottlenecks, then co-optimizes quantization, data reuse, and accelerator structure so the encoder and decoder map more efficiently to constrained FPGA resources.",
+      "problem": "Learned codecs can improve the rate-distortion tradeoff, but their convolution, transposed-convolution, normalization, and coding stages do not use hardware uniformly. Optimizing one operator in isolation can add overhead elsewhere, while small kernels and mismatched parallelism leave accelerator capacity idle.",
+      "difficulty": "The paper joins image-compression concepts with accelerator design. Readers need only a basic grasp of encoder/decoder networks and fixed-point arithmetic, but should be ready to follow how operator shape, quantization error, data reuse, and pipeline balance affect real throughput.",
+      "idea": "First profile a representative learned codec across accelerators to locate underused stages. Then search a parameterized FPGA design space, use quantization tuned for the codec's distortion and resource tradeoffs, remove redundant transposed-convolution work, and rebalance compute and load in small kernels.",
+      "method": "The paper characterizes latency, operation count, and temporal utilization, then proposes codec-aware quantization and a parameterized FPGA accelerator that supports the model's operators. Its abstract reports INT8 encoder/decoder throughput at 720p. The public implementation targets an ARM-plus-FPGA Xilinx Zynq UltraScale+ ZCU102 MPSoC and demonstrates INT16, but its README says that simplified demo omits quantization/dequantization and entropy coding; that demo is therefore not the same measurement as the paper's INT8 headline.",
+      "results": "The IEEE abstract reports up to 688.2/759.1 GOP/s for INT8 encoding/decoding and up to 33/36 FPS at 720p, with average performance of 78%–95% of theoretical peak across the explored design space. The abstract does not specify the device behind those headline rates or a numeric rate-distortion comparison; measured memory, energy, and standalone latency are unreported there. The reported comparator is theoretical peak, not another codec.",
+      "care": "Read the maximum throughput as a design-space result, not a guarantee for every board or complete codec pipeline. The open demo is useful for inspecting an FPGA mapping, but its INT16 precision and skipped entropy-coding stages make it an incomplete validation of the paper's INT8 720p headline. Quality and energy should be checked in the full paper before deployment decisions.",
+      "learn": [
+        "Profiling utilization across the whole encoder and decoder can expose bottlenecks that operator-level FLOP counts miss.",
+        "Quantization for image codecs must account for both reconstruction distortion and hardware resource costs.",
+        "Transposed convolutions and small kernels can need different optimizations: redundant-work removal versus load/compute balancing."
+      ],
+      "concepts": [
+        "Learned image compression",
+        "Rate-distortion tradeoff",
+        "Codec-aware quantization",
+        "Transposed convolution",
+        "FPGA data reuse",
+        "Theoretical peak utilization"
+      ]
+    },
+    "domain2": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "20–30 min",
+      "title": "ARM SVE Unleashed: Performance and Insights Across HPC Applications on Nvidia Grace",
+      "authors": "Ruimin Shi, Gabin Schieffer, Maya Gokhale, Pei-Hung Lin, Hiren Patel, and Ivy Peng",
+      "year": "2025",
+      "venue": "Euro-Par 2025: Parallel Processing",
+      "field": "ARM CPU vectorization and systems performance",
+      "link": "https://link.springer.com/chapter/10.1007/978-3-031-99857-7_3",
+      "scholar": "https://scholar.google.com/scholar?q=%22ARM+SVE+Unleashed%3A+Performance+and+Insights+Across+HPC+Applications+on+Nvidia+Grace%22",
+      "summary": "This study tests whether ARM's scalable vector extension helps real programs, not just ideal loops. Across a varied benchmark suite on Nvidia Grace, it shows when compiler-generated vector instructions translate into speed and when memory limits erase the gain.",
+      "problem": "A vector instruction can process several values at once, but fewer instructions do not automatically mean a faster application. Engineers need evidence across different workloads to tell whether compiler autovectorization uses ARM SVE effectively, how it compares with fixed-width SIMD, and when memory traffic becomes the real limit.",
+      "difficulty": "The paper is a systems-performance study rather than a guide to writing SVE code. Its useful ideas are compiler autovectorization, hardware performance counters, instruction-reduction ratios, and an adapted roofline model. The main interpretive challenge is separating fewer retired instructions from actual runtime speedup.",
+      "idea": "The authors compile scalar, Advanced SIMD, and SVE variants and profile them on real Grace CPU hardware. Across 13 applications and 26 tested cases, they use counter-derived instruction reductions and a vector-length-aware roofline model to classify speedups and diagnose memory-bound cases.",
+      "method": "The testbed is an Nvidia Grace CPU with 72 Arm Neoverse V2 cores and 480 GB of LPDDR memory. The study uses compiler autovectorization, generally with GCC, and compares a non-vectorized baseline against Advanced SIMD and SVE builds using the Neoverse V2 target flags. It profiles 13 mixed HPC applications, including ML and scientific workloads, at one and 72 threads; precision and data sizes vary by benchmark rather than forming one common input. The paper focuses on instruction counts and runtime, not energy-per-task.",
+      "results": "On 26 measured cases, 15 gain performance from SVE vectorization, while six reduce retired instructions but remain memory-bound without speedup. Four compute-heavy ML cases reach 2.4–3.2× speedup over the scalar baseline. SVE and Advanced SIMD are similar on most workloads; variable-vector-length setup can make SVE slower for some LLM loops. This is a measured Grace-CPU comparison, not a claim about all ARM or mobile processors.",
+      "care": "Treat vectorization as a starting point for profiling, not a performance guarantee. The results depend on Grace's 128-bit vector units, benchmark mix, compiler, thread count, and memory behavior; they do not report energy or directly predict phone-SoC performance. The memory-bound examples are especially useful: instruction savings can coexist with almost no runtime gain.",
+      "learn": [
+        "SVE uses predication to handle vector lengths and irregular loop tails without scalar cleanup in the same way fixed-width SIMD often requires.",
+        "Instruction-count reduction is only a proxy; runtime speedup depends on whether the workload is compute-bound or memory-bound.",
+        "Compiler-generated SVE can be practical, but dynamic vector-length overhead and workload structure still matter."
+      ],
+      "concepts": [
+        "ARM Scalable Vector Extension",
+        "Advanced SIMD",
+        "Compiler autovectorization",
+        "Hardware performance counters",
+        "Roofline model",
+        "Memory-bound workload"
+      ]
+    },
+    "outside1": {
+      "content_type": "explainer",
+      "level": "introductory",
+      "reading_time": "10–15 min",
+      "title": "Tides (NOAA JetStream)",
+      "authors": "NOAA Education",
+      "year": "undated",
+      "venue": "NOAA JetStream, National Oceanic and Atmospheric Administration",
+      "field": "Oceanography and tides",
+      "link": "https://www.noaa.gov/jetstream/ocean/tides",
+      "scholar": null,
+      "summary": "NOAA’s illustrated overview explains how differences in gravity create two tidal bulges, why Sun–Moon alignment changes tide range, and why coastlines and seafloors make local timing vary. Its memorable correction is that tides are long waves moving through ocean basins, not simply the Moon lifting water directly overhead.",
+      "problem": "The familiar picture of the Moon pulling a high-water bulge around Earth explains the basic force, but it can make real tides seem more regular than they are. A beginner also needs to understand why a nearby coast may have one high tide a day, another two, and why the timing is not simply when the Moon passes overhead.",
+      "difficulty": "This is written for general readers and starts with beach observations and simple diagrams. Terms such as spring tide and tidal lag are defined in context. The trickiest point is separating the broad gravitational cause from the local timing and shape of tides, which depend on ocean basins, coastlines, rotation, depth, and weather.",
+      "idea": "The Moon’s gravity pulls more strongly on the near side of Earth than on the far side, stretching ocean water into two broad bulges. Earth rotates through this pattern, but coastlines and seafloor reshape the waves, so a tide table is local rather than a simple clock showing where the Moon is.",
+      "method": "The explainer starts with a simplified Earth–Moon–Sun model and labeled diagrams, then adds local factors. It defines tidal pull as a difference in gravity across Earth, shows why a second bulge forms on the far side, and uses tide records from Santa Barbara to compare spring and neap tides. It then explains that basin depth and shape affect actual local timing and height.",
+      "results": "The central lesson is that lunar gravity is the main driver while geography and ocean motion shape the local pattern. Most coastlines experience two highs and two lows each cycle, but some have one high and one low or mixed heights. Full and new Moons tend to produce larger tidal ranges; quarter Moons produce smaller ones.",
+      "care": "The two-bulge image is a teaching model, not a literal map of identical water mounds circling a smooth Earth. NOAA explicitly cautions that landforms, basin shape, depth, rotation, and weather alter both timing and height, and that different coasts have different cycles. Use the linked local tide predictions for actual planning; the overview’s general rhythm is not a substitute for a site-specific forecast.",
+      "learn": [
+        "The Moon’s uneven pull across Earth, rather than just its overall gravity, creates the tidal force.",
+        "The Sun also affects tide range: alignment at new or full Moon makes spring tides; a half Moon makes neap tides.",
+        "A tide is the gradual sea-level rise or fall; a tidal current is the horizontal movement of water that accompanies it.",
+        "Coastline shape and ocean depth explain why tide timing varies by place."
+      ],
+      "concepts": [
+        "tidal force",
+        "spring tide",
+        "neap tide",
+        "tidal lag",
+        "tidal current"
+      ]
+    },
+    "outside2": {
+      "content_type": "explainer",
+      "level": "accessible",
+      "reading_time": "10–15 min",
+      "title": "Roman Glass",
+      "authors": "Rosemarie Trentinella",
+      "year": "2003",
+      "venue": "Heilbrunn Timeline of Art History, The Metropolitan Museum of Art",
+      "field": "Art history and ancient glassmaking",
+      "link": "https://www.metmuseum.org/essays/roman-glass",
+      "scholar": null,
+      "summary": "The Met essay follows glass from costly vessels made by casting or shaping it around a core to the spread of glassblowing in the Roman world. The memorable change is social as well as technical: a faster way to shape glass widened its forms and uses, making glass vessels ordinary parts of daily life and trade.",
+      "problem": "Glass objects can look like isolated luxury artifacts, so it is easy to miss how production methods changed what people could buy and use. This essay asks how Roman glassmaking developed, how eastern Mediterranean craft traditions contributed, and why a new way of shaping hot glass affected everyday objects, commerce, and taste.",
+      "difficulty": "The essay assumes no technical or archaeological background and anchors its story in museum objects such as perfume bottles, bowls, cups, and windowpanes. A few old craft terms appear, but the contrast is intuitive: casting and core-forming require shaping the material around a mold or core, while glassblowing uses air through a tube to make hollow forms. Dates are approximate historical context, not a step-by-step craft manual.",
+      "idea": "Glassblowing turned a difficult, labor-intensive material into a much more versatile one. A worker could inflate molten glass on a pipe, then shape it into many sizes and forms; Roman makers also mixed blowing with molds and continued casting prized wares. The innovation helped glass move from special containers into cups, trade packaging, mosaics, mirrors, and windows.",
+      "method": "The museum essay makes its case by comparing surviving objects and their manufacturing traces, dates, shapes, and uses. It places the Met’s catalogued examples beside archaeological evidence about where glass vessels appear, then compares core-forming, casting, and blown forms. The source connects those material clues to written scholarship and to changes in the range and distribution of vessels. It is a curatorial historical interpretation, not a new excavation report; the essay also says the sudden rise of the Roman glass industry has unclear causes.",
+      "results": "The essay describes glassblowing, developed in the Syro-Palestinian region in the early first century B.C., as a major shift because it increased speed and the range of possible shapes. By the early Roman Empire, glass served ordinary tasks as well as display: bottles carried goods, cups displaced some pottery, and glass was used in mosaics, mirrors, and bathhouse windows. Casting continued for selected fine wares, so the new method expanded production without erasing older craft techniques.",
+      "care": "The Met presents a long historical arc through selected objects, so its examples illustrate the story rather than count every vessel made or prove that one invention alone caused Roman glass to spread. The essay credits eastern Mediterranean makers and notes that the reasons for Rome’s rapid industry growth are unclear. Treat glassblowing as an enabling change whose effects combined with skilled migration, trade, and changing consumer habits.",
+      "learn": [
+        "Before glassblowing, shaping hollow vessels by casting or building them around a core was slower and more labor-intensive.",
+        "A blowpipe let artisans make hollow vessels quickly and in a wider variety of forms.",
+        "Roman makers combined old and new methods; casting remained useful for some luxury objects.",
+        "Everyday artifacts reveal technology through their materials, shapes, manufacturing marks, and archaeological locations."
+      ],
+      "concepts": [
+        "glassblowing",
+        "core-forming",
+        "cast glass",
+        "Roman trade",
+        "museum evidence"
+      ]
+    }
+  },
+  "stocks": {
+    "us": [
+      {
+        "symbol": "TSLA",
+        "price": "$376.03",
+        "change": 3.43,
+        "reason": "Latest completed U.S. regular-session close: Dec 17, 4:00 p.m. EST; $376.03, up 3.43% from the prior close.",
+        "thesis": "Tesla combines electric vehicles with grid storage and software ambitions, offering a read-through on electrification and automation adoption.",
+        "risk": "Vehicle price competition, uneven margins, execution demands in autonomy and energy, and dependence on a narrow model range can amplify swings."
+      },
+      {
+        "symbol": "NVDA",
+        "price": "$137.77",
+        "change": 11.75,
+        "reason": "Latest completed U.S. regular-session close: Dec 17, 4:00 p.m. EST; $137.77, up 11.75% from the prior close.",
+        "thesis": "Nvidia sells accelerated-computing chips and the software platform around them; its results help gauge AI infrastructure demand and ecosystem depth.",
+        "risk": "Customer concentration, export controls, competing accelerators, and customers' ability to earn returns on large AI investments remain material risks."
+      },
+      {
+        "symbol": "AVGO",
+        "price": "$389.05",
+        "change": 7.87,
+        "reason": "Latest completed U.S. regular-session close: Dec 17, 4:00 p.m. EST; $389.05, up 7.87% from the prior close.",
+        "thesis": "Broadcom spans networking and custom silicon for data centers as well as infrastructure software, linking AI build-out to enterprise technology spending.",
+        "risk": "A few large hyperscaler programs, semiconductor cyclicality, acquisition integration, and debt from past deals can make results sensitive to execution."
+      },
+      {
+        "symbol": "MSFT",
+        "price": "$439.20",
+        "change": 4.0,
+        "reason": "Latest completed U.S. regular-session close: Dec 17, 4:00 p.m. EST; $439.20, up 4.00% from the prior close.",
+        "thesis": "Microsoft's cloud, productivity software, and developer tools make it a useful barometer for enterprise IT demand and monetization of AI features.",
+        "risk": "Cloud competition, heavy data-center capital spending, regulation, and slower-than-expected conversion of AI usage into paid revenue could pressure returns."
+      }
+    ],
+    "india": [
+      {
+        "symbol": "ZYDUSLIFE",
+        "price": "₹1,339.30",
+        "change": 0.43,
+        "reason": "Dec 18 NSE close (15:30 IST): ₹1,339.30, +0.43%; StockAnalysis historical data lists this close and daily change on its Dec 18 row.",
+        "thesis": "Zydus Lifesciences develops and sells specialty and generic medicines across India and international markets, making it a gauge of pharma demand and pipeline execution.",
+        "risk": "Regulatory findings, generic price erosion, clinical setbacks, and reliance on a subset of products or markets can make earnings volatile."
+      },
+      {
+        "symbol": "ATHERENERG",
+        "price": "₹2,200.10",
+        "change": 1.15,
+        "reason": "Dec 18 NSE close (15:30 IST): ₹2,200.10, +1.15%; StockAnalysis historical data lists this close and daily change on its Dec 18 row.",
+        "thesis": "Ather Energy designs and sells electric two-wheelers and related services, offering a view of India's EV adoption, distribution reach, and unit economics.",
+        "risk": "The company remains loss-making; competition, subsidy or policy changes, battery costs, and the pace of service-network expansion could constrain profitability."
+      },
+      {
+        "symbol": "PATANJALI",
+        "price": "₹311.40",
+        "change": -0.51,
+        "reason": "Dec 18 NSE close (15:30 IST): ₹311.40, −0.51%; StockAnalysis historical data lists this close and daily change on its Dec 18 row.",
+        "thesis": "Patanjali Foods processes oilseeds and sells edible oils and packaged foods, giving investors a read on input-cost pass-through and consumer demand.",
+        "risk": "Edible-oil prices, inventory swings, intense consumer-goods competition, and execution across a broad product portfolio can pressure margins."
+      },
+      {
+        "symbol": "SWIGGY",
+        "price": "₹213.00",
+        "change": 1.89,
+        "reason": "Dec 18 NSE close (15:30 IST): ₹213.00, +1.89%; StockAnalysis historical data lists this close and daily change on its Dec 18 row.",
+        "thesis": "Swiggy operates food delivery and convenience services, making order growth, customer frequency, and contribution margins useful measures of platform economics.",
+        "risk": "Sustained discounts, intense competition, delivery-partner costs, and continued investment in quick commerce could delay durable profitability."
+      }
+    ]
+  },
+  "earnings": {
+    "us": [
+      {
+        "symbol": "PAYX",
+        "company": "Paychex, Inc.",
+        "report_date": "2026-12-22",
+        "timing": "Before market open",
+        "fiscal_period": "Fiscal 2027 second quarter, ended November 30, 2026",
+        "why_watch": "Watch service revenue and PEO/worksite-employee growth for evidence that client demand and payroll volumes support the HR-services outlook.",
+        "link": "https://investor.paychex.com/news-events/press-releases/detail/862/paychex-schedules-second-quarter-fiscal-2027-earnings"
+      },
+      {
+        "symbol": "KBH",
+        "company": "KB Home",
+        "report_date": "2026-12-22",
+        "timing": "After market close",
+        "fiscal_period": "Fiscal 2026 fourth quarter and full year, year ended November 30, 2026",
+        "why_watch": "Net orders, cancellations, gross margin, and buyer incentives will show how affordability and mortgage costs are shaping homebuyer demand.",
+        "link": "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-TO-RELEASE-2026-FOURTH-QUARTER-AND-FULL-YEAR-EARNINGS-ON-DECEMBER-22-2026/default.aspx"
+      },
+      {
+        "symbol": "AIR",
+        "company": "AAR CORP.",
+        "report_date": "2027-01-06",
+        "timing": "After market close",
+        "fiscal_period": "Fiscal 2027 second quarter, ended November 30, 2026",
+        "why_watch": "Parts Supply growth, repair demand, and margins can show whether commercial aviation utilization and aftermarket activity remain supportive across AAR's business lines.",
+        "link": "https://www.aarcorp.com/en/newsroom/press-releases/2026/aar-to-announce-second-quarter-fiscal-year-2027-results-on-january-6-2027/"
+      },
+      {
+        "symbol": "SNX",
+        "company": "TD SYNNEX Corporation",
+        "report_date": "2027-01-07",
+        "timing": "Before market open",
+        "fiscal_period": "Fiscal 2026 fourth quarter and full year, ended November 30, 2026",
+        "why_watch": "Non-GAAP gross billings, revenue, and gross margin will test demand across IT distribution, including accelerated-compute and AI infrastructure systems.",
+        "link": "https://www.businesswire.com/news/home/20261217332427/en/"
+      }
+    ]
+  },
+  "takeaways": {
+    "remember": [
+      "X-LIC reports up to 688.2/759.1 GOP/s and 33/36 FPS at 720p for INT8 encoding/decoding, but its abstract does not name the device or report measured energy, memory use, or standalone latency.",
+      "On Nvidia Grace, SVE improved 15 of 26 measured cases; six cut instruction counts without runtime gains, showing that memory traffic can limit vectorization benefits.",
+      "The Supreme Court's Ganga floodplain order combines construction restrictions with satellite mapping across 11 basin states; enforcement is part of the intervention, not an afterthought.",
+      "NOAA's two-bulge tide model explains the broad lunar effect, while coastlines and seafloor shape local tide timing and height.",
+      "Roman glassblowing widened the range and speed of vessel production, while casting continued for selected fine wares; the Met says the rapid industry's causes remain unclear.",
+      "South Korea's roadmap targets closing 60 coal plants by 2040 while retaining up to nine as possible emergency reserves, making grid reliability part of its transition plan."
+    ],
+    "explore": "The X-LIC accelerator study and the Grace SVE benchmarks both show why hardware capability figures need workload context: theoretical peak throughput and reduced instruction counts do not guarantee faster end-to-end work. A useful follow-up is to profile an image-compression pipeline stage by stage on the named accelerator, measuring rate-distortion quality, entropy-coding overhead, sustained latency, memory traffic, and energy per image, then compare those measurements with the paper's peak figures and a matched software baseline."
+  }
+}
