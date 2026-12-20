@@ -1,0 +1,298 @@
+{
+  "edition": {
+    "kind": "current",
+    "generated_on": "2026-12-20",
+    "note": "Current edition prepared on 2026-12-20, using news available today and the latest completed market session on Friday, 18 December."
+  },
+  "news": {
+    "india": [
+      {
+        "category": "Border security",
+        "headline": "India and Pakistan summon diplomats after disputed border shooting",
+        "summary": "Both governments lodged protests after a man was shot near the Punjab border. Pakistan said Indian guards killed an unarmed farmer; India said he crossed into its territory, fired on a patrol and was carrying weapons and narcotics. The two sides gave sharply different accounts.",
+        "why": "The competing claims turn a local border incident into a diplomatic test. Independent evidence and follow-up investigations will matter for preventing a small clash from aggravating already strained relations.",
+        "link": "https://apnews.com/article/pakistan-india-summoned-diplomats-border-firing-punjab-7a89279ae7db5828581c3f47d5703300"
+      },
+      {
+        "category": "Cybersecurity",
+        "headline": "Police say Bank of Maharashtra cyberattack siphoned off ₹92.5 crore",
+        "summary": "Pune police said hackers compromised the bank's one-time-password system between 14 and 17 December and diverted money from accounts linked to the BCCI and Maharashtra's rural-roads programme. The bank told regulators it expected no material effect on operations while its assessment continued.",
+        "why": "The incident puts payment authentication and government-linked corporate accounts under scrutiny. The investigation's account of the breach path and the bank's remediation will be more informative than the headline loss alone.",
+        "link": "https://indianexpress.com/article/cities/pune/cyber-attack-bank-of-maharashtra-otp-system-hacked-bcci-mukhya-mantri-gram-sadak-yojana-11013166/"
+      },
+      {
+        "category": "Semiconductors",
+        "headline": "India opens Semicon 2.0 design pillar and unveils ten locally designed chips",
+        "summary": "The electronics ministry launched the design pillar's application portal and unveiled ten Indian-designed chips spanning radar to wearables, with designs reported down to 12 nm. The new rules widen eligibility and allow milestone-based advance funding alongside venture-capital co-investment.",
+        "why": "The programme is testing whether public support can move Indian-owned chip IP from design work toward commercial products. Outcomes will depend on tape-outs, customers and manufacturing access, not application counts alone.",
+        "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749&lang=1&reg=3"
+      },
+      {
+        "category": "Sport",
+        "headline": "India Women seal the ODI series with a 130-run win in Cape Town",
+        "summary": "India made 366 for 5 and dismissed South Africa for 236 in the second ODI at Newlands on 19 December. The 130-run victory put India 2–0 ahead in the three-match series, securing the result before the final match.",
+        "why": "The win is a strong away-series performance and a useful measure of India's batting depth and bowling execution against a leading side. The scorecard also shows contributions across the lineup rather than one isolated innings.",
+        "link": "https://www.bcci.tv/matches/ecede63e-e10c-4dbe-b33a-638312675f61/south-africa-women-vs-india-women/match-details"
+      },
+      {
+        "category": "Diplomacy",
+        "headline": "BRICS Sherpas meet in Jaipur as India prepares to hand the chairship to China",
+        "summary": "BRICS Sherpas and sous-sherpas began a two-day meeting in Jaipur on 19 December, chaired by India's Sherpa Rudrendra Tandon. The meeting marks the close of India's 2026 chairship; China is due to chair the grouping in 2027.",
+        "why": "The transition tests continuity in a large grouping whose members have different priorities. The handover and the next chair's agenda will show which initiatives India can carry forward through BRICS.",
+        "link": "https://theprint.in/india/brics-sherpas-and-sous-sherpas-meeting-in-jaipur/3131363/"
+      }
+    ],
+    "world": [
+      {
+        "category": "Conflict",
+        "headline": "Russian strikes kill four in Ukraine as Kyiv attacks the Kerch Bridge",
+        "summary": "Ukrainian officials said Russian shelling killed four people and wounded 65 in Zaporizhzhia over 24 hours, while President Volodymyr Zelenskyy said a damaged substation left more than 40,000 families without power. Moscow-installed officials said Ukraine attacked the Kerch Bridge with drones and rockets, halting rail traffic.",
+        "why": "Attacks on energy and transport infrastructure continue to expose civilians to disruption even as holiday ceasefire proposals are discussed. The claims about bridge damage and the scale of the attack come from officials on opposing sides.",
+        "link": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd"
+      },
+      {
+        "category": "Politics",
+        "headline": "Hezbollah supporters stage a major anti-government protest in Beirut",
+        "summary": "Thousands of Hezbollah supporters rallied in Beirut, the group's largest demonstration in weeks, amid a dispute over a weapons shipment referred to Lebanon's top security-crimes court. The government says it will disarm non-state groups; Hezbollah says the seized explosives were intended for use against Israeli troops in southern Lebanon.",
+        "why": "The protest puts pressure on Lebanon's effort to assert state control over arms and pursue talks with Israel. How the government handles the case could affect domestic stability as well as security negotiations.",
+        "link": "https://apnews.com/article/hezbollah-lebanon-beirut-israel-1a1f0f8a5976e4c25bc5ad5976f13bb8"
+      },
+      {
+        "category": "Migration",
+        "headline": "Lampedusa shipwreck death toll rises to 19, including nine children",
+        "summary": "Italy's coast guard said four more bodies were recovered after a dinghy apparently struck rocks off Lampedusa. Nineteen people, including nine children, died; 32 survived, and rescuers were still checking whether anyone remained missing. The boat had departed from Zuwara, Libya.",
+        "why": "The deaths underline the human cost of the central Mediterranean crossing and the difficulty of accounting for everyone aboard after a wreck. The incident also renews scrutiny of rescue access and anti-smuggling policy.",
+        "link": "https://apnews.com/article/italy-migrants-lampedusa-shipwreck-death-toll-5b3e5547f3d5e8538276685fca181c6f"
+      },
+      {
+        "category": "Justice",
+        "headline": "Jordan executes nine convicted of terrorism, including three tied to a church attack",
+        "summary": "Jordan hanged nine people convicted of terrorist acts, according to a government spokesperson. Three were convicted over an October attack during a funeral at a Greek Orthodox church; the toll from that attack had risen to ten dead, with about 40 injured.",
+        "why": "The executions bring the state's response to a deadly attack into focus alongside questions about capital punishment and accountability. The convictions and government's characterization of the cases are reported by AP.",
+        "link": "https://apnews.com/article/mideast-jordan-church-attack-gaza-israel-eisenkot-december-20-2026-0efe534fcfd665b91bb13676cf8f85ee"
+      },
+      {
+        "category": "Industrial safety",
+        "headline": "Serbia seeks international experts for Prva Iskra explosion investigation",
+        "summary": "Serbia's National Security Council decided to seek international expert assistance, at prosecutors' request, in investigating explosions at the Prva Iskra defence plant in Barič. The government said the on-site investigation began on 17 December after conditions allowed it to proceed.",
+        "why": "Outside expertise may help establish the cause of the industrial blast and strengthen confidence in the findings. The government says prosecutors are gathering physical and digital evidence as the investigation proceeds.",
+        "link": "https://www.srbija.gov.rs/vest/en/292362/decision-adopted-to-internationalise-investigation-into-explosions-in-baric.php"
+      }
+    ]
+  },
+  "papers": {
+    "domain1": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "20–30 min",
+      "title": "Hardware-aware Low Light Image Enhancement on Edge",
+      "authors": "Sowmya Vajrala, Sravanth Kodavanti, Srinivas Soumitri Miriyala",
+      "year": "2026",
+      "venue": "CVPR 2026 WiCV Workshop",
+      "field": "Hardware-aware low-light image enhancement",
+      "link": "https://openreview.net/pdf?id=bQJCsaoYby",
+      "scholar": "https://scholar.google.com/scholar?q=Hardware-aware+Low+Light+Image+Enhancement+on+Edge",
+      "summary": "This work adapts a pretrained NAFNet low-light enhancer to a commercial mobile ISP by replacing costly blocks with hardware-friendly alternatives and searching measured latency-quality trade-offs on a phone NPU.",
+      "problem": "A network that scores well in an image benchmark may still be too slow inside a phone's fixed ISP. Here the enhancer processes overlapping 384×384 tiles from 4K frames, so its per-tile runtime accumulates; reducing parameters or FLOPs alone does not ensure faster execution on the target accelerator.",
+      "difficulty": "The researchers cannot freely redesign the ISP or retrain the complete model on public data: the enhancement stage sits between fixed pipeline stages and product evaluation data are proprietary. NPU latency depends on tensor shapes, operator fusion, and compiler behavior, while replacing blocks can shift output color, texture, or exposure.",
+      "idea": "Treat deployment as a measured search over interchangeable network blocks. First find stages that consume time but are less sensitive to quality, then build compiler-friendly substitutes that mimic the original block's features, and finally search combinations for a useful latency-quality point instead of assuming a smaller network will run faster.",
+      "method": "The baseline is a NAFNet-style encoder-decoder with 384×384 RGB tiles. The authors score stage sensitivity with SNIP and profile stage latency on the Qualcomm Snapdragon SM8550 NPU in a Galaxy S24. They create alternative blocks by changing normalization, convolution structure, or channel allocation, then use feature-wise distillation on a small calibration set to keep each substitute close to its NAF block. A multi-objective Bayesian search evaluates candidate networks using on-device latency and PSNR change. The reported inference precision is not specified; the surrounding ISP remains fixed.",
+      "results": "On the Galaxy S24, the baseline is reported at 150 ms per tile and the fastest selected configuration at 55 ms per tile, about 2.7× faster (the abstract summarizes the gain as 3×). The authors characterize image-quality loss as marginal and show qualitative preservation, but do not provide a clear numeric quality delta for that 55 ms configuration; evaluation relies on proprietary data.",
+      "care": "The evidence is useful as an industrial deployment case, but it is tied to one commercial NPU, ISP placement, proprietary calibration distribution, and a tile workload. The paper does not report model precision or energy and its public-benchmark comparisons do not establish that the selected configuration generalizes to other phones or scenes.",
+      "learn": [
+        "Profile layer groups on the actual accelerator: a high-resolution early encoder stage can dominate latency even when it is not the largest by parameter count.",
+        "Compiler-friendly substitutions can beat a nominally smaller model when they expose fusion and better memory access patterns.",
+        "Distilling replacement blocks and searching measured latency together with quality provides a practical post-training route when full retraining is too costly."
+      ],
+      "concepts": [
+        "Low-light image enhancement",
+        "NAFNet",
+        "Hardware-aware architecture search",
+        "Feature-wise distillation",
+        "Mobile NPU profiling",
+        "Tiled inference"
+      ]
+    },
+    "domain2": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "20–30 min",
+      "title": "ShaderNN: A Lightweight and Efficient Inference Engine for Real-Time Applications on Mobile GPUs",
+      "authors": "Jing Xie, Yuzhong Yan, Abhishek Saxena, Qiang Qiu, Jiangong Chen, Hongyu Sun, Rong Chen, Shuvra S. Bhattacharyya",
+      "year": "2025",
+      "venue": "Neurocomputing 611, article 128628",
+      "field": "Mobile GPU inference systems",
+      "link": "https://doi.org/10.1016/j.neucom.2024.128628",
+      "scholar": "https://scholar.google.com/scholar?q=ShaderNN%3A+A+Lightweight+and+Efficient+Inference+Engine+for+Real-Time+Applications+on+Mobile+GPUs",
+      "summary": "ShaderNN is an Android OpenGL ES inference engine for CNNs that keeps tensors in GPU textures and chooses fragment or compute shaders per layer. It targets the data movement and operator-mapping costs that arise when ML is embedded in graphics applications.",
+      "problem": "A mobile vision or graphics app often already owns its frame as a GPU texture, while an inference library expects its own tensor buffer. Copying frames between GPU and CPU memory before and after inference adds latency and energy, and one shader execution style does not suit every neural-network operator or model shape.",
+      "difficulty": "The framework must support both graphics-oriented fragment shaders and compute shaders, and balance their trade-offs across different operators and phones. Fragment shaders fit elementwise and neighborhood work, but may need multiple render passes for wider outputs; compute shaders handle other access patterns. A real application also needs model conversion, reusable resources, and low overhead to move tensors between layers.",
+      "idea": "Make inference operate directly on OpenGL textures, then select the shader implementation layer by layer. That changes the optimization target from just arithmetic throughput to the whole graphics-plus-ML path: avoiding CPU round trips can matter as much as accelerating a convolution, while different operators can still use the shader path that fits them.",
+      "method": "ShaderNN converts TensorFlow, PyTorch, or ONNX models into an execution graph and maps graph stages to OpenGL ES fragment or compute shaders. It reuses GPU textures and memory across layers, supports hybrid per-layer shader selection, and applies convolution, cache-layout, normalization, interpolation, and padding optimizations. The authors benchmark ResNet18, YOLOv3-Tiny, ESPCN, and a spatial-denoising network against TensorFlow Lite's OpenGL GPU backend on four Android devices; after ten warm-up runs they average 60 inference runs. The paper does not state a single precision setting for all reported comparisons.",
+      "results": "With an appropriate shader choice, ShaderNN generally beats the TensorFlow Lite GPU baseline; its calcium-image segmentation case study reports up to 2.1× speedup, and a camera style-transfer demo runs at about 20 fps on one device. Measured energy per inference is lower by up to 80% for spatial denoising, 70% for ESPCN, 55% for ResNet18, and 51% for YOLOv3-Tiny. These are device-specific results, not a guarantee across current phones.",
+      "care": "The strongest case is an app whose input and output already live as GPU textures; a standalone model with CPU-resident data may not benefit as much. The benchmarks use Android/OpenGL ES and four tested devices, so they do not establish performance on iOS, Vulkan, newer accelerator backends, or every model. The reported energy figures come from device-level measurements and should be read as workload-specific comparisons.",
+      "learn": [
+        "A zero-copy interface can reduce end-to-end latency even when the neural network's arithmetic is unchanged.",
+        "Fragment and compute shaders are complementary: benchmark operator and tensor shapes rather than choosing one backend for an entire model.",
+        "For graphics-heavy ML apps, the inference engine should share the renderer's data structures to avoid synchronization and format-conversion costs."
+      ],
+      "concepts": [
+        "OpenGL ES",
+        "Fragment shaders",
+        "Compute shaders",
+        "GPU texture interop",
+        "Zero-copy inference",
+        "Energy per inference"
+      ]
+    },
+    "outside1": {
+      "content_type": "news feature",
+      "level": "introductory",
+      "reading_time": "10–15 min",
+      "title": "How do vaccines work?",
+      "authors": "World Health Organization",
+      "year": "2025",
+      "venue": "WHO feature story",
+      "field": "Immunology and public health",
+      "link": "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work",
+      "scholar": null,
+      "summary": "WHO's illustrated explainer follows what happens when immune defenses meet a pathogen: specific antibodies and memory cells form, vaccines train that response, and community coverage can slow spread. Its memorable point is that vaccination prepares recognition before a risky encounter.",
+      "problem": "A first encounter with a disease-causing germ can take time for the body to recognize and control it. The explainer asks how a vaccine can help prepare those defenses without requiring the person to experience the full disease, and why that preparation also affects the wider community.",
+      "difficulty": "The biology is described in plain language and pictures, with terms such as pathogen (a disease-causing organism), antigen (a feature that prompts recognition) and antibody (a targeted defense protein) defined in context. It is approachable, though its broad survey moves quickly through vaccine types, immune memory and community effects.",
+      "idea": "Think of vaccination as a rehearsal: the immune system encounters a safe target, or instructions for making one, then builds a faster memory response. The article adds a population-scale step: when a pathogen has fewer susceptible people to pass through, people who cannot be vaccinated may gain indirect protection.",
+      "method": "This is a WHO educational feature, not a new experiment. It builds its account from established immunology: it describes physical barriers, antigen-specific antibodies, memory cells and the body's faster repeat response, then maps those ideas onto vaccine approaches. Illustrations and historical disease-control examples help readers follow both the body-level mechanism and the community-level effect.",
+      "results": "Principal lesson: protection comes from preparing a pathogen-specific response ahead of exposure; some vaccines need additional doses to strengthen or sustain that memory. Community vaccination can reduce opportunities for spread, but neither an individual vaccine nor herd effects promise perfect protection.",
+      "care": "This is an introductory overview, not personal medical advice or a vaccine schedule. Vaccine platforms differ, and the article summarizes them at a high level; individual recommendations depend on the vaccine, person and local guidance. Read its account of indirect protection alongside its caveat that community effects do not provide complete protection.",
+      "learn": [
+        "An antigen is a recognizable part of a germ, or a blueprint for one, that prompts an immune response.",
+        "Antibodies are targeted proteins; memory cells help a later response begin faster.",
+        "Vaccination trains recognition; different vaccines can use different ingredients and schedules.",
+        "Community coverage can reduce a pathogen's chances to circulate, while protection remains imperfect."
+      ],
+      "concepts": [
+        "Antigen",
+        "Antibody",
+        "Immune memory",
+        "Community immunity"
+      ]
+    },
+    "outside2": {
+      "content_type": "explainer",
+      "level": "introductory",
+      "reading_time": "11 min",
+      "title": "How to Explain Public-Key Cryptography and Digital Signatures to Anyone",
+      "authors": "Joey deVilla",
+      "year": "2021",
+      "venue": "Auth0 Blog",
+      "field": "Computer security and cryptography",
+      "link": "https://auth0.com/blog/how-to-explain-public-key-cryptography-digital-signatures-to-anyone/",
+      "scholar": null,
+      "summary": "Joey deVilla uses a lockbox story to explain how public and private keys help with two different online needs: keeping a message private and checking who sent it. The useful takeaway is that encryption and digital signatures serve different purposes, even though both use a linked key pair.",
+      "problem": "When people communicate over an open network, they need ways to keep a message unreadable to bystanders and to detect a forged or changed message. A shared secret is awkward when strangers have not arranged it in advance. This explainer asks how public and private keys can make those tasks possible.",
+      "difficulty": "The author avoids equations and introduces the idea through a memorable box with a special lock: one key is shared widely, while its paired key is kept private. The story is easy to follow, though it compresses real cryptographic details; a reader can grasp the roles without learning how secure algorithms are built.",
+      "idea": "In the story, anyone can use a recipient's public key to lock a message, but only the recipient's private key opens it. The private key also supports a separate kind of proof: a digital signature that others can check with the public key. The pair therefore helps protect secrecy and verify origin, two distinct jobs.",
+      "method": "This is a conceptual explainer rather than a research result. DeVilla walks through a physical lockbox analogy, first for sending a secret message and then for signing one, before mapping the box, message and keys onto software algorithms and data. The article states that the analogy was refined after feedback from a computer science professor, and it labels the real-world equivalents.",
+      "results": "The principal lesson is that a public key can be shared while its paired private key stays secret. Encryption can use the public key so the private key holder can read a message; signatures use the private key to create proof that can be checked with a public key. Privacy and authenticity are related but separate goals.",
+      "care": "Treat the lockbox as an intuition aid, not a literal recipe: real digital signatures use dedicated signing and verification operations, not simply ordinary message encryption run backward. The article's story also assumes that a public key really belongs to the person named; certificates and other trust systems help establish that link on the internet.",
+      "learn": [
+        "A public key is designed to be shared; its paired private key must be protected.",
+        "Public-key encryption can let anyone send a protected message that only the private-key holder can open.",
+        "A digital signature helps a recipient check who signed data and whether it changed.",
+        "A lockbox analogy is useful for the roles of keys, but real cryptographic algorithms have more careful rules."
+      ],
+      "concepts": [
+        "Public key",
+        "Private key",
+        "Encryption",
+        "Digital signature"
+      ]
+    }
+  },
+  "stocks": {
+    "us": [
+      {
+        "symbol": "WMT",
+        "price": "$121.78",
+        "change": 1.38,
+        "reason": "Latest completed session: Fri Dec 18, 2026, 4:00 p.m. EST close — $121.78, +1.38%.",
+        "thesis": "Walmart combines value-led retail with stores and e-commerce, making it a broad read on consumer demand and omnichannel execution.",
+        "risk": "Thin retail margins, labor and fulfillment costs, price competition, and consumer trade-down can make profit growth lag sales growth."
+      },
+      {
+        "symbol": "QCOM",
+        "price": "$168.85",
+        "change": 0.5,
+        "reason": "Latest completed session: Fri Dec 18, 2026, 4:00 p.m. EST close — $168.85, +0.50%.",
+        "thesis": "Qualcomm's mobile chips and licensing base, with automotive and IoT extensions, link handset demand to connected-device growth.",
+        "risk": "Handset cycles, customer concentration, in-house chip designs, and licensing or regulatory disputes can pressure growth and margins."
+      },
+      {
+        "symbol": "CAT",
+        "price": "$571.11",
+        "change": 0.26,
+        "reason": "Latest completed session: Fri Dec 18, 2026, 4:00 p.m. EST close — $571.11, +0.26%.",
+        "thesis": "Construction and mining equipment plus power systems expose Caterpillar to infrastructure, commodity investment, and industrial demand.",
+        "risk": "Equipment demand is cyclical; commodity spending, financing conditions, tariffs, and dealer inventory changes can amplify downturns."
+      }
+    ],
+    "india": [
+      {
+        "symbol": "NTPC",
+        "price": "₹322.55",
+        "change": 1.43,
+        "reason": "Latest completed NSE session: Fri Dec 18, 2026, 3:30 p.m. IST close — ₹322.55, +1.43%.",
+        "thesis": "NTPC's conventional and renewable generation makes it a read on electricity demand, regulated returns, and India's energy transition investment.",
+        "risk": "Fuel availability and costs, emissions policy, project execution, and large capital needs can challenge returns as the generation mix changes."
+      },
+      {
+        "symbol": "CIPLA",
+        "price": "₹1,589.50",
+        "change": 4.54,
+        "reason": "Latest completed NSE session: Fri Dec 18, 2026, 3:30 p.m. IST close — ₹1,589.50, +4.54%.",
+        "thesis": "Cipla's branded and generic medicines across India and export markets expose it to healthcare demand and product-pipeline execution.",
+        "risk": "Price erosion, regulatory findings, competition, and production interruptions can disrupt product sales and margins."
+      },
+      {
+        "symbol": "AXISBANK",
+        "price": "₹1,405.40",
+        "change": -1.7,
+        "reason": "Latest completed NSE session: Fri Dec 18, 2026, 3:30 p.m. IST close — ₹1,405.40, -1.70%.",
+        "thesis": "Axis Bank's retail, SME, and corporate lending franchise offers a view of credit growth, deposit competition, and Indian banking demand.",
+        "risk": "Higher funding costs, credit stress, unsecured-loan losses, or slower deposit growth can weaken net interest margins and asset quality."
+      }
+    ]
+  },
+  "earnings": {
+    "us": [
+      {
+        "symbol": "JEF",
+        "company": "Jefferies Financial Group Inc.",
+        "report_date": "2027-01-06",
+        "timing": "After market close",
+        "fiscal_period": "Fourth quarter and full year 2026",
+        "why_watch": "Investment-banking activity and equities or fixed-income trading results can show whether capital-markets deal flow and client activity carried into year-end.",
+        "link": "https://www.businesswire.com/news/home/20261216099358/en/"
+      },
+      {
+        "symbol": "AYI",
+        "company": "Acuity Inc.",
+        "report_date": "2027-01-07",
+        "timing": "Before market open",
+        "fiscal_period": "Fiscal 2027 first quarter",
+        "why_watch": "Lighting and intelligent-building sales, segment margins, and commentary on data-center products can gauge commercial-project demand and the value of Acuity's technology mix.",
+        "link": "https://investors.acuityinc.com/news-releases/news-release-details/acuity-announce-fiscal-2027-first-quarter-results-january-7-2027"
+      }
+    ]
+  },
+  "takeaways": {
+    "remember": [
+      "The low-light enhancement study reports 150 ms per tile at baseline and 55 ms for its fastest selected Galaxy S24 configuration, about 2.7× faster; its numeric quality delta and inference precision are unreported.",
+      "ShaderNN's mobile GPU results show why tensor movement and shader choice can matter alongside neural-network arithmetic; its speed and energy figures are specific to tested workloads and phones.",
+      "India's Semicon 2.0 design pillar is a policy input; tape-outs, manufacturing access, customers, and deployed products will show whether it builds a commercial chip ecosystem.",
+      "Vaccines prepare pathogen-specific immune memory, while wider coverage can reduce spread without guaranteeing complete protection for each person.",
+      "Public-key encryption and digital signatures address different goals: message secrecy and verification of origin or integrity.",
+      "The weekend market watchlist uses Friday, 18 December closes, the latest completed US and NSE sessions before this issue."
+    ],
+    "explore": "The low-light enhancement paper and India's Semicon 2.0 design pillar both point to a chain from model design through compiler and silicon to a useful edge-AI product. The paper reports about 2.7× lower tile latency on a Snapdragon NPU but leaves the selected configuration's numeric quality delta and precision unstated; the policy story names chip designs but does not establish shipped workloads. A useful next investigation would map locally designed edge chips to a repeatable camera-task suite and publish latency, energy, and image-quality results alongside compiler and device details."
+  }
+}
