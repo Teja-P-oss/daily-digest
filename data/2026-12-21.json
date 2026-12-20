@@ -1,0 +1,325 @@
+{
+  "edition": {
+    "kind": "current",
+    "generated_on": "2026-12-21",
+    "note": "Current edition for 21 December 2026; market watchlists use Friday 18 December closes, the latest completed sessions at the research cutoff."
+  },
+  "news": {
+    "india": [
+      {
+        "category": "Policy & child safety",
+        "headline": "NCPCR draft would switch off algorithmic feeds for children",
+        "summary": "India’s child-rights commission has put draft online-safety guidelines into public consultation. The proposal sets autoplay, algorithmic feeds and recommendation engines to off for child accounts; AI chatbot access would be off for ages 13–15 and guarded for 16–17-year-olds. Comments are due by January 20.",
+        "why": "If finalized, the defaults could shift more responsibility to platform design and age assurance, while privacy and enforcement remain open questions in the consultation.",
+        "link": "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf"
+      },
+      {
+        "category": "Parliament",
+        "headline": "Winter Session opens Dec. 21 with three GST amendments scheduled",
+        "summary": "Parliament’s Winter Session is set to begin Monday, December 21. Finance Minister Nirmala Sitharaman is scheduled to introduce bills amending the Central GST, Integrated GST and Union Territory GST Acts; opposition parties have also sought debate on electoral-roll revision and other issues.",
+        "why": "The bills could change tax administration across the Union and states, and the session will test how the government’s legislative programme shares time with contentious issues.",
+        "link": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-20-december-2026-mangaluru-csmt-express-derailment-ratnagiri-rahul-gandhi-narendra-modi-parliament-winter-session-all-party-meet-11013347/"
+      },
+      {
+        "category": "Transport",
+        "headline": "Mangaluru–Mumbai Express coach derails in Ratnagiri; no casualties reported",
+        "summary": "A rear coach of the 16-coach train left the track at Ukshi station around 2:45 a.m. Sunday while it was being moved on a loop line, railway officials told The Indian Express. The affected and following coaches were detached, allowing the rest of the train to continue toward Mumbai. The cause is under investigation.",
+        "why": "The incident warrants scrutiny of track and operating conditions on a key western-coast route; investigators have not yet identified a cause.",
+        "link": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-20-december-2026-mangaluru-csmt-express-derailment-ratnagiri-rahul-gandhi-narendra-modi-parliament-winter-session-all-party-meet-11013347/"
+      },
+      {
+        "category": "Weather",
+        "headline": "IMD warns of dense fog and renewed Himalayan rain and snow",
+        "summary": "IMD’s December 20 bulletin reported very dense fog in parts of Uttarakhand, Uttar Pradesh and Bihar, with further dense fog likely in several regions on December 20–21. It forecast rain or snowfall across the western Himalaya, including isolated heavy precipitation in Jammu and Kashmir, Ladakh and higher parts of Himachal Pradesh.",
+        "why": "Fog can sharply reduce road and rail visibility, while mountain snowfall raises travel and safety risks; the bulletin distinguishes observed conditions from forecast hazards.",
+        "link": "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2020-12-2026.pdf"
+      }
+    ],
+    "world": [
+      {
+        "category": "Technology & geopolitics",
+        "headline": "U.S. Senate approves tighter controls on advanced AI chip exports",
+        "summary": "The U.S. Senate unanimously approved three bills aimed at tightening controls around advanced AI chips and semiconductor equipment exports. The package includes location-verification requirements for exported chips and stronger restrictions and coordination with allies. The House was expected to consider similar legislation Monday; Senate approval alone did not make it law.",
+        "why": "The measures place AI computing infrastructure at the center of national-security policy, with the final rules depending on House action and enactment.",
+        "link": "https://apnews.com/article/nvidia-lutnick-huang-export-controls-ai-chips-154d0d0aa1d72b540fdd49ca5e1e7cac"
+      },
+      {
+        "category": "Cybersecurity",
+        "headline": "Australia’s Home Affairs department takes some online portals offline after cyber incident",
+        "summary": "Australia’s Department of Home Affairs said it was responding to a cyber incident affecting a limited number of non-core online services. As a precaution, some online forms and portals were taken offline while the department investigated, with alternative arrangements offered where possible. The scope and source of the incident were not yet known.",
+        "why": "The incident affects a national-security department and highlights the challenge of containing intrusions while keeping public services available.",
+        "link": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+      },
+      {
+        "category": "Environment",
+        "headline": "Chile orders 10-day halt at copper mine after another river spill",
+        "summary": "Chile’s environmental regulator ordered Anglo American’s Los Bronces mine to suspend extraction and processing for 10 days after another discharge entered the San Francisco River, a tributary of Santiago’s Mapocho. The company said it would comply; authorities are monitoring water and possible irrigation impacts.",
+        "why": "The river system serves communities and agriculture around Santiago, so the case puts mine containment, water monitoring and environmental enforcement under scrutiny.",
+        "link": "https://amp.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091"
+      },
+      {
+        "category": "Energy & society",
+        "headline": "Iran plans another government-office closure amid winter energy shortages",
+        "summary": "Iran will close government offices on Tuesday, December 22, because of energy shortages, the third such closure in recent weeks, the state news agency IRNA reported, according to The Associated Press. Emergency services are to remain active, while schooling continues online.",
+        "why": "Repeated closures show how constrained energy supply is affecting everyday services and raise questions about winter resilience for households and public institutions.",
+        "link": "https://apnews.com/article/mideast-jordan-church-attack-gaza-israel-eisenkot-december-20-2026-0efe534fcfd665b91bb13676cf8f85ee"
+      }
+    ]
+  },
+  "papers": {
+    "domain1": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "25–35 min",
+      "title": "NanoSD: Edge Efficient Foundation Model for Real Time Image Restoration",
+      "authors": "Subhajit Sanyal, Srinivas Soumitri Miriyala, Akshay Janardan Bankar, Manjunath Arveti, Sowmya Vajrala, Shreyas Pandith, Sravanth Kodavanti, Abhishek Ameta, Harshit, and Amit Satish Unde",
+      "year": "2026",
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "field": "Edge-efficient generative image restoration",
+      "link": "https://openaccess.thecvf.com/content/CVPR2026/papers/Sanyal_NanoSD_Edge_Efficient_Foundation_Model_for_Real_Time_Image_Restoration_CVPR_2026_paper.pdf",
+      "scholar": "https://scholar.google.com/scholar?q=NanoSD%3A+Edge+Efficient+Foundation+Model+for+Real+Time+Image+Restoration",
+      "summary": "NanoSD redesigns and distills Stable Diffusion 1.5 into a family of smaller latent-diffusion backbones for image restoration. It searches for blocks that preserve the model's generative prior while running efficiently on mobile neural accelerators, then tests the backbone in super-resolution, face restoration, deblurring, and other vision tasks.",
+      "problem": "Diffusion priors can reconstruct plausible detail when an image is blurred or undersampled, but the large U-Net and variational autoencoder in Stable Diffusion 1.5 make the full pipeline expensive for a phone. Simply pruning weights can also remove useful generative structure, and fewer parameters do not reliably mean lower latency on an NPU.",
+      "difficulty": "The accelerator sees tensor shapes, attention patterns, memory movement, and supported operators rather than a model's parameter count alone. Removing or replacing U-Net stages can change the latent representation that carries Stable Diffusion's learned visual prior. The design must preserve enough of that representation while making each stage map well to the target hardware.",
+      "idea": "Treat the U-Net as a search space of shape-compatible residual and attention block variants, measure those variants on an NPU, and distill each one to match its teacher. Then assemble candidates and jointly select for teacher-aligned generative fidelity and measured latency. The authors also distill the VAE encoder and decoder, so the deployment target is a compact pipeline rather than only a trimmed denoiser.",
+      "method": "Starting from Stable Diffusion 1.5, the authors remove three low-impact U-Net stages, enumerate alternative blocks for the remaining stages, profile them, and use feature-wise generative distillation before Bayesian multi-objective architecture search. The paper's latency frontier is measured on a Qualcomm NPU with 8-bit weights and 16-bit activations; its supplement identifies block profiling on the Qualcomm SM8750 in a Samsung S25 Ultra. Table 1 does not report the input or tile size for those model latencies. The supplement separately describes about 20 ms for a 128×128 input tile producing a 512×512 output on a mobile NPU, without naming the device or precision for that specific figure. Downstream restoration is evaluated on standard benchmarks with image-quality metrics and compute/parameter counts.",
+      "results": "On the Qualcomm NPU frontier, NanoSD model 2 records 27 ms and teacher-aligned FID 10.0 at 315M parameters, versus TinySD at 74 ms, FID 13.8, and 323M parameters. The faster 170M-parameter model 5 reaches 12 ms but has worse teacher-aligned FID (17.3), showing a real quality/latency trade-off. In DIV2K-Val super-resolution, Nano-OSEDiff posts 24.29 dB PSNR and 0.628 SSIM versus Edge-SD-SR's 24.10 dB and 0.617, but its LPIPS is worse (0.296 versus 0.249).",
+      "care": "The NPU latency comparison is useful measured evidence, but it is a backbone benchmark: Table 1 omits input size, and the paper does not establish a full end-to-end restoration latency or energy result for every downstream task. Teacher-aligned FID measures closeness to Stable Diffusion outputs, not fidelity to ground-truth photos; the DIV2K metrics themselves move in different directions. Treat the supplement's tile-latency statement as a separate, incompletely specified measurement, and do not infer power or peak-memory savings from parameter count.",
+      "learn": [
+        "Measure candidate blocks on the actual accelerator: same-shape blocks with similar parameter counts can have very different latency.",
+        "Use distillation to protect a pretrained generative representation when changing architecture, then judge the final task against real references as well as the teacher.",
+        "Keep separate accuracy–latency operating points: the quickest model need not be the best fit when restoration quality matters."
+      ],
+      "concepts": [
+        "Latent diffusion",
+        "Feature-wise generative distillation",
+        "Teacher-aligned FID",
+        "Pareto frontier",
+        "NPU quantization",
+        "Tiled inference"
+      ]
+    },
+    "domain2": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "25–35 min",
+      "title": "LiFteR: Unleash Learned Codecs in Video Streaming with Loose Frame Referencing",
+      "authors": "Bo Chen, Zhisheng Yan, Yinjie Zhang, Zhe Yang, and Klara Nahrstedt",
+      "year": "2024",
+      "venue": "21st USENIX Symposium on Networked Systems Design and Implementation (NSDI '24)",
+      "field": "Video codecs and streaming systems",
+      "link": "https://www.usenix.org/conference/nsdi24/presentation/chen-bo",
+      "scholar": "https://scholar.google.com/scholar?q=LiFteR%3A+Unleash+Learned+Codecs+in+Video+Streaming+with+Loose+Frame+Referencing",
+      "summary": "LiFteR changes how a learned video codec chooses frame references so frames can decode in parallel. The system combines that codec change with a dispatcher and bitrate-adaptive streaming support, aiming to preserve compression quality while lifting playback frame rate and reducing stalls.",
+      "problem": "Neural video codecs can achieve attractive compression quality, but the usual rule that each frame waits for its immediate predecessor creates a long serial decode chain. Deep networks make this dependency costly: playback may fall below the source frame rate, so the codec's compression advantage can be lost to rebuffering and stalls.",
+      "difficulty": "Using an older but nearby frame as a reference can expose parallel work, yet it makes prediction less accurate and can require more reference-frame memory. The codec must regain coding efficiency, and the streaming controller must account for decode speed instead of treating network bandwidth and buffer level as the only constraints.",
+      "idea": "Loose frame referencing lets several temporally close frames share a reference instead of forcing every frame to depend on the one immediately before it. LiFteR organizes those dependencies as a binary tree, balancing available parallelism against reference cost, and adapts the learned codec and streaming logic around that schedule.",
+      "method": "The authors build a video-on-demand streaming prototype with a loose-reference dispatcher, a learned codec using elastic compression and parallel motion estimation, and an adaptive-bitrate controller with a virtual buffer. They evaluate on UVG and MCL-JCV video datasets using 1,000 FCC network traces, and compare against learned DVC/RLVC systems and x264/x265 traditional codecs. The learned codecs run on Linux desktops with NVIDIA GTX 1080, 2080, and 3090 GPUs; the traditional codec baseline runs on CPU. The evaluation reports video quality, rebuffering, and a combined quality-of-experience (QoE) metric.",
+      "results": "Across the evaluated hardware and network conditions, LiFteR reports up to 23.8% QoE gain over the best learned-codec system and up to 19.7% over the best traditional-codec system. Frame-rate configuration produces up to a 3.2× frame-rate improvement; the paper also reports over 30 fps on everyday GPUs in its tested settings. These are upper-end results across configurations, not guarantees for every clip or device.",
+      "care": "The evidence comes from a desktop GPU and CPU prototype with trace-driven network emulation, not phones or low-power embedded hardware. The authors note that GPU memory can limit decoding speed, and encoding remains slower than decoding; their strongest fit is video-on-demand, where content can be encoded ahead of time. QoE depends on the study's quality and rebuffering weights, so compare the component metrics when applying the result elsewhere.",
+      "learn": [
+        "A dependency graph is a hardware-performance choice: changing references can expose frame-level parallelism without changing the network itself.",
+        "More parallel decoding consumes memory for shared reference frames, so scheduling and buffering must be evaluated together.",
+        "For streaming, model quality alone is incomplete; playback smoothness can erase a bitrate or visual-quality advantage."
+      ],
+      "concepts": [
+        "Loose frame referencing",
+        "Group of pictures",
+        "Rate-distortion trade-off",
+        "Adaptive bitrate streaming",
+        "Virtual buffer",
+        "Quality of experience"
+      ]
+    },
+    "outside1": {
+      "content_type": "explainer",
+      "level": "introductory",
+      "reading_time": "10–15 min",
+      "title": "An Introduction to Fireflies",
+      "authors": "Andrine Shufran, Teri Cocke, and Emily Geest",
+      "year": "2025",
+      "venue": "Oklahoma State University Extension, fact sheet EPP-7345",
+      "field": "Entomology and firefly signaling",
+      "link": "https://extension.okstate.edu/fact-sheets/an-introduction-to-fireflies",
+      "scholar": null,
+      "summary": "This Oklahoma State University Extension guide shows that fireflies are more than brief summer lights: most of their lives are spent as larvae, and light can appear at multiple stages. It explains how their glow is produced, how patterned flashes help beetles communicate, why some species use light differently, and what people can do to protect firefly habitat.",
+      "problem": "It is easy to imagine every firefly as an adult beetle blinking randomly to find a mate. The guide replaces that simple picture with a life history: fireflies are beetles, their glowing stage and behavior vary by species, and their flashes can carry different messages. It also addresses a practical question—how ordinary yard choices such as outdoor lighting and pesticide use can affect these insects.",
+      "difficulty": "A reader needs no biology background. The guide defines bioluminescence through the example of the firefly's glowing body and explains the basic life stages with a life-cycle illustration. It includes scientific family and genus names, but they are optional details rather than prerequisites. The main ideas—glow, flash patterns, beetle development, and habitat—are concrete and can be followed without memorizing taxonomy or chemical terminology.",
+      "idea": "Think of a firefly's flash as a patterned signal, not simply a light switching on. In many species, males and females recognize courtship displays associated with their species; warning and alarm flashes also occur. Some dense groups synchronize their flashes, while some fireflies that are active by day communicate with chemical scents instead. One biological tool can serve different purposes.",
+      "method": "This is a university extension teaching guide by three named authors, not a report of one new experiment. It organizes established natural-history information into sections on classification, diet, flashing, life stages, defense, identification, seasonality, and conservation. The guide describes what observers can record—such as flash duration, color, time, temperature, and humidity—and gives habitat actions tied to firefly biology. Its approach is a plain-language synthesis for learning and field observation; it does not present a single dataset or claim that one observation proves a species identity.",
+      "results": "The guide's memorable evidence is that fireflies spend far longer as larvae than as adults: it reports one to two years as larvae and one to four weeks as adults, depending on species and conditions. It also explains that light patterns can help species recognize one another, while reducing outdoor light, pesticides, and habitat disturbance can support fireflies. Not every species flashes as an adult.",
+      "care": "The fact sheet includes Oklahoma-specific species and seasonal information, so those details should not be applied as a calendar for every region. It notes that flash observations can help with identification, but also recommends recording several conditions and taking photos where possible; a brief glimpse alone may not settle a species name. The guide gives practical conservation steps, but it is an introductory overview rather than a quantified assessment of how much each action changes populations.",
+      "learn": [
+        "Bioluminescence is light made by a chemical reaction inside a living organism.",
+        "Fireflies are beetles, and their larval stage can last much longer than their adult stage.",
+        "Flash timing and pattern can act as a species-specific signal, while some species use scent instead.",
+        "Outdoor lighting, pesticides, and habitat disturbance are among the pressures the guide asks readers to consider."
+      ],
+      "concepts": [
+        "bioluminescence",
+        "firefly lantern",
+        "courtship signal",
+        "larva",
+        "species recognition",
+        "light pollution"
+      ]
+    },
+    "outside2": {
+      "content_type": "explainer",
+      "level": "accessible",
+      "reading_time": "10–15 min",
+      "title": "Volcanoes—everything to know about nature’s geologic architects",
+      "authors": "Maya Wei-Haas",
+      "year": "2025",
+      "venue": "National Geographic",
+      "field": "Volcanology and Earth science",
+      "link": "https://www.nationalgeographic.com/environment/article/volcanoes",
+      "scholar": null,
+      "summary": "Maya Wei-Haas's National Geographic guide explains how volcanoes form, why they have different shapes, and why some eruptions flow while others explode. Its clearest connecting idea is magma viscosity: runnier magma lets gas escape more easily, while thicker magma can trap gas and build pressure. Plate boundaries and hotspots explain where many volcanoes develop.",
+      "problem": "A volcano can look like a simple mountain with a hole at the top, and the word eruption can make every event sound alike. This guide asks what is happening underground and connects that process to visible differences in landforms, lava, ash, and hazards. It also clears up why volcanoes can occur in chains along plate edges and far from those edges over hotspots.",
+      "difficulty": "The article is written for general readers and introduces terms through familiar examples. It glosses viscosity as how runny or sticky magma is, then uses that idea to explain gas escape and eruption style. A reader can follow the main thread without knowing geology: plates move, rock melts in some settings, magma rises, and its properties shape what happens at the surface. Names for volcano types and hazards add useful detail but are not required to understand the central explanation.",
+      "idea": "A useful first question about an eruption is not just how hot the rock is, but how easily gas can escape from it. Runny magma tends to release gas and flow; thicker magma can hold gas until pressure builds. This helps explain why eruptions can differ so dramatically. The article pairs that mechanism with two ways volcanoes form: at moving plate boundaries and at hotspots within plates.",
+      "method": "This is a science explainer by National Geographic journalist Maya Wei-Haas, updated on July 10, 2025, rather than a single research paper. It builds an accessible account by connecting magma behavior with plate tectonics, volcano shapes, hazards, and monitoring signs. The page cites sources including the U.S. Geological Survey, the Geological Society, Oregon State University, and the Smithsonian Global Volcanism Program. Examples such as Hawaii and Mount St. Helens make the mechanisms concrete. The explanation is a synthesis of established volcanology; it does not provide original measurements or a new eruption forecast.",
+      "results": "The article links magma properties to eruption style: lower-viscosity magma allows gas to escape and is more likely to flow, while more viscous magma traps gas and can build pressure. It shows that most volcanoes are associated with plate boundaries, with hotspots providing an important exception such as the Hawaiian chain. It also distinguishes lava from other hazards, including ash and fast-moving mixtures of hot rock and gas.",
+      "care": "The article describes warning signs such as small earthquakes, ground swelling, and changing gas emissions, but explicitly says none guarantees an imminent eruption and exact timing cannot be stated. An observed sign is evidence for scientists to assess, not a timetable. Volcanoes also vary, so examples of one eruption style should not be treated as a template for every volcano. During real activity, local monitoring agencies and emergency instructions matter more than a general explainer.",
+      "learn": [
+        "Magma is molten rock underground; once it reaches the surface, it is called lava.",
+        "Viscosity describes how readily a fluid flows, and it helps explain whether gas escapes or becomes trapped in magma.",
+        "Subduction and hotspots are two different routes to forming volcanoes.",
+        "Earthquakes, swelling, and gas changes can help monitoring, but they do not give an exact eruption time."
+      ],
+      "concepts": [
+        "magma",
+        "lava",
+        "viscosity",
+        "tectonic plate",
+        "hotspot",
+        "pyroclastic flow",
+        "lahar"
+      ]
+    }
+  },
+  "stocks": {
+    "us": [
+      {
+        "symbol": "KO",
+        "price": "$93.38",
+        "change": 0.64,
+        "reason": "Fri Dec 18 close, 4:00 p.m. ET: $93.38, +0.64%; https://investors.coca-colacompany.com/stock-info/charts",
+        "thesis": "A global beverage portfolio, strong distribution and recurring brand demand can support resilient cash generation across consumer cycles.",
+        "risk": "Input costs, foreign exchange, changing health preferences and taxes or rules on sugary drinks can weigh on volumes and margins."
+      },
+      {
+        "symbol": "MCD",
+        "price": "$282.60",
+        "change": 1.04,
+        "reason": "Fri Dec 18 close, 4:00 p.m. ET: $282.60, +1.04%; https://stockanalysis.com/stocks/mcd/history/",
+        "thesis": "A large franchise system and globally recognized menu give McDonald's scale in purchasing, real estate and restaurant operations.",
+        "risk": "Value-conscious customers, wage and food inflation, and uneven restaurant execution can pressure traffic and franchise economics."
+      },
+      {
+        "symbol": "V",
+        "price": "$428.21",
+        "change": 1.08,
+        "reason": "Fri Dec 18 close, 4:00 p.m. ET: $428.21, +1.08%; https://investor.visa.com/stock-information/quote-chart/default.aspx",
+        "thesis": "Visa's global network earns fees as card and digital payments grow, with relatively little direct credit exposure compared with lenders.",
+        "risk": "Regulation, fee litigation, competition from account-to-account payment systems and slower spending could constrain growth."
+      }
+    ],
+    "india": [
+      {
+        "symbol": "BHARTIARTL",
+        "price": "₹2,002.40",
+        "change": -1.75,
+        "reason": "Fri Dec 18 NSE close, 3:30 p.m. IST: ₹2,002.40, −1.75%; https://www.alphave.in/chart/bharti-airtel",
+        "thesis": "Mobile connectivity and data demand support a large recurring subscriber business, with broadband and enterprise services adding growth avenues.",
+        "risk": "Spectrum and network investment needs, regulation and aggressive pricing by rivals can limit cash generation and tariff growth."
+      },
+      {
+        "symbol": "MARUTI",
+        "price": "₹13,576.00",
+        "change": 0.51,
+        "reason": "Fri Dec 18 NSE close, 3:30 p.m. IST: ₹13,576.00, +0.51%; https://www.alphave.in/chart/maruti-suzuki-india",
+        "thesis": "Maruti's broad domestic passenger-car range, supplier ecosystem and sales reach position it to serve India's expanding vehicle market.",
+        "risk": "Demand is cyclical, while input costs, stricter emissions requirements and competition in SUVs and electric vehicles can pressure margins."
+      },
+      {
+        "symbol": "ONGC",
+        "price": "₹217.00",
+        "change": 0.7,
+        "reason": "Fri Dec 18 NSE close, 3:30 p.m. IST: ₹217.00, +0.70%; https://www.alphave.in/chart/oil-natural-gas",
+        "thesis": "ONGC provides exposure to domestic oil and gas production and remains central to India's upstream energy supply.",
+        "risk": "Realizations depend on volatile commodity prices and government policy, while mature fields require sustained investment to offset decline."
+      },
+      {
+        "symbol": "BEL",
+        "price": "₹419.20",
+        "change": -0.9,
+        "reason": "Fri Dec 18 NSE close, 3:30 p.m. IST: ₹419.20, −0.90%; https://www.alphave.in/chart/bharat-electronics",
+        "thesis": "Bharat Electronics supplies defence electronics and communications systems, giving it exposure to domestic procurement and modernization.",
+        "risk": "Dependence on government orders creates timing and execution risk, and expectations may already be reflected in a high valuation."
+      }
+    ]
+  },
+  "earnings": {
+    "us": [
+      {
+        "symbol": "PAYX",
+        "company": "Paychex",
+        "report_date": "2026-12-22",
+        "timing": "Before market open",
+        "fiscal_period": "Fiscal Q2 2027, quarter ended November 30, 2026",
+        "why_watch": "Compare revenue and adjusted operating-margin growth with payroll and client trends; Paychex is a useful read-through on small-business hiring and demand for HR services.",
+        "link": "https://investor.paychex.com/news-events/press-releases/detail/862/paychex-schedules-second-quarter-fiscal-2027-earnings"
+      },
+      {
+        "symbol": "KBH",
+        "company": "KB Home",
+        "report_date": "2026-12-22",
+        "timing": "After market close",
+        "fiscal_period": "Fiscal Q4 and full year 2026, year ended November 30, 2026",
+        "why_watch": "Orders, cancellations, average selling prices and homebuilding margins will show how affordability, mortgage rates and buyer incentives are shaping demand.",
+        "link": "https://www.investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-TO-RELEASE-2026-FOURTH-QUARTER-AND-FULL-YEAR-EARNINGS-ON-DECEMBER-22-2026/default.aspx"
+      },
+      {
+        "symbol": "STZ",
+        "company": "Constellation Brands",
+        "report_date": "2027-01-06",
+        "timing": "After market close",
+        "fiscal_period": "Fiscal Q3 2027, quarter ended November 30, 2026",
+        "why_watch": "Compare U.S. beer depletion with shipments as distributor inventories normalize; beer volume, organic sales and margins will test the consumer-demand outlook.",
+        "link": "https://ir.cbrands.com/news-events/press-releases/detail/349/constellation-brands-to-report-third-quarter-fiscal-2027-financial-results-on-january-6-2027-after-market-close-and-host-conference-call-on-january-7-2027-at-8-00-am-et"
+      },
+      {
+        "symbol": "CAG",
+        "company": "Conagra Brands",
+        "report_date": "2027-01-06",
+        "timing": "Time not confirmed",
+        "fiscal_period": "Fiscal Q2 2027",
+        "why_watch": "Watch volume versus price and mix across frozen foods, snacks and staples, and whether management maintains its fiscal 2027 outlook after recent sales pressure.",
+        "link": "https://www.conagrabrands.com/news-room/news-conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-prn-122975"
+      },
+      {
+        "symbol": "LW",
+        "company": "Lamb Weston Holdings",
+        "report_date": "2027-01-07",
+        "timing": "Before market open",
+        "fiscal_period": "Fiscal Q2 2027",
+        "why_watch": "Track North American volume and price/mix, plus adjusted EBITDA against the full-year outlook after first-quarter sales growth and an outlook increase.",
+        "link": "https://investors.lambweston.com/news-releases/news-release-details/lamb-weston-announce-fiscal-year-2027-second-quarter-financial"
+      }
+    ]
+  },
+  "takeaways": {
+    "remember": [
+      "NanoSD reports Qualcomm NPU backbone latency points with a fidelity trade-off; its table omits input size and does not establish end-to-end restoration energy.",
+      "Image quality depends on the metric: NanoSD improves DIV2K PSNR and SSIM over its comparator while LPIPS moves the other way.",
+      "LiFteR changes video frame dependencies to expose parallel decoding, but its peak QoE gains come from desktop hardware and trace-based tests.",
+      "The NCPCR online-safety measures are draft guidelines under consultation, so their proposed child-account defaults are not yet settled policy.",
+      "Senate approval of the U.S. AI-chip export-control package was one legislative step; the House still had to act for it to become law.",
+      "Firefly flashes can carry courtship or warning signals, and some species use scent; volcano eruption style also depends in part on how easily gas escapes magma.",
+      "The stock snapshots use completed Friday sessions, while upcoming earnings dates come from company announcements and remain planning information."
+    ],
+    "explore": "NanoSD shows why model changes need measured accelerator latency alongside several image-quality metrics; LiFteR shows how changing a dependency graph can improve playback while increasing memory demands. A useful next study would compare both kinds of systems across target devices and input sizes, measuring end-to-end latency, quality, memory, energy, and streaming smoothness under the same workloads."
+  }
+}
