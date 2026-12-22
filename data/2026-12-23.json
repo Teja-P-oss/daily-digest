@@ -1,0 +1,313 @@
+{
+  "edition": {
+    "kind": "current",
+    "generated_on": "2026-12-23",
+    "note": "Current edition for 2026-12-23; news prioritizes developments reported in the preceding 24 hours."
+  },
+  "news": {
+    "india": [
+      {
+        "category": "Environment and infrastructure",
+        "headline": "Wildlife board panel recommended 280 mobile-tower proposals in protected areas",
+        "summary": "The Standing Committee of the National Board for Wildlife recommended 280 proposals for mobile towers in protected areas such as sanctuaries, national parks and tiger reserves during 2023–25, according to a parliamentary reply. The panel weighs connectivity requests alongside habitat concerns.",
+        "why": "Telecom access can help communities near forests, but tower placement and construction can fragment habitat or disturb wildlife; the count makes the trade-off concrete.",
+        "link": "https://indianexpress.com/article/india/wildlife-board-panel-mobile-towers-11015887/"
+      },
+      {
+        "category": "Judiciary and civil rights",
+        "headline": "Kutch collector apologised to Gujarat High Court over mosque demolition",
+        "summary": "The Kutch collector filed an unconditional apology after the Gujarat High Court questioned the haste surrounding the June demolition of Mohamadi Masjid. He said the Bhuj Rural revenue officer had been relieved of charge and referred for possible disciplinary action; the petition remains pending.",
+        "why": "The case tests how quickly local authorities must act on land disputes while giving affected people a meaningful chance to respond and appeal.",
+        "link": "https://indianexpress.com/article/legal-news/kutch-collector-apologises-gujarat-mosque-demolition-revenue-officer-removed-11016451/"
+      },
+      {
+        "category": "Sports policy",
+        "headline": "Anti-doping amendment bill proposes criminal penalties for organised doping",
+        "summary": "Introduced in the Rajya Sabha on December 21, the National Anti-Doping (Amendment) Bill, 2026 would align India’s framework with the revised 2027 World Anti-Doping Code and add criminal penalties for specified conduct, including trafficking banned substances or administering them to athletes.",
+        "why": "If enacted, the bill would extend accountability beyond athletes to people who supply or administer prohibited substances, while changing how Indian sport applies global rules.",
+        "link": "https://prsindia.org/billtrack/the-national-anti-doping-amendment-bill-2026"
+      },
+      {
+        "category": "Education and research",
+        "headline": "IIT Delhi’s 2001 graduating class pledged ₹39.04 crore to the institute",
+        "summary": "More than 100 alumni pledged ₹39.04 crore during their silver-jubilee reunion. The Indian Express reports that contributions are earmarked for student hostels and financial support, wellbeing, the general endowment, and academic departments and faculty.",
+        "why": "Alumni giving can fund campus facilities and student support over several years, making the eventual allocation and delivery worth tracking.",
+        "link": "https://indianexpress.com/article/education/iit-delhi-class-of-2001-pledges-rs-39-crore-hostels-wellbeing-silver-jubilee-reunion-11016521/"
+      }
+    ],
+    "world": [
+      {
+        "category": "Space and science",
+        "headline": "SpaceX completes Starship’s first double catch after an orbital test flight",
+        "summary": "On Starship’s 16th test flight, the Super Heavy booster returned to the Texas launch site and the upper stage was caught there after about 22 hours in orbit. The two-stage recovery was the first time SpaceX brought both major parts of an orbital rocket back to the launch site on one flight.",
+        "why": "Recovering both stages is a major engineering demonstration for reuse, but one successful test does not yet establish routine operations or the lower launch costs SpaceX is pursuing.",
+        "link": "https://apnews.com/article/40de4c4b968b6d17f1c874b0c1ea680d"
+      },
+      {
+        "category": "Cybersecurity",
+        "headline": "Australia attributes recent major data breaches to overseas criminal groups",
+        "summary": "Australian cybersecurity officials said recent breaches affecting dozens of businesses and institutions were driven by offshore criminal syndicates seeking sensitive information for financial gain, rather than state actors. The incidents included a breach that exposed personal details of millions of Woolworths customers.",
+        "why": "The attribution shapes how companies and governments weigh criminal enforcement, national security and basic safeguards such as passkeys and multifactor authentication.",
+        "link": "https://apnews.com/article/cyberattacks-australia-woolworths-christmas-supply-disruptions-33311f8b8e126ef10139a608d335f9f8"
+      },
+      {
+        "category": "European politics",
+        "headline": "Italy’s centre-left opposition agreed a joint platform ahead of 2027 election",
+        "summary": "The Democratic Party, Five Star Movement, Green-Left Alliance and smaller centrist allies said they had reached a common policy platform after months of disagreement. Reuters reports that the accord clears a path to a primary to choose a candidate to challenge Prime Minister Giorgia Meloni.",
+        "why": "A shared platform may make the opposition more competitive, but it still has to choose a leader and hold together across disagreements on Ukraine and tax policy.",
+        "link": "https://www.reuters.com/world/europe/italys-opposition-agrees-common-platform-challenge-meloni-2027-election-2026-12-22/"
+      },
+      {
+        "category": "International security",
+        "headline": "Seoul and Washington plan to restart working-level nuclear-submarine talks",
+        "summary": "A senior South Korean official told Reuters that the United States and South Korea would resume working-level talks on security issues, including nuclear-powered submarines. Talks on uranium enrichment and spent-fuel reprocessing were also expected to restart after last week’s leaders’ meeting.",
+        "why": "The discussions touch military deterrence and the boundaries of civilian nuclear cooperation, both sensitive issues for regional security and non-proliferation.",
+        "link": "https://www.investing.com/news/economic-indicators/south-korea-us-to-resume-nuclear-submarine-talks-after-summit-seoul-official-says-5099660"
+      },
+      {
+        "category": "Climate and disasters",
+        "headline": "Landslide kills at least 23 in Peru after heavy rains",
+        "summary": "A landslide buried vehicles on Peru’s Interoceanic Highway near San Gabán, killing at least 23 people, including five children, and sending at least 100 injured people to hospitals, authorities said. Heavy rains linked to El Niño have brought floods and landslides across Peru and Ecuador this month.",
+        "why": "Remote road corridors can become critical emergency bottlenecks during extreme rainfall, while flooding also raises health risks such as dengue transmission.",
+        "link": "https://apnews.com/article/peru-landslide-san-gaban-deaths-3c312d4b018f6a3f7376697f5b7a1d28"
+      }
+    ]
+  },
+  "papers": {
+    "domain1": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "20–30 min",
+      "title": "MLKD-Net: Lightweight Single Image Dehazing via Multi-Head Large Kernel Attention",
+      "authors": "Jiwon Moon and Jongyoul Park",
+      "year": "2025",
+      "venue": "Applied Sciences, 15(11), 5858",
+      "field": "Image dehazing and efficient computer vision",
+      "link": "https://doi.org/10.3390/app15115858",
+      "scholar": "https://scholar.google.com/scholar?q=MLKD-Net%3A+Lightweight+Single+Image+Dehazing+via+Multi-Head+Large+Kernel+Attention",
+      "summary": "MLKD-Net is a compact CNN for removing atmospheric haze from a single image. Its Multi-Head Large Kernel Attention block splits channels into spatial-attention paths, aiming to retain broad context without the parameter count of a transformer. The authors pair this design with an embedded TensorRT test, making the paper useful for examining the gap between restoration quality and deployable latency.",
+      "problem": "Haze scatters light, lowering contrast and obscuring edges that downstream detection or tracking needs. A single image does not provide depth, so the network must infer which contrast loss comes from haze while preserving real color and detail. Transformer dehazers can model broad spatial context, but their parameter and compute costs complicate low-latency embedded use; a small model must keep enough context without turning every pixel into expensive global attention.",
+      "difficulty": "The task is underconstrained: similar pixel colors can arise from haze or from the scene itself, and outdoor haze can vary across the frame. A compact network therefore needs a large receptive field while keeping operations friendly to a constrained backend. Multi-head attention also creates a design tradeoff: splitting channels cheaply can limit each head's capacity, while expanding channels can add parameters without reliably improving restoration. The paper tests these architectural choices, but its synthetic benchmark and small input do not settle real-scene generalization.",
+      "idea": "Build a U-Net-like CNN around a Multi-Head Large Kernel Attention block. Instead of applying full transformer attention, divide channels among several paths that approximate large spatial context with depth-wise and dilated depth-wise convolutions, then shuffle channels so heads can exchange information. This preserves a broad view of haze structure at a lower parameter cost. The practical idea is to choose operations that both model the image and map cleanly to an embedded inference engine, then check the speed and quality tradeoff at reduced precision.",
+      "method": "The authors train MLKD-Net on the RESIDE Outdoor training set and compare its Tiny and Small variants with prior-based, CNN, and transformer dehazing methods on SOTS Indoor and Outdoor. Their MLKA uses channel splitting, depth-wise plus dilated depth-wise convolutions, and channel shuffle; the paper ablates head counts and channel expansion. For deployment, they convert MLKD-Net-S to TensorRT and time FP32, FP16, and INT8 inference on an NVIDIA Jetson Orin Nano, using 256×256 SOTS-Outdoor images. They also report an A100 GPU comparison. The paper does not report device energy or memory use, and it does not state a precision for the main full-benchmark quality table.",
+      "results": "On the main SOTS-Outdoor comparison, MLKD-Net-S reports 37.26 dB PSNR and 0.993 SSIM, versus 36.88 dB and 0.993 for LKD-Net; its 0.676M parameters are 90.9% fewer than MB-TaylorFormer's 7.43M, whose PSNR is 37.98 dB. On Jetson Orin Nano, the separate 256×256 table reports 74.97 ms at FP32 and 55.24 ms at INT8; its listed PSNR falls from 26.16 to 24.92 dB. Thus INT8 is faster in this setup, with a visible reported quality cost. Energy and memory measurements are unreported.",
+      "care": "Keep the evaluation settings separate: the main SOTS-Outdoor table gives 37.26 dB, while the embedded table lists 26.16 dB at FP32 and 24.92 dB at INT8 for its 256×256 test. The paper does not explain this large gap, so do not present the main score as an on-device result. The Jetson figure is about 18.2 frames per second at 256×256, below a 30-fps video target, and does not establish native-resolution or sustained thermal performance. The synthetic RESIDE/SOTS setup also leaves real weather and camera pipelines to validate; power and memory are not measured.",
+      "learn": [
+        "Depth-wise and dilated depth-wise convolutions approximate wide spatial context without a dense large-kernel layer.",
+        "Channel splitting makes multi-head spatial processing cheaper; the channel-shuffle ablation shows why paths still need to exchange features.",
+        "INT8 delivered lower reported Jetson latency than FP32 here, but the device table also reports lower PSNR, so compare both metrics on the same input and backend."
+      ],
+      "concepts": [
+        "Single-image dehazing",
+        "Multi-Head Large Kernel Attention",
+        "Depth-wise dilated convolution",
+        "Channel shuffle",
+        "PSNR and SSIM",
+        "TensorRT INT8 deployment"
+      ]
+    },
+    "domain2": {
+      "content_type": "research paper",
+      "level": "intermediate",
+      "reading_time": "20–30 min",
+      "title": "Hermes: Memory-Efficient Pipeline Inference for Large Models on Edge Devices",
+      "authors": "Xueyuan Han, Zinuo Cai, Yichu Zhang, Chongxin Fan, Junhan Liu, Ruhui Ma, and Rajkumar Buyya",
+      "year": "2024",
+      "venue": "42nd IEEE International Conference on Computer Design (ICCD), pp. 454–461",
+      "field": "Memory-efficient transformer inference systems",
+      "link": "https://doi.org/10.1109/ICCD63220.2024.00076",
+      "scholar": "https://scholar.google.com/scholar?q=Hermes%3A+Memory-Efficient+Pipeline+Inference+for+Large+Models+on+Edge+Devices",
+      "summary": "Hermes is a framework for running large transformer models under tight memory budgets by streaming model layers from storage and releasing each layer after use. Its PIPELOAD mechanism overlaps loading and CPU inference while managing how many layers are resident. The paper studies the systems tradeoff between latency and peak memory, with tests on BERT, ViT, GPT-2, and GPT-J.",
+      "problem": "A model may exceed available RAM even when its layer-by-layer computation can run on the device. Ordinary weight swapping reduces the resident footprint but can leave the processor waiting for slow storage, while keeping more prefetched layers in memory can defeat the capacity limit. This is a scheduling problem: load layers early enough to hide I/O, preserve their original execution order, and free memory promptly without changing the model or its predictions.",
+      "difficulty": "The balance changes with model shape, storage latency, layer size, and the memory cap. Too few loading workers expose disk waits; too many workers can increase the number of resident layers and push peak memory upward. Autoregressive generation adds another wrinkle because weights may be reloaded for every output token, making a pipeline that helps a single-pass encoder less effective for long generation. Hermes therefore needs per-layer profiling and a plan tailored to each budget, and its CPU-only measurements do not establish behavior on mobile NPUs or real edge storage.",
+      "idea": "PIPELOAD uses parallel Loading Agents to fetch upcoming layers while an Inference Agent executes ready layers in their original order. A Daemon Agent frees a layer after its computation and pauses loaders when the memory budget is approached. Hermes wraps that mechanism in a Layer Profiler, Pipeline Planner, and Execution Engine, so a schedule can be chosen from measured per-layer memory and latency. The design attacks data movement and peak residency rather than compressing weights, preserving the unmodified model while trading storage traffic and worker count against latency and RAM.",
+      "method": "The system profiles transformer layers, plans a PIPELOAD schedule for a memory constraint, then runs it through an execution engine. Parallel loaders prefetch model layers; a CPU inference queue maintains layer order; a daemon releases completed weights and pauses loading when needed. The authors evaluate BERT-Large, ViT-Large, GPT-2-Base, and GPT-J, comparing ordinary non-pipeline loading, PipeSwitch, and PIPELOAD with two, four, or six Loading Agents. Measurements use an Intel Xeon Gold 6248R server; Docker limits CPU use to at most eight cores and caps memory to emulate constrained edge conditions. They report end-to-end latency and peak memory. Precision and energy measurements are unreported, and the testbed is not a physical edge device.",
+      "results": "The authors report up to 4.24× faster inference and 86.7% lower memory footprint than PipeSwitch for BERT and ViT, and up to 2.58× faster with 90.3% lower footprint for GPT-style models. Gains vary by workload and worker count: more Loading Agents generally improve latency but increase resident memory, while GPT generation can pay extra reload cost when the output is longer. These are CPU-server results under Docker resource caps, not measurements from an actual phone or edge board; the paper reports latency and memory, not energy.",
+      "care": "Treat the results as evidence for a memory-and-I/O scheduling idea, not proof of mobile deployment speed. The testbed is a Xeon server with Docker CPU and memory restrictions used to simulate resource-constrained conditions; actual flash bandwidth, operating-system pressure, thermal limits, and accelerator interaction may change the result. The approach also rereads weights during autoregressive generation, so token count and storage speed matter. Before adopting it, measure the exact device, storage medium, concurrency, peak resident memory, and full prompt/output workload; energy and precision effects are not reported.",
+      "learn": [
+        "For weight-streamed inference, model loading can dominate layer compute and create CPU idle time.",
+        "Releasing each layer after use reduces peak resident memory without pruning or quantizing model weights.",
+        "Increasing prefetch concurrency can hide I/O but usually raises memory use; choose the schedule for the device budget.",
+        "Encoder-style single-pass tests and token-by-token generation have different reload costs."
+      ],
+      "concepts": [
+        "Layer-wise model streaming",
+        "Pipeline stalls",
+        "Peak memory footprint",
+        "Prefetch concurrency",
+        "Autoregressive inference",
+        "Memory-constrained scheduling"
+      ]
+    },
+    "outside1": {
+      "content_type": "news feature",
+      "level": "accessible",
+      "reading_time": "10–15 min",
+      "title": "American Drivers Have Bicyclists to Thank for a Smooth Ride to Work",
+      "authors": "Margaret Guroff",
+      "year": "2016",
+      "venue": "Smithsonian Magazine",
+      "field": "Transportation history and public infrastructure",
+      "link": "https://www.smithsonianmag.com/travel/american-drivers-thank-bicyclists-180960399/",
+      "scholar": null,
+      "summary": "This historical feature follows how American cyclists in the late 1800s organized around bad roads, built a coalition with farmers, and helped make road improvement a public issue. Its memorable point is that a transport technology can create political pressure for infrastructure useful to people who do not use that technology.",
+      "problem": "The story asks how rough, unreliable roads became a matter for public investment before cars dominated travel. Early cyclists wanted passable routes, but farmers bore much of the upkeep and did not automatically share cyclists’ priorities. The piece traces how advocates reframed better roads as a practical gain for rural communities too, making a narrow mobility complaint into a broader public cause.",
+      "difficulty": "The article is written for general readers and tells its story chronologically, using familiar objects such as bicycles, farm wagons, and roads. Terms like “velocipede” simply mean an early pedal cycle; “safety bicycle” refers to the lower, chain-driven design closer to a modern bicycle. The trickiest idea is political rather than mechanical: a group can win support by showing how its preferred improvement benefits others. No technical background is needed.",
+      "idea": "Treat roads as shared infrastructure shaped by who uses them and who can organize around them. Cyclists first advocated for routes that served their own rides, then made common cause with farmers by connecting smoother roads to moving produce and reducing the effort of hauling wagons. The story suggests that a new technology can change public priorities when its users turn private convenience into a coalition’s public case.",
+      "method": "This is a historical magazine feature and argument, not a new research study. It builds a timeline from early bicycle design and cycling clubs to legal disputes, a national petition, and the federal Office of Road Inquiry. Examples in the article include an 1881 Central Park case, a 1890 Kansas ruling about bicycle road rights, and a petition that the author says carried 150,000 signatures to Congress in 1893. It then links rural mail delivery and road access to the coalition’s broader appeal. Guroff uses these episodes to support her interpretation that cyclists helped shift road improvement into public debate; the article does not claim that cyclists alone created America’s later highway system.",
+      "results": "The central lesson is that infrastructure politics can change when an organized group finds allies with different needs. Cyclists’ campaign gained a stronger case when smoother roads were presented as useful to farmers and rural delivery as well as recreational riders. The article makes a case for cyclists’ role in early road advocacy, while showing how later car-centered development changed who roads were designed to serve.",
+      "care": "Read the piece as a concise interpretation of one strand in U.S. transportation history, not as proof that bicycles were the sole cause of modern roads or highways. It is adapted from the author’s book and emphasizes the advocacy story. The article’s present-day bicycle-lane figures and policy debate date from 2016, so do not treat those numbers as current; the historical sequence is the more durable learning value.",
+      "learn": [
+        "An early bicycle with a very large front wheel was called a high-wheeler or penny-farthing.",
+        "A safety bicycle used a chain drive and wheels closer in size, making its basic layout familiar today.",
+        "A shared public benefit can help an interest group gain allies beyond its original users.",
+        "Road access and road quality are policy choices shaped by organizing, funding, and changing travel habits."
+      ],
+      "concepts": [
+        "Velocipede: an early term for a human-powered wheeled vehicle, including early bicycles.",
+        "Safety bicycle: a lower, chain-driven bicycle design that became practical for everyday riding.",
+        "Good Roads Movement: campaigns to improve roads and make their construction and upkeep a public concern.",
+        "Coalition: groups with different interests working together toward a shared goal.",
+        "Public infrastructure: shared systems such as roads that are built or maintained for community use."
+      ]
+    },
+    "outside2": {
+      "content_type": "news feature",
+      "level": "introductory",
+      "reading_time": "10–15 min",
+      "title": "What Your Nose Knows",
+      "authors": "NIH News in Health",
+      "year": "2016",
+      "venue": "NIH News in Health",
+      "field": "Olfaction and sensory neuroscience",
+      "link": "https://newsinhealth.nih.gov/2016/08/what-your-nose-knows",
+      "scholar": null,
+      "summary": "This NIH feature explains how smell begins with airborne molecules and specialized cells in the nose, then connects that sense to flavor, memory, mood, and everyday safety. Its useful takeaway is that what we call flavor is a combined perception: smell supplies much of the aroma that makes foods seem distinct.",
+      "problem": "People often think taste happens only on the tongue, and may mistake bland food for a loss of taste. The article explains why smell matters: molecules released by food can travel from the mouth and throat to sensory cells in the nose, and the brain combines those signals with basic tastes and other sensations. It also asks readers to notice that smell can warn us about smoke, gas, and spoiled food.",
+      "difficulty": "The feature is aimed at the public and uses ordinary examples such as coffee, pine trees, and a stuffy nose. Its main science idea is pattern matching: different odor molecules activate combinations of receptor cells, and the brain interprets those combinations as smells. “Olfaction” just means the sense of smell. A short discussion of health and aging appears too, but the biology does not require medical or neuroscience knowledge to follow.",
+      "idea": "Smell is not a simple one-molecule, one-label system. A smell is represented by a pattern of activity across receptor cells, which helps explain how people distinguish many odors. The brain also combines smell with signals from the tongue and mouth to create flavor. That makes a stuffy nose a useful everyday demonstration: food can seem to lose flavor even when the tongue can still detect basic tastes.",
+      "method": "This NIH News in Health feature is a reported science overview, not an experiment conducted for the article. It explains the pathway from odor molecules to receptor cells and brain interpretation, then connects that account to everyday flavor and to the role smell plays in noticing possible hazards. The piece quotes researchers in taste, smell, and public health and points readers to the studies and health resources behind several claims. It distinguishes established basics, such as smell contributing to flavor, from areas where evidence is less settled: for example, it says there is little scientific support for aromatherapy treating most health problems and that smell training is still being studied. These examples help readers see how a public-facing science article combines a biological explanation with expert context and evidence limits.",
+      "results": "The article’s principal lesson is that smell contributes far more than pleasant aromas: it helps the brain recognize flavor, can evoke memories, and serves as a warning sense. It also clarifies why a person whose food seems bland may have a smell problem rather than a tongue problem. The source treats possible benefits of aromatherapy cautiously instead of presenting them as proven treatment.",
+      "care": "The feature was published in 2016, so its survey percentages and health statistics are historical snapshots, not current estimates. Its general account of odor detection and flavor is a useful primer, but the article is not a way to diagnose smell loss or its cause. Notice the careful distinction it makes between well-established sensory roles and proposed effects, such as aromatherapy or smell training, where the evidence is limited or still developing.",
+      "learn": [
+        "Odor molecules stimulate specialized cells in the nose; the brain interprets combinations of receptor signals as different smells.",
+        "Flavor combines basic tastes with smell and other sensations, so congestion can make food seem bland.",
+        "Smell can influence memory and emotion, but that does not by itself prove that a scent is a medical treatment.",
+        "Smell also helps detect possible hazards, so losing it can affect safety as well as enjoyment of food."
+      ],
+      "concepts": [
+        "Olfaction: the sense of smell.",
+        "Odor molecule: a tiny airborne chemical that can stimulate smell receptors.",
+        "Odor receptor: a structure on a sensory cell that responds to certain molecules.",
+        "Receptor pattern: the combination of smell-cell activity the brain uses to identify an odor.",
+        "Flavor: the combined experience of taste, smell, and other sensations such as texture and temperature."
+      ]
+    }
+  },
+  "stocks": {
+    "us": [
+      {
+        "symbol": "GE",
+        "price": "$347.67",
+        "change": -0.44,
+        "reason": "NYSE regular close for Dec 22, 2026; historical price page lists $347.67 and -0.44% (S&P Global Market Intelligence data).",
+        "thesis": "Aircraft-engine aftermarket service and a large commercial backlog provide recurring revenue alongside new engine deliveries.",
+        "risk": "Engine delivery cadence, supplier constraints, airline finances and program costs can delay cash conversion or raise warranty expense."
+      },
+      {
+        "symbol": "DIS",
+        "price": "$132.18",
+        "change": 1.11,
+        "reason": "NYSE regular close for Dec 22, 2026; historical price page lists $132.18 and +1.11% (S&P Global Market Intelligence data).",
+        "thesis": "Parks, experiences and streaming give Disney both cash-generative destinations and a growing direct-to-consumer base.",
+        "risk": "Attendance, consumer budgets, sports-rights costs and hit-driven studio spending can create uneven segment earnings."
+      },
+      {
+        "symbol": "PG",
+        "price": "$174.29",
+        "change": 0.71,
+        "reason": "NYSE regular close for Dec 22, 2026; historical price page lists $174.29 and +0.71% (S&P Global Market Intelligence data).",
+        "thesis": "Global household brands, distribution and productivity investment support durable demand and cash returns.",
+        "risk": "Input-cost inflation, private-label trade-down and foreign-exchange swings can pressure volume, margins and category share."
+      }
+    ],
+    "india": [
+      {
+        "symbol": "HINDALCO",
+        "price": "₹921.50",
+        "change": 0.16,
+        "reason": "NSE quote for Dec 22, 2026 at 3:51 p.m. IST; the regular session closed at 3:30 p.m. IST and this was the latest completed Indian session.",
+        "thesis": "Aluminium and copper exposure plus Novelis' rolled-products business connect earnings to industrial demand and recycling.",
+        "risk": "Metal prices, energy costs, currency and execution at Novelis can overwhelm volume gains."
+      },
+      {
+        "symbol": "DIVISLAB",
+        "price": "₹12,924.00",
+        "change": 2.57,
+        "reason": "NSE closing quote for Dec 22, 2026 at 3:30 p.m. IST, up from the verified previous close of ₹12,600.00.",
+        "thesis": "Custom synthesis and API manufacturing for global drugmakers pair scale and regulatory know-how with export opportunity.",
+        "risk": "A high valuation leaves little room for execution slips; customer concentration, pricing and plant utilization can hit margins."
+      },
+      {
+        "symbol": "TITAN",
+        "price": "₹4,800.00",
+        "change": 1.22,
+        "reason": "NSE close for Dec 22, 2026, verified at 3:59 p.m. IST; the previous close was ₹4,742.00.",
+        "thesis": "Branded jewellery, watches and eyewear combine retail reach with premiumization and wedding demand.",
+        "risk": "Gold-price volatility, inventory requirements and discretionary-spending swings can affect volumes and working capital."
+      }
+    ]
+  },
+  "earnings": {
+    "us": [
+      {
+        "symbol": "CAG",
+        "company": "Conagra Brands",
+        "report_date": "2027-01-06",
+        "timing": "Before market open",
+        "fiscal_period": "Q2 FY2027",
+        "why_watch": "Compare organic net sales and volume against pricing, then check gross margin and adjusted operating margin for cost and productivity progress.",
+        "link": "https://www.conagrabrands.com/news-room/news-conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-prn-122975"
+      },
+      {
+        "symbol": "STZ",
+        "company": "Constellation Brands",
+        "report_date": "2027-01-06",
+        "timing": "After market close",
+        "fiscal_period": "Q3 FY2027 (quarter ended 2026-11-30)",
+        "why_watch": "Track U.S. beer depletions and organic net sales; volume strength apart from price and mix will show whether the core imported-beer portfolio is holding up.",
+        "link": "https://ir.cbrands.com/news-events/press-releases/detail/349/constellation-brands-to-report-third-quarter-fiscal-2027-financial-results-on-january-6-2027-after-market-close-and-host-conference-call-on-january-7-2027-at-8-00-am-et"
+      },
+      {
+        "symbol": "JEF",
+        "company": "Jefferies Financial Group",
+        "report_date": "2027-01-06",
+        "timing": "After market close",
+        "fiscal_period": "Q4 and full year 2026",
+        "why_watch": "Investment-banking advisory and underwriting revenue plus equity trading activity will show whether the deal pipeline converted and markets remained supportive.",
+        "link": "https://markets.ft.markitdigital.com/data/announce/detail?dockey=600-202612161630BIZWIRE_USPRX____20261216_BW099358-1"
+      },
+      {
+        "symbol": "DAL",
+        "company": "Delta Air Lines",
+        "report_date": "2027-01-12",
+        "timing": "Time not confirmed",
+        "fiscal_period": "December quarter / Q4 and full year 2026",
+        "why_watch": "Watch passenger unit revenue, premium mix and unit costs against capacity; these show whether holiday demand is converting into margins, not just traffic.",
+        "link": "https://www.prnewswire.com/news-releases/delta-air-lines-announces-webcast-of-december-quarter-and-full-year-2026-financial-results-302973356.html"
+      }
+    ]
+  },
+  "takeaways": {
+    "remember": [
+      "MLKD-Net-S reports 55.24 ms INT8 inference versus 74.97 ms FP32 on a Jetson Orin Nano at 256×256, while its listed PSNR falls from 26.16 to 24.92 dB; the paper does not explain why these device figures differ so much from its main benchmark score.",
+      "Hermes trades additional resident memory for less loading delay, but its speedups came from a CPU server with Docker limits, not a physical edge board.",
+      "A credible deployment comparison keeps image quality, input size, precision, backend and latency on the same test, then reports memory, energy and sustained thermal behavior where measured.",
+      "Late-1800s cyclists built wider support for road improvements by connecting their campaign to farmers’ transport needs; the Smithsonian feature describes one strand of road advocacy, not a sole cause of modern highways.",
+      "Smell contributes to flavor and hazard detection, while a pleasant effect or memory association does not establish that aromatherapy treats illness.",
+      "India’s anti-doping amendment is a proposal: the penalties and alignment with the 2027 WADA Code depend on passage and implementation.",
+      "Starship’s first double catch demonstrates a recovery milestone; repeatable operations and lower launch costs still require evidence across later flights."
+    ],
+    "explore": "MLKD-Net and Hermes point to the same deployment lesson from different angles: inference speed depends on the whole system, including numerical precision, data movement and memory scheduling. MLKD-Net’s Jetson INT8 result is faster but reports lower image quality, while Hermes reduces loading stalls by keeping more weights ready and was evaluated on a resource-limited server. A useful next study would run image restoration on one edge device with identical inputs and compare FP32, FP16 and INT8 alongside PSNR/SSIM, p50 and p95 latency, peak memory, energy per frame and steady-state temperature. Add a long sequence of frames and constrained storage bandwidth to test whether the gains persist beyond short isolated calls. That would separate a model-level speedup from an end-to-end camera pipeline improvement."
+  }
+}
